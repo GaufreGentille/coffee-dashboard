@@ -731,7 +731,8 @@
           "credit": null,
           "source": null,
           "rights": "pending",
-          "enabled": false
+          "enabled": false,
+          "preview": true
         }
       }
     },
@@ -763,7 +764,8 @@
           "credit": null,
           "source": null,
           "rights": "pending",
-          "enabled": false
+          "enabled": false,
+          "preview": true
         }
       }
     },
@@ -1009,7 +1011,8 @@
           "credit": null,
           "source": null,
           "rights": "pending",
-          "enabled": false
+          "enabled": false,
+          "preview": true
         }
       },
       "sensory": {
@@ -2295,7 +2298,8 @@
           "credit": null,
           "source": null,
           "rights": "pending",
-          "enabled": false
+          "enabled": false,
+          "preview": true
         }
       }
     },
@@ -2666,7 +2670,8 @@
           "credit": null,
           "source": null,
           "rights": "pending",
-          "enabled": false
+          "enabled": false,
+          "preview": true
         }
       },
       "sensory": {

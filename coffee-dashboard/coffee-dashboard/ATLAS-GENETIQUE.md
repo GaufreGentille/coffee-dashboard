@@ -57,3 +57,7 @@ Un lanceur HTML autonome fourni à Raph ouvre la vraie page Netlify avec les cin
 ### Lanceur V9
 
 Remplace la navigation à très long fragment par une ouverture de fenêtre et un transfert postMessage du lot après handshake avec jeton aléatoire. Le récepteur n’est actif que sur la préversion #13, exige l’opener et le jeton, valide les cinq identifiants et renvoie un accusé de réception. Le lanceur envoie les images uniquement à l’origine Netlify exacte. Aucun fichier publié ; le lot reste en stockage navigateur. L’ancien fragment reste compatible.
+
+### V10 : photos intégrées au dépôt de test
+
+Les cinq WebP du lot de travail sont désormais des blobs Git réels dans public/herbarium/art/. Affichage automatique uniquement sur la préversion #13, sans lanceur ni import. Premier lot affiché par défaut ; décocher pour voir les autres gabarits. Les champs rights et enabled restent en attente pour la publication générale. Ne pas fusionner les fichiers Herbarium ni les photos dans main avant validation des crédits/licences.
