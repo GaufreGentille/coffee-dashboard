@@ -18,6 +18,8 @@ test('statut public, mode désactivé, direct, hors ligne, renouvellement et err
     globalThis.fetch = async (url, opts) => {
       if (url.includes('/oauth2/token')) {
         tokens++
+        assert.equal(opts.headers['Content-Type'], 'application/x-www-form-urlencoded')
+        if (mode === 'oauth_error') return Response.json({ message: 'do not expose test-secret' }, { status: 400 })
         assert.equal(opts.body.get('grant_type'), 'client_credentials')
         return Response.json({ access_token: 'test-token-' + tokens, expires_in: 3600 })
       }
@@ -26,6 +28,7 @@ test('statut public, mode désactivé, direct, hors ligne, renouvellement et err
       assert.ok(url.endsWith('user_login=gaufregentille'))
       if (mode === 'unauthorized') { mode = 'live'; return new Response('', { status: 401 }) }
       if (mode === 'error') return new Response('', { status: 502 })
+      if (mode === 'oauth_error') return new Response('', { status: 401 })
       return Response.json({ data: mode === 'offline' ? [] : [{ user_login: 'gaufregentille', type: 'live', title: 'Test', game_name: 'Coffee', started_at: '2026-12-11T12:00:00Z' }] })
     }
     let response = await handler(request())
@@ -45,6 +48,13 @@ test('statut public, mode désactivé, direct, hors ligne, renouvellement et err
     assert.equal(response.status, 503)
     assert.equal(response.headers.get('Netlify-CDN-Cache-Control'), 'no-store')
     assert.equal(calls, 5)
+    assert.deepEqual(await response.json(), { configured: true, live: false, error: 'status_unavailable', stage: 'helix', reason: 'http', upstreamStatus: 502 })
+    mode = 'oauth_error'
+    response = await handler(request())
+    const diagnostic = await response.json()
+    assert.equal(response.status, 503)
+    assert.deepEqual(diagnostic, { configured: true, live: false, error: 'status_unavailable', stage: 'oauth', reason: 'http', upstreamStatus: 400 })
+    assert.ok(!JSON.stringify(diagnostic).includes('test-secret'))
   } finally {
     globalThis.fetch = originalFetch
     if (oldId === undefined) delete process.env.TWITCH_CLIENT_ID; else process.env.TWITCH_CLIENT_ID = oldId
