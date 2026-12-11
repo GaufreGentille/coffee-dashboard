@@ -29,3 +29,7 @@ Herbarium est accessible via /herbarium/ et une entrée dédiée du menu, l’at
 ## Enrichissement documentaire : Canephora et Arabica
 
 Notices de travail WCR, Incaper et Embrapa, liens parentaux BP 42, Encapa 03, groupes WCR explicitement nommés, compositions clonales séparées des croisements. Les informations de rendement sont contextualisées. Les divergences SA 237, Roubi, BRS 3220 et Lempira sont signalées ; les documents de sélection originaux restent à recouper. Enrichissement des Catimors, Laurina, Maracaturra, Batian et Ruiru 11. Les données agronomiques sont sourcées individuellement. Les codes expérimentaux de clones Incaper ne sont pas assimilés à des noms officiels. Les fiches de l’inventaire sans preuve individuelle restent à documenter.
+
+### Arabica : seconde passe
+
+Pedigrees détaillés WCR, Cenicafé et littérature brésilienne. Les liens interspécifiques restent visibles en mode focus, par exemple S.274 → croisement initial de Sln.6. Une accession sans pedigree confirmé conserve son statut à documenter. Les controverses incluent les classifications discordantes, les hypothèses alternatives et les corrections du manuscrit ; aucun changement silencieux du livre. Les entrées et les liens ne sont pas un inventaire mondial exhaustif.
