@@ -45,3 +45,7 @@ Seuls les nœuds participant à au moins un lien explicite avec un autre matéri
 ## Herbarium : lot photographique 01
 
 Les chemins des cinq photos fournies sont préparés (Typica, Bourbon, Gesha Panama Full Art, Chiroso Obscure, BRS 2314). Les photos ne sont pas incluses dans ce commit : transfert binaire depuis le chat non disponible via ce connecteur, et crédits/licences individuels non confirmés. `collectible.art` reste désactivé ; ne passer `enabled` à true qu’après dépôt de l’image, vérification de son identité, source et crédit, et `rights: cleared`. Bourbon orange conservé séparément, sans attribution taxonomique automatique. La galerie conserve le dessin symbolique tant que la photo ne charge pas. Aucune modification du corpus scientifique.
+
+### Finitions v7
+
+Foil global sur le recto des cartes standard Holo, Reverse, Gold et Obscure Prism ; matte et emboss inchangés. Full Art Gesha : couche indépendante masquée par sélection de pixels rouges et tracé manuel des branches sur la photo de référence (prototype spécifique, à contrôler visuellement ; aucun foil global de secours). L’atelier photo local accepte les noms des fichiers du lot 01 d’origine ou optimisés, sans téléversement ; URLs objet éphémères, aucune persistance. Les données de publication restent verrouillées jusqu’à attribution et droits vérifiés. Les autres Full Art demanderont chacun un masque propre.
