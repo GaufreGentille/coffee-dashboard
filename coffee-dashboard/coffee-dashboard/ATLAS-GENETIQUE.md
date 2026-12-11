@@ -73,3 +73,7 @@ Indice éditorial de rareté à cinq niveaux, sources et justification par carte
 ### V13 : lot 02 et foil diffus
 
 Cinq photos associées selon leurs noms d’origine, sans interversion stylistique. Pink Bourbon, Mibirizi, Pacas, Laurina Full Art, BP 936. Droits/identification à confirmer, préversion uniquement. Retrait des gradients répétitifs de la couche holo active, remplacement par nappes radiales et linéaires douces ; masque spécifique Laurina (fruits rouges et tracé branches), à vérifier à l’écran. Aucun transfert manuel. Les crédits provisoires restent au verso.
+
+### V15 : lot 03
+
+Cinq photos originales intégrées en WebP. Finition Vintage argentique exclusive à Vitória, non proposée dans le sélecteur global et conservée lors des essais de finitions. Pacamara Full Art : masque des cerises et tracé du rameau sur photographie originale, à contrôler visuellement. Les quatre autres finitions suivent la V14. Pacamara : estimation de rareté et exemples de lots sourcés. Aucun changement de main. Droits/crédits et attribution précise de la photo Vitória sans nom explicite restent à confirmer.

@@ -809,6 +809,16 @@
       "label": "Review on Genetic Diversity of Coffee in Ethiopia · tableau des diffusions",
       "url": "https://www.academia.edu/35824451/Review_on_Genetic_Diversity_of_Coffee_Coffea_Arabica_L_in_Ethiopia",
       "kind": "Revue · données de sélection"
+    },
+    "lot_pacamara_rivera": {
+      "label": "Black & White · Jorge Raul Rivera, Pacamara lavé, Salvador",
+      "url": "https://www.blackwhiteroasters.com/products/r-jorge-raul-rivera-pacamara-washed",
+      "kind": "Lot commercial identifié"
+    },
+    "lot_pacamara_pirineos": {
+      "label": "Tim Wendelboe / Kultivar · Los Pirineos, Diego Baraona, Pacamara lavé",
+      "url": "https://kultivarcoffee.com/products/tim-wendelboe-los-pirineos-pacamara-washed-el-salvador",
+      "kind": "Lot commercial identifié"
     }
   },
   "groups": {
@@ -1491,7 +1501,9 @@
       "note": "La sélection généalogique n’a pas abouti à une population uniforme et stable.",
       "sources": [
         "w_pacamara",
-        "wScope"
+        "wScope",
+        "lot_pacamara_rivera",
+        "lot_pacamara_pirineos"
       ],
       "history": [
         {
@@ -1509,6 +1521,61 @@
       "cupPotential": {
         "text": "Potentiel qualitatif élevé, notamment en altitude ; la variabilité de la population impose de préciser le lot.",
         "source": "w_pacamara"
+      },
+      "collectible": {
+        "number": "015",
+        "edition": "Origines",
+        "finish": "gold",
+        "rarity": "Rare",
+        "art": {
+          "file": "/herbarium/art/015_pacamara.webp",
+          "position": "50% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      },
+      "rarityAssessment": {
+        "level": 3,
+        "label": "Rare",
+        "reason": "Production spécialisée principalement au Salvador selon WCR, avec des lots commercialisés ; aucune surface mondiale harmonisée.",
+        "sources": [
+          "w_pacamara",
+          "lot_pacamara_rivera",
+          "lot_pacamara_pirineos"
+        ],
+        "confidence": "indicative",
+        "date": "2026-12-11"
+      },
+      "sensory": {
+        "families": [
+          "Fruits rouges",
+          "Fruitée",
+          "Gourmande"
+        ],
+        "descriptors": [
+          "Prune",
+          "Cassis",
+          "Caramel",
+          "Fruits à noyau",
+          "Chocolat noir"
+        ],
+        "context": "Exemples de deux lots lavés déclarés Pacamara au Salvador : Jorge Raul Rivera (prune, cassis, caramel, thé noir) et Los Pirineos, Diego Baraona (fruits rouges acidulés, fruits à noyau, chocolat noir). Ces notes ne sont pas une signature universelle.",
+        "source": "lot_pacamara_rivera",
+        "type": "Lots déclarés",
+        "examples": [
+          {
+            "text": "Jorge Raul Rivera : prune, cassis, caramel, thé noir.",
+            "source": "lot_pacamara_rivera"
+          },
+          {
+            "text": "Los Pirineos : fruits rouges, fruits à noyau, chocolat noir.",
+            "source": "lot_pacamara_pirineos"
+          }
+        ]
       }
     },
     {
@@ -3839,7 +3906,17 @@
         "number": "011",
         "edition": "Canephora",
         "finish": "holo",
-        "rarity": "Peu commun"
+        "rarity": "Peu commun",
+        "art": {
+          "file": "/herbarium/art/011_brs1216.webp",
+          "position": "50% 45%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       },
       "rarityAssessment": {
         "level": 2,
@@ -4564,8 +4641,18 @@
       "collectible": {
         "number": "014",
         "edition": "Canephora",
-        "finish": "mat",
-        "rarity": "Peu commun"
+        "finish": "holo",
+        "rarity": "Peu commun",
+        "art": {
+          "file": "/herbarium/art/014_kr10.webp",
+          "position": "50% 45%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       },
       "rarityAssessment": {
         "level": 2,
@@ -4930,7 +5017,17 @@
         "number": "012",
         "edition": "Canephora",
         "finish": "mat",
-        "rarity": "Peu commun"
+        "rarity": "Peu commun",
+        "art": {
+          "file": "/herbarium/art/012_trs1.webp",
+          "position": "50% 48%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       },
       "rarityAssessment": {
         "level": 2,
@@ -5135,8 +5232,18 @@
       "collectible": {
         "number": "013",
         "edition": "Canephora",
-        "finish": "emboss",
-        "rarity": "Peu commun"
+        "finish": "vintage",
+        "rarity": "Peu commun",
+        "art": {
+          "file": "/herbarium/art/013_vitoria.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       },
       "rarityAssessment": {
         "level": 2,
