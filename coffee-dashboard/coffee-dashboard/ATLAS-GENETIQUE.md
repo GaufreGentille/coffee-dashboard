@@ -65,3 +65,7 @@ Les cinq WebP du lot de travail sont désormais des blobs Git réels dans public
 ### V11 : correctif de chargement photographique
 
 Le navigateur ne déclenchait pas nécessairement le chargement lazy d’une image détachée du DOM : le code attendait load avant de l’insérer. Insérer l’image immédiatement, utiliser eager pour les cinq cartes du lot, signaler les erreurs explicitement et conserver le Full Art après chargement. Les anciennes fonctions de lanceur ne s’activent plus sans panneau de statut. Aucun changement de données, production ou Supabase.
+
+### V12 : rareté et dégustation, carte agrandie
+
+Indice éditorial de rareté à cinq niveaux, sources et justification par carte, distinct des finitions et de la controverse. Les quatorze cartes ont une estimation révisable, sans recensement mondial. Descripteurs de lots déclarés et observations de sélection distincts. Aucune note aromatique inventée pour les clones non documentés. La loupe déplace la carte entière dans un dialogue natif, conserve le recto/verso et les effets, puis la remet dans la grille. Corpus synchronisé avec main ; photos conservées en preview uniquement.
