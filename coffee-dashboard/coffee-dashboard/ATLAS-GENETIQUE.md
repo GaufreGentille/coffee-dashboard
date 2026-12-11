@@ -49,3 +49,7 @@ Les chemins des cinq photos fournies sont préparés (Typica, Bourbon, Gesha Pan
 ### Finitions v7
 
 Foil global sur le recto des cartes standard Holo, Reverse, Gold et Obscure Prism ; matte et emboss inchangés. Full Art Gesha : couche indépendante masquée par sélection de pixels rouges et tracé manuel des branches sur la photo de référence (prototype spécifique, à contrôler visuellement ; aucun foil global de secours). L’atelier photo local accepte les noms des fichiers du lot 01 d’origine ou optimisés, sans téléversement ; URLs objet éphémères, aucune persistance. Les données de publication restent verrouillées jusqu’à attribution et droits vérifiés. Les autres Full Art demanderont chacun un masque propre.
+
+### Lot 01 : lancement direct de la préversion
+
+Un lanceur HTML autonome fourni à Raph ouvre la vraie page Netlify avec les cinq WebP optimisés dans le fragment d’URL. Le module les récupère uniquement sur deploy-preview-13--kissasoko.netlify.app, efface le fragment, vérifie les identifiants et le format et les conserve dans localStorage si possible. Aucun transfert au serveur, aucune publication des photos, aucun changement des données de l’atlas. Le bouton Retirer les photos efface aussi le lot local. Les crédits et droits restent à établir avant publication générale.
