@@ -57,6 +57,7 @@ const TABS = [
   { id:'instagram', label:'Veille', nav:true },
   { id:'community', label:'Communauté', nav:true  },
   // Les marchés sont visibles dans le bandeau, les playlists dans le menu.
+  { id:'atlas', label:'Atlas génétique', nav:false, href:'/atlas-genetique/' },
   { id:'game',      label:'Jeu',        nav:false, href:'/hangar-torref-843/' },
 ]
 
