@@ -169,6 +169,41 @@
       "label": "WCR · Nemaya",
       "url": "https://varieties.worldcoffeeresearch.org/varieties/nemaya",
       "kind": "Fiche de sélection"
+    },
+    "mont2021": {
+      "label": "Montagnon et al. (2021) · Unveiling a unique genetic diversity…",
+      "url": "https://doi.org/10.1007/s10722-021-01139-y",
+      "kind": "Article scientifique · microsatellites"
+    },
+    "chiro2024": {
+      "label": "Génomes chloroplastiques du groupe Chiroso (2024)",
+      "url": "https://doi.org/10.1007/s13562-024-00934-9",
+      "kind": "Article scientifique · ADN chloroplastique"
+    },
+    "cen2025": {
+      "label": "Cenicafé · Informe anual de actividades 2025, tableau 32",
+      "url": "https://publicaciones.cenicafe.org/index.php/infanual/article/download/4891/5083/3822#page=17",
+      "kind": "Rapport institutionnel · 41 marqueurs KASP"
+    },
+    "cen2026": {
+      "label": "Cenicafé · Informe anual de actividades 2026, tableaux 48–49",
+      "url": "https://publicaciones.cenicafe.org/index.php/infanual/article/download/5820/6743/6126#page=117",
+      "kind": "Rapport institutionnel · étude de populations"
+    },
+    "rdDNA": {
+      "label": "RD2 Vision · DNA Fingerprinting",
+      "url": "https://rd2vision.com/dna-fingerprinting/",
+      "kind": "Synthèse experte"
+    },
+    "paz2022": {
+      "label": "Pazmiño-Arteaga et Ruiz-Márquez (2022) · Caturra Chiroso",
+      "url": "https://revistacta.agrosavia.co/html/2846/",
+      "kind": "Article scientifique · étude sensorielle"
+    },
+    "pdg2024": {
+      "label": "Perfect Daily Grind (2024) · Chiroso",
+      "url": "https://perfectdailygrind.com/2024/02/chiroso-up-and-coming-competition-coffee/",
+      "kind": "Presse spécialisée · témoignages"
     }
   },
   "groups": {
@@ -394,7 +429,8 @@
       "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
       "sources": [
         "rdA"
-      ]
+      ],
+      "controversy": "Classement du manuscrit différent de l’affiliation génétique RD2 ; lire le registre des arbitrages."
     },
     {
       "id": "k7",
@@ -408,7 +444,8 @@
       "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
       "sources": [
         "rdA"
-      ]
+      ],
+      "controversy": "Classement du manuscrit différent de l’affiliation génétique RD2 ; lire le registre des arbitrages."
     },
     {
       "id": "kent",
@@ -450,7 +487,8 @@
       "note": "Matériel du groupe sud-soudanais selon RD2. L’origine géographique indiquée sur certaines fiches WCR diverge.",
       "sources": [
         "rdA"
-      ]
+      ],
+      "controversy": "Désignations géographiques différentes selon les sources ; groupe South Sudan retenu dans le cadre RD2."
     },
     {
       "id": "geisha-panama",
@@ -480,7 +518,8 @@
       "sources": [
         "w_java",
         "rdA"
-      ]
+      ],
+      "controversy": "Classement du manuscrit différent de l’affiliation génétique RD2 ; lire le registre des arbitrages."
     },
     {
       "id": "bourbon-mayaguez-139",
@@ -495,7 +534,8 @@
       "sources": [
         "w_bourbon-mayaguez-139",
         "book"
-      ]
+      ],
+      "controversy": "Classement ou filiation à corriger dans le manuscrit ; voir les sources de la fiche."
     },
     {
       "id": "bourbon-mayaguez-71",
@@ -641,7 +681,8 @@
       "sources": [
         "w_t5296",
         "wScope"
-      ]
+      ],
+      "controversy": "Parenté ou famille contradictoire entre manuscrit et WCR ; proposition documentée, à arbitrer."
     },
     {
       "id": "cuscatleco",
@@ -756,7 +797,8 @@
       "note": "Croisement de première génération.",
       "sources": [
         "w_centroamericano"
-      ]
+      ],
+      "controversy": "Parenté ou famille contradictoire entre manuscrit et WCR ; proposition documentée, à arbitrer."
     },
     {
       "id": "milenio",
@@ -770,7 +812,8 @@
       "note": "WCR indique les mêmes parents que Centroamericano ; les deux matériels restent distincts.",
       "sources": [
         "w_milenio"
-      ]
+      ],
+      "controversy": "Parenté différente dans le manuscrit et dans WCR ; la fiche présente la proposition documentaire."
     },
     {
       "id": "et01",
@@ -798,7 +841,8 @@
       "note": "Croisement de première génération.",
       "sources": [
         "w_mundo-maya"
-      ]
+      ],
+      "controversy": "Parenté différente dans le manuscrit et dans WCR ; la fiche présente la proposition documentaire."
     },
     {
       "id": "et25",
@@ -826,7 +870,8 @@
       "note": "Croisement de première génération.",
       "sources": [
         "w_esperanza"
-      ]
+      ],
+      "controversy": "Parenté différente dans le manuscrit et dans WCR ; la fiche présente la proposition documentaire."
     },
     {
       "id": "et41",
@@ -854,7 +899,8 @@
       "note": "Croisement de première génération.",
       "sources": [
         "w_casiopea"
-      ]
+      ],
+      "controversy": "Parenté différente dans le manuscrit et dans WCR ; la fiche présente la proposition documentaire."
     },
     {
       "id": "e531",
@@ -882,7 +928,8 @@
       "note": "Croisement de première génération.",
       "sources": [
         "w_h3"
-      ]
+      ],
+      "controversy": "Parenté différente dans le manuscrit et dans WCR ; la fiche présente la proposition documentaire."
     },
     {
       "id": "parent-male-sterile-starmaya",
@@ -939,7 +986,8 @@
       "note": "Croisement S288 et Kent, distinct des familles issues du Timor.",
       "sources": [
         "w_s795"
-      ]
+      ],
+      "controversy": "Classement ou filiation à corriger dans le manuscrit ; voir les sources de la fiche."
     },
     {
       "id": "t5175",
@@ -1227,15 +1275,27 @@
       "id": "mibirizi",
       "species": "arabica",
       "name": "Mibirizi",
-      "kind": "À préciser",
+      "kind": "Dénomination historique",
       "group": "",
       "country": "",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "à arbitrer",
+      "note": "Deux accessions CATIE nommées Mibirizi se placent dans des groupes différents : T.02702 dans Ethiopian Only et T.03622 dans le groupe SL-17. L’histoire du nom et celle de chaque accession doivent rester distinctes.",
       "sources": [
+        "mont2021",
+        "rdA",
         "wA"
-      ]
+      ],
+      "controversy": "Deux accessions homonymes, génétiquement distinctes.",
+      "evidence": [
+        {
+          "year": "2021",
+          "title": "Deux identités sous un même nom",
+          "text": "Montagnon et al. évoquent une erreur d’étiquetage possible ou des introductions indépendantes ; aucune de ces explications n’est démontrée.",
+          "source": "mont2021"
+        }
+      ],
+      "unknown": "L’identité du matériel historique d’origine reste à résoudre."
     },
     {
       "id": "monte-claro",
@@ -1482,30 +1542,99 @@
       "id": "pink-bourbon",
       "species": "arabica",
       "name": "Pink Bourbon",
-      "kind": "À préciser",
+      "kind": "Dénomination commerciale / locale",
       "group": "",
-      "country": "",
+      "country": "Colombie",
       "alias": "",
       "status": "à arbitrer",
-      "note": "PXL signale les limites des tests génétiques commerciaux. Ne pas déduire une parenté à partir du nom commercial.",
+      "note": "Des tests rapportés par PXL rattachent certains matériels à une origine éthiopienne ; Cenicafé rapporte pour ses propres échantillons des proximités avec des composantes de la variété Colombia. Le nom, la couleur rose et les témoignages commerciaux ne démontrent pas une identité unique.",
       "sources": [
         "pxlCol",
-        "book"
-      ]
+        "cen2025",
+        "cen2026"
+      ],
+      "controversy": "Résultats divergents selon les échantillons et méthodes.",
+      "evidence": [
+        {
+          "year": "Synthèse PXL",
+          "title": "Hypothèse éthiopienne",
+          "text": "PXL rapporte des tests commerciaux en faveur d’une origine éthiopienne ; les jeux de données bruts ne sont pas fournis dans cette synthèse.",
+          "source": "pxlCol"
+        },
+        {
+          "year": "2025",
+          "title": "Comparaison avec la collection colombienne",
+          "text": "Cenicafé rapporte des similitudes de 84 à 92 % avec des composantes de la variété Colombia dans le tableau 32.",
+          "source": "cen2025"
+        },
+        {
+          "year": "2026",
+          "title": "Variabilité dans les fermes",
+          "text": "Le tableau 48 montre des profils variables selon les exploitations. Une même dénomination ne garantit pas la pureté du matériel.",
+          "source": "cen2026"
+        }
+      ],
+      "unknown": "Il manque une comparaison indépendante des mêmes plantes avec des références éthiopiennes et colombiennes. Ne pas attribuer une parenté unique à tous les lots."
     },
     {
       "id": "chiroso",
       "species": "arabica",
       "name": "Chiroso",
-      "kind": "À préciser",
-      "group": "",
-      "country": "",
-      "alias": "",
+      "kind": "Dénomination locale / ensemble de matériels",
+      "group": "Non attribué à l’ensemble",
+      "country": "Colombie (Urrao, Antioquia)",
+      "alias": "Groupe Chiroso",
       "status": "à arbitrer",
-      "note": "PXL signale les limites des tests génétiques commerciaux. Ne pas déduire une parenté à partir du nom commercial.",
+      "note": "Nom vernaculaire utilisé pour plusieurs matériels. Une origine éthiopienne est établie pour le matériel étudié par Montagnon en 2021 ; d’autres échantillons présentent des proximités avec des descendances du programme Cenicafé. Le nom seul ne définit ni un génotype unique ni une filiation.",
       "sources": [
+        "mont2021",
+        "chiro2024",
+        "cen2025",
+        "cen2026",
+        "rdDNA",
         "pxlCol",
+        "paz2022",
+        "pdg2024",
         "book"
+      ],
+      "controversy": "Identité génétique hétérogène ; origine et voie d’introduction non retracées.",
+      "evidence": [
+        {
+          "year": "2021",
+          "title": "Affiliation éthiopienne",
+          "text": "L’échantillon nommé Chiroso se regroupe avec les accessions Ethiopian Only dans une analyse de microsatellites. Ce résultat porte sur le matériel testé, non sur tous les cafés portant ce nom.",
+          "source": "mont2021"
+        },
+        {
+          "year": "2022",
+          "title": "Nom vernaculaire et concours",
+          "text": "L’étude sensorielle décrit des cafés d’Antioquia nommés Caturra Chiroso ou Chiroso. L’identité botanique reste à préciser ; la reconnaissance en concours ne prouve pas une filiation.",
+          "source": "paz2022"
+        },
+        {
+          "year": "2024",
+          "title": "Trois matériels, deux haplotypes",
+          "text": "L’étude distingue Caturra Chiroso, Bourbon Chiroso et Chiroso. Les deux premiers partagent un haplotype chloroplastique, le troisième en partage un autre avec Bourbon et Caturra. L’ADN chloroplastique renseigne surtout la lignée maternelle, pas le génome nucléaire entier.",
+          "source": "chiro2024"
+        },
+        {
+          "year": "2025",
+          "title": "Une proximité génétique différente",
+          "text": "Le tableau 32 rapporte pour Caturra Chiroso d’Urrao une similitude de 80 à 97 % avec des descendances Caturra rouge × Cioccie type I. Ces valeurs mesurent une concordance de marqueurs, pas un pourcentage d’ascendance ni une filiation directe démontrée.",
+          "source": "cen2025"
+        },
+        {
+          "year": "2026",
+          "title": "Hétérogénéité entre plantes et exploitations",
+          "text": "Le tableau 49 étudie le matériel nommé Caturra Chiroso dans six exploitations. La variabilité des profils renforce la nécessité d’identifier le matériel au niveau de l’échantillon plutôt que du seul nom.",
+          "source": "cen2026"
+        }
+      ],
+      "unknown": "L’étude de 2024 indique que la date et le mécanisme d’apparition restent inconnus. Une introduction directe ou indirecte de semences éthiopiennes est une hypothèse historique ; aucune source consultée ne démontre une importation illicite, une fraude, ni l’identité d’une personne responsable. Il faudrait des archives de circulation des semences, des échantillons anciens et des comparaisons nucléaires sur les mêmes arbres.",
+      "related": [
+        "caturra-chiroso",
+        "bourbon-chiroso",
+        "chiroso-stricto"
       ]
     },
     {
@@ -2404,7 +2533,8 @@
       "note": "Cultivar de C. canephora utilisé en greffage d’Arabica.",
       "sources": [
         "w_nemaya"
-      ]
+      ],
+      "controversy": "Classement ou filiation à corriger dans le manuscrit ; voir les sources de la fiche."
     },
     {
       "id": "t3561",
@@ -2535,6 +2665,88 @@
       "sources": [
         "pxlBr",
         "pxl"
+      ]
+    },
+    {
+      "id": "caturra-chiroso",
+      "species": "arabica",
+      "name": "Caturra Chiroso",
+      "kind": "Matériel désigné localement",
+      "group": "",
+      "country": "Colombie (Urrao)",
+      "alias": "Groupe Chiroso",
+      "status": "à arbitrer",
+      "note": "Matériel de port bas. Le nom Caturra décrit notamment sa morphologie ; l’échantillon de Montagnon ne correspond pas à une mutation de Caturra. Les résultats Cenicafé sur d’autres échantillons imposent de conserver l’incertitude.",
+      "sources": [
+        "chiro2024",
+        "mont2021",
+        "cen2025",
+        "cen2026"
+      ],
+      "controversy": "Identité dépendante du matériel échantillonné.",
+      "related": [
+        "chiroso"
+      ]
+    },
+    {
+      "id": "bourbon-chiroso",
+      "species": "arabica",
+      "name": "Bourbon Chiroso",
+      "kind": "Matériel désigné localement",
+      "group": "",
+      "country": "Colombie (Urrao)",
+      "alias": "Groupe Chiroso",
+      "status": "à arbitrer",
+      "note": "Matériel de port haut. L’étude chloroplastique de 2024 le rapproche de Caturra Chiroso pour les échantillons étudiés ; le nom Bourbon ne démontre pas une descendance de Bourbon.",
+      "sources": [
+        "chiro2024",
+        "mont2021"
+      ],
+      "controversy": "Identité dépendante du matériel échantillonné.",
+      "related": [
+        "chiroso"
+      ]
+    },
+    {
+      "id": "chiroso-stricto",
+      "species": "arabica",
+      "name": "Chiroso (sens restreint)",
+      "kind": "Matériel désigné localement",
+      "group": "",
+      "country": "Colombie (Urrao)",
+      "alias": "Groupe Chiroso",
+      "status": "à arbitrer",
+      "note": "Matériel de port bas distinct des deux autres dénominations dans l’étude de 2024. Son haplotype chloroplastique ne suffit pas à définir sa parenté nucléaire.",
+      "sources": [
+        "chiro2024",
+        "mont2021"
+      ],
+      "controversy": "Identité dépendante du matériel échantillonné.",
+      "related": [
+        "chiroso"
+      ]
+    },
+    {
+      "id": "sl06",
+      "species": "arabica",
+      "name": "SL06",
+      "alias": "SL-06",
+      "kind": "Sélection historique",
+      "group": "",
+      "country": "Kenya",
+      "status": "à arbitrer",
+      "note": "Historiquement attribué à une sélection de Kent, mais le matériel CATIE analysé en 2021 relève du groupe Ethiopian Only. L’identité du matériel d’origine ne peut être déduite du seul échantillon de collection.",
+      "sources": [
+        "mont2021"
+      ],
+      "controversy": "Histoire de sélection et génotype de l’accession divergents.",
+      "evidence": [
+        {
+          "year": "2021",
+          "title": "Accession de collection discordante",
+          "text": "Les auteurs envisagent un mélange ou une erreur d’étiquetage au cours de la circulation du matériel.",
+          "source": "mont2021"
+        }
       ]
     }
   ],
@@ -2913,12 +3125,34 @@
   ],
   "audits": [
     [
-      "Chiroso et Pink Bourbon",
-      "Le chapitre donne deux filiations incompatibles pour Chiroso. PXL rappelle les limites du génotypage commercial.",
-      "Laisser les parentés ouvertes. Documenter les résultats par échantillon avant toute attribution.",
+      "Chiroso : une appellation, plusieurs matériels",
+      "L’analyse de 2021 indique une affiliation Ethiopian Only ; l’étude chloroplastique de 2024 distingue trois matériels ; Cenicafé rapporte en 2025 et 2026 des résultats variables.",
+      "Conserver le groupe Chiroso comme appellation et distinguer les trois matériels. Ne dessiner aucune filiation non établie ; tracer les résultats par échantillon.",
       [
         "book",
-        "pxlCol"
+        "pxlCol",
+        "mont2021",
+        "chiro2024",
+        "cen2025",
+        "cen2026"
+      ]
+    ],
+    [
+      "Pink Bourbon : identité non uniforme",
+      "Tests commerciaux rapportés par PXL et comparaisons de Cenicafé ne convergent pas.",
+      "Conserver les résultats par échantillon et ne pas assimiler le nom à une parenté Bourbon ou éthiopienne unique.",
+      [
+        "pxlCol",
+        "cen2025",
+        "cen2026"
+      ]
+    ],
+    [
+      "Mibirizi et SL06 : accessions discordantes",
+      "Montagnon et al. décrivent des identités inattendues au sein des collections.",
+      "Conserver les références d’accession, l’histoire documentée et les hypothèses séparément.",
+      [
+        "mont2021"
       ]
     ],
     [
@@ -3003,9 +3237,10 @@
     ]
   ],
   "counts": {
-    "arabica": 102,
+    "arabica": 106,
     "canephora": 60,
     "documented": 65,
-    "edges": 53
+    "edges": 53,
+    "debated": 21
   }
 }

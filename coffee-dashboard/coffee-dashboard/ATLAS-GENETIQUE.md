@@ -7,3 +7,7 @@ Page autonome /atlas-genetique/ (noindex). Branche séparée du live, aucun lien
 - Tester recherche, filtres, parentés, changement d'espèce, mobile, liens sources.
 - Revoir chaque attribution, les parentés et les sources avant publication. Compléter l'inventaire PXL avec export fourni par l'auteur si possible.
 - Ne pas fusionner sans validation éditoriale et graphique.
+
+## Dossiers d’enquête
+
+Les fiches `controversy` portent un indicateur Sujet à débat, indépendamment de leur statut documentaire. Les observations `evidence` sont datées, attribuées et liées à une source ; `unknown` décrit ce qui ne peut pas être conclu ; `related` désigne des appellations associées sans lien de parenté. Ne jamais convertir une similitude de marqueurs en pourcentage d’ascendance. Une origine génétique ne démontre ni une route de circulation, ni une fraude. Le dossier Chiroso inclut les travaux 2021/2024 et les résultats institutionnels Cenicafé 2025/2026, qui nécessitent un recoupement sur des échantillons identiques. Les rapports PDF Cenicafé ont été consultés en texte, mais leur capture de page a échoué ; contrôler les tableaux sur les PDF originaux avant publication.
