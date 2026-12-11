@@ -784,6 +784,31 @@
       "label": "Osório et al. · Physico-chemical properties and sensory profile of Coffea canephora genotypes in high-altitudes, 2019",
       "url": "https://biblioteca.incaper.es.gov.br/busca?b=pc&biblioteca=vazio&busca=autoria%3A%22FERRAO%2C+M.+A.+G.%22&id=22242&paginaAtual=15&paginacao=t&qFacets=autoria%3A%22FERRAO%2C+M.+A.+G.%22&sort=titulo-sort",
       "kind": "Notice de publication Incaper"
+    },
+    "w_mibirizi": {
+      "label": "WCR · Mibirizi",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/mibirizi",
+      "kind": "Catalogue agronomique"
+    },
+    "mibirizi_rubona": {
+      "label": "Best of Rwanda · Rubona, Mibirizi lavé",
+      "url": "https://bestofrwandacoffee.com/en/lots/rubona",
+      "kind": "Lot déclaré · jury"
+    },
+    "eth_breeding2021": {
+      "label": "Sustainability (2021) · Coffee breeding in Ethiopia, tableau 5",
+      "url": "https://doi.org/10.3390/su131910814",
+      "kind": "Revue scientifique"
+    },
+    "eth_disease2015": {
+      "label": "Evaluation of released Arabica varieties for major coffee diseases (2015), tableau 1",
+      "url": "https://www.academia.edu/16480148/Evaluation_of_released_arabica_coffee_varieties_coffea_arabica_l_for_major_coffee_diseases_with_especial_emphasis_to_coffee_wilt_disease_Gibberella_xylarioides_at_jimma_Ethiopia",
+      "kind": "Essai phytopathologique"
+    },
+    "eth_diversity2017": {
+      "label": "Review on Genetic Diversity of Coffee in Ethiopia · tableau des diffusions",
+      "url": "https://www.academia.edu/35824451/Review_on_Genetic_Diversity_of_Coffee_Coffea_Arabica_L_in_Ethiopia",
+      "kind": "Revue · données de sélection"
     }
   },
   "groups": {
@@ -1276,12 +1301,56 @@
         {
           "text": "Mutation spontanée de Bourbon identifiée au Salvador. Son port réduit facilite les plantations rapprochées ; Pacas constitue le parent compact du Pacamara.",
           "source": "w_pacas"
+        },
+        {
+          "text": "Repéré en 1949 dans une exploitation familiale de Santa Ana, puis sélectionné par l’ISIC à partir de 1960. Introduit au Honduras en 1974. WCR rapporte une part importante de la production salvadorienne, sans date de référence précisée.",
+          "source": "w_pacas"
         }
       ],
       "agronomy": [
         {
           "label": "Port",
           "value": "Compact",
+          "source": "w_pacas"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Vertes",
+          "source": "w_pacas"
+        },
+        {
+          "label": "Grains",
+          "value": "Moyens",
+          "source": "w_pacas"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Moyenne",
+          "source": "w_pacas"
+        },
+        {
+          "label": "Rouille",
+          "value": "Très sensible",
+          "source": "w_pacas"
+        },
+        {
+          "label": "Nutrition",
+          "value": "Moyenne",
+          "source": "w_pacas"
+        },
+        {
+          "label": "Maturation",
+          "value": "Intermédiaire",
+          "source": "w_pacas"
+        },
+        {
+          "label": "Rendement fruit/grain",
+          "value": "Moyen",
+          "source": "w_pacas"
+        },
+        {
+          "label": "Densité indicative",
+          "value": "5 000–6 000 plants/ha en monocaulaire",
           "source": "w_pacas"
         }
       ],
@@ -1308,7 +1377,7 @@
           "Agrumes",
           "Fleurs"
         ],
-        "context": "Exemple d’un Pacas lavé de La Montañita, Hector Hernández, Salvador ; WCR indique un très bon potentiel en haute altitude.",
+        "context": "Exemple d’un Pacas lavé de La Montañita, Hector Hernández, Salvador. Le potentiel qualitatif WCR à haute altitude est classé bon, et non exceptionnel.",
         "source": "lot_pacas",
         "examples": [],
         "type": "lots déclarés"
@@ -2658,7 +2727,7 @@
       "name": "Mibirizi",
       "kind": "Dénomination historique",
       "group": "",
-      "country": "",
+      "country": "Rwanda, Burundi · diffusion",
       "alias": "",
       "status": "à arbitrer",
       "note": "Deux accessions CATIE nommées Mibirizi se placent dans des groupes différents : T.02702 dans Ethiopian Only et T.03622 dans le groupe SL-17. L’histoire du nom et celle de chaque accession doivent rester distinctes.",
@@ -2667,7 +2736,9 @@
         "rdA",
         "wA",
         "mibirizi_auction",
-        "mibirizi_2026"
+        "mibirizi_2026",
+        "w_mibirizi",
+        "mibirizi_rubona"
       ],
       "controversy": "Deux accessions homonymes, génétiquement distinctes.",
       "evidence": [
@@ -2683,7 +2754,7 @@
         "number": "007",
         "edition": "Obscure",
         "finish": "prism",
-        "rarity": "Très rare",
+        "rarity": "Peu commun",
         "art": {
           "file": "/herbarium/art/007_mibirizi.webp",
           "position": "48% 50%",
@@ -2696,19 +2767,71 @@
         }
       },
       "rarityAssessment": {
-        "level": 4,
-        "label": "Très rare",
-        "reason": "Réintroduction commerciale de matériels déclarés Mibirizi au Rwanda avec trois lots aux enchères en 2026. Ne préjuge pas de l’identité de toutes les accessions homonymes.",
+        "level": 2,
+        "label": "Peu commun",
+        "reason": "WCR indique une présence importante chez les petits producteurs du Rwanda et du Burundi. Les lots vendus séparément sous le nom Mibirizi sont moins visibles ; l’identité génétique reste discutée.",
         "sources": [
-          "mibirizi_auction",
-          "mibirizi_2026"
+          "w_mibirizi",
+          "mibirizi_rubona"
         ],
-        "confidence": "faible · identité discutée",
+        "confidence": "indicative · identité discutée",
         "date": "2026-12-11"
       },
       "cupPotential": {
-        "text": "Des lots déclarés Mibirizi ont été dégustés par le jury international Best of Rwanda 2026 hors compétition. Descripteurs individuels et correspondance génétique restent à documenter.",
-        "source": "mibirizi_2026"
+        "text": "Potentiel exceptionnel à haute altitude selon WCR, pour le matériel décrit dans son catalogue.",
+        "source": "w_mibirizi"
+      },
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Haut",
+          "source": "w_mibirizi"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Vertes ou bronze",
+          "source": "w_mibirizi"
+        },
+        {
+          "label": "Grains",
+          "value": "Gros",
+          "source": "w_mibirizi"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Moyenne",
+          "source": "w_mibirizi"
+        },
+        {
+          "label": "Sécheresse",
+          "value": "Tolérance rapportée",
+          "source": "w_mibirizi"
+        },
+        {
+          "label": "Maladies principales",
+          "value": "Forte sensibilité",
+          "source": "w_mibirizi"
+        }
+      ],
+      "history": [
+        {
+          "text": "Selon le catalogue WCR, des introductions anciennes depuis le Guatemala auraient été diffusées dans les missions rwandaises. Des sélections ont été étudiées à Rubona dans les années 1950. WCR décrit un fond proche de Typica ; les homonymies observées dans les collections empêchent de généraliser cette identité à tous les matériels.",
+          "source": "w_mibirizi"
+        }
+      ],
+      "sensory": {
+        "families": [
+          "Fruits rouges",
+          "Fruitée"
+        ],
+        "descriptors": [
+          "Pomme rouge",
+          "Baies",
+          "Fruits frais"
+        ],
+        "context": "Lot lavé déclaré Mibirizi, station de recherche RAB Rubona, Rwanda, 1 666 m. Dégustation de ce lot seulement ; identité non extrapolable aux autres homonymes.",
+        "source": "mibirizi_rubona",
+        "type": "Lot déclaré"
       }
     },
     {
@@ -3387,60 +3510,129 @@
       "id": "74110",
       "species": "arabica",
       "name": "74110",
-      "kind": "À préciser",
+      "kind": "Sélection éthiopienne JARC",
       "group": "",
-      "country": "",
+      "country": "Éthiopie",
       "alias": "",
-      "status": "index",
-      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "status": "documenté",
+      "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Metu, Illubabor. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique.",
       "sources": [
         "book",
-        "pxl"
+        "pxl",
+        "eth_disease2015",
+        "eth_breeding2021",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Diffusion (campagne) ",
+          "value": "1978/79",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en station (essai historique)",
+          "value": "19.1 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en exploitation (essai historique)",
+          "value": "9–10 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
       ]
     },
     {
       "id": "74112",
       "species": "arabica",
       "name": "74112",
-      "kind": "À préciser",
+      "kind": "Sélection éthiopienne JARC",
       "group": "",
-      "country": "",
+      "country": "Éthiopie",
       "alias": "",
-      "status": "index",
-      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "status": "documenté",
+      "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Metu, Illubabor. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique.",
       "sources": [
         "book",
-        "pxl"
+        "pxl",
+        "eth_disease2015",
+        "eth_breeding2021",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Diffusion (campagne) ",
+          "value": "1978/79",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en station (essai historique)",
+          "value": "18.1 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en exploitation (essai historique)",
+          "value": "9–10 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
       ]
     },
     {
       "id": "74158",
       "species": "arabica",
       "name": "74158",
-      "kind": "À préciser",
+      "kind": "Sélection éthiopienne JARC",
       "group": "",
-      "country": "",
+      "country": "Éthiopie",
       "alias": "",
-      "status": "index",
-      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "status": "documenté",
+      "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Metu, Illubabor. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique.",
       "sources": [
         "book",
-        "pxl"
+        "pxl",
+        "eth_disease2015",
+        "eth_breeding2021",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Diffusion (campagne) ",
+          "value": "1978/79",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en station (essai historique)",
+          "value": "19.1 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en exploitation (essai historique)",
+          "value": "9–10 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
       ]
     },
     {
       "id": "sende",
       "species": "arabica",
       "name": "Sende",
-      "kind": "À préciser",
+      "kind": "Sélection éthiopienne",
       "group": "",
-      "country": "",
+      "country": "Éthiopie",
       "alias": "",
-      "status": "index",
-      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "status": "documenté",
+      "note": "Matériel recensé dans le programme éthiopien, diffusé en 2010. Origine de collecte rapportée : Haru, West Wollega. Parenté précise non déduite.",
       "sources": [
         "book",
-        "pxl"
+        "pxl",
+        "eth_disease2015",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Année de diffusion",
+          "value": "2010",
+          "source": "eth_disease2015"
+        }
       ]
     },
     {
@@ -3516,6 +3708,21 @@
         {
           "label": "Nématode P. coffeae",
           "value": "Sensible",
+          "source": "w_bp-936"
+        },
+        {
+          "label": "Rendement d’essai",
+          "value": "1 600–2 200 kg de café vert/ha",
+          "source": "w_bp-936"
+        },
+        {
+          "label": "Calibre",
+          "value": "Crible >17",
+          "source": "w_bp-936"
+        },
+        {
+          "label": "Mucilage",
+          "value": "Moyen",
           "source": "w_bp-936"
         }
       ],
@@ -3606,6 +3813,26 @@
           "label": "Productivité",
           "value": "Élevée dans les essais du sélectionneur",
           "source": "w_brs-1216"
+        },
+        {
+          "label": "Rendement d’essai",
+          "value": "7 200 kg de café vert/ha",
+          "source": "w_brs-1216"
+        },
+        {
+          "label": "Compatibilité pollinique",
+          "value": "Groupe I ; associer II et III",
+          "source": "w_brs-1216"
+        },
+        {
+          "label": "Conduite",
+          "value": "Plein soleil dans les essais ; jaunissement en déficit hydrique",
+          "source": "w_brs-1216"
+        },
+        {
+          "label": "Densité indicative",
+          "value": "2 000–3 000 plants/ha, multicaulaire",
+          "source": "w_brs-1216"
         }
       ],
       "collectible": {
@@ -3628,6 +3855,21 @@
       "cupPotential": {
         "text": "Le programme Embrapa rapporte un potentiel pour la spécialité dans ses essais multilocaux ; aucune note aromatique propre au clone n’est retenue sans source directe.",
         "source": "amazon_quality"
+      },
+      "sensory": {
+        "families": [
+          "Gourmande",
+          "Céréales",
+          "Boisée"
+        ],
+        "descriptors": [
+          "Chocolat",
+          "Céréales",
+          "Bois"
+        ],
+        "context": "Descripteurs des évaluations Embrapa/ABDI repris par WCR, obtenus dans le protocole brésilien de dégustation des Canephora fins.",
+        "source": "w_brs-1216",
+        "type": "Évaluation du sélectionneur"
       }
     },
     {
@@ -3720,6 +3962,21 @@
         {
           "label": "Compatibilité pollinique",
           "value": "Groupe II ; associer des clones des groupes I et III",
+          "source": "w_brs-2314"
+        },
+        {
+          "label": "Rendement d’essai",
+          "value": "6 600 kg de café vert/ha",
+          "source": "w_brs-2314"
+        },
+        {
+          "label": "Calibre",
+          "value": "Crible 14 ou inférieur",
+          "source": "w_brs-2314"
+        },
+        {
+          "label": "Mucilage",
+          "value": "Moyen",
           "source": "w_brs-2314"
         }
       ],
@@ -3918,9 +4175,61 @@
           "label": "Compatibilité",
           "value": "Groupe III selon WCR",
           "source": "w_brs-3220"
+        },
+        {
+          "label": "Rendement d’essai",
+          "value": "6 600 kg de café vert/ha",
+          "source": "w_brs-3220"
+        },
+        {
+          "label": "Calibre",
+          "value": "Crible 15–16",
+          "source": "w_brs-3220"
+        },
+        {
+          "label": "Port",
+          "value": "Haut",
+          "source": "w_brs-3220"
+        },
+        {
+          "label": "Première production",
+          "value": "2e année",
+          "source": "w_brs-3220"
+        },
+        {
+          "label": "Nutrition",
+          "value": "Élevée",
+          "source": "w_brs-3220"
+        },
+        {
+          "label": "Maturation",
+          "value": "Tardive",
+          "source": "w_brs-3220"
+        },
+        {
+          "label": "Rouille",
+          "value": "Forte résistance rapportée",
+          "source": "w_brs-3220"
+        },
+        {
+          "label": "Mucilage",
+          "value": "Élevé",
+          "source": "w_brs-3220"
         }
       ],
-      "controversy": "La table des croisements de la publication de sélection mentionne Emcapa03 × IAC 1675 ; la notice WCR doit être rapprochée du document original avant de dessiner une filiation."
+      "controversy": "La table des croisements de la publication de sélection mentionne Emcapa03 × IAC 1675 ; la notice WCR doit être rapprochée du document original avant de dessiner une filiation.",
+      "sensory": {
+        "families": [
+          "Douce"
+        ],
+        "descriptors": [
+          "Finale sucrée",
+          "Douceur"
+        ],
+        "context": "Appréciations de dégustation rapportées par WCR à partir des essais du sélectionneur ; aucun profil aromatique spécifique supplémentaire retenu.",
+        "source": "w_brs-3220",
+        "type": "Évaluation du sélectionneur"
+      }
     },
     {
       "id": "inifap-00-24",
@@ -4544,6 +4853,11 @@
           "label": "Productivité",
           "value": "Élevée",
           "source": "w_tr4"
+        },
+        {
+          "label": "Rendement d’essai",
+          "value": "5 000–7 000 kg de café vert/ha",
+          "source": "w_tr4"
         }
       ]
     },
@@ -4570,8 +4884,17 @@
           "label": "Productivité",
           "value": "Élevée",
           "source": "w_tr9"
+        },
+        {
+          "label": "Rendement d’essai",
+          "value": "5 000–6 000 kg de café vert/ha",
+          "source": "w_tr9"
         }
-      ]
+      ],
+      "cupPotential": {
+        "text": "Très bon potentiel en tasse rapporté dans le catalogue WCR ; pas de descripteurs variétaux spécifiques retenus.",
+        "source": "w_tr9"
+      }
     },
     {
       "id": "trs1",
@@ -4595,6 +4918,11 @@
         {
           "label": "Propagation",
           "value": "Semences issues de jardins parentaux",
+          "source": "w_trs1"
+        },
+        {
+          "label": "Rendement d’essai",
+          "value": "4 000–5 000 kg de café vert/ha",
           "source": "w_trs1"
         }
       ],
@@ -5552,6 +5880,511 @@
       "sources": [
         "book"
       ]
+    },
+    {
+      "id": "741",
+      "species": "arabica",
+      "name": "741",
+      "kind": "Sélection éthiopienne JARC",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Gera, Jimma. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique.",
+      "sources": [
+        "eth_disease2015",
+        "eth_breeding2021",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Diffusion (campagne) ",
+          "value": "1977/78",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en station (essai historique)",
+          "value": "12.2 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en exploitation (essai historique)",
+          "value": "6–7 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
+      ]
+    },
+    {
+      "id": "744",
+      "species": "arabica",
+      "name": "744",
+      "kind": "Sélection éthiopienne JARC",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Washi, Kaffa. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique.",
+      "sources": [
+        "eth_disease2015",
+        "eth_breeding2021",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Diffusion (campagne) ",
+          "value": "1979/80",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en station (essai historique)",
+          "value": "16.6 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en exploitation (essai historique)",
+          "value": "8–9 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
+      ]
+    },
+    {
+      "id": "7440",
+      "species": "arabica",
+      "name": "7440",
+      "kind": "Sélection éthiopienne JARC",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Washi, Kaffa. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique.",
+      "sources": [
+        "eth_disease2015",
+        "eth_breeding2021",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Diffusion (campagne) ",
+          "value": "1979/80",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en station (essai historique)",
+          "value": "16.2 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en exploitation (essai historique)",
+          "value": "8–9 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
+      ]
+    },
+    {
+      "id": "7454",
+      "species": "arabica",
+      "name": "7454",
+      "kind": "Sélection éthiopienne JARC",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Washi, Kaffa. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique.",
+      "sources": [
+        "eth_disease2015",
+        "eth_breeding2021",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Diffusion (campagne) ",
+          "value": "1980/81",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en station (essai historique)",
+          "value": "18.3 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en exploitation (essai historique)",
+          "value": "8–9 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "controversy": "Divergence d’une campagne de diffusion entre deux publications consultées.",
+      "unknown": "Date exacte de diffusion à confirmer auprès du registre EIAR."
+    },
+    {
+      "id": "7487",
+      "species": "arabica",
+      "name": "7487",
+      "kind": "Sélection éthiopienne JARC",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Washi, Kaffa. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique.",
+      "sources": [
+        "eth_disease2015",
+        "eth_breeding2021",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Diffusion (campagne) ",
+          "value": "1980/81",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en station (essai historique)",
+          "value": "23.8 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en exploitation (essai historique)",
+          "value": "9–10 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
+      ]
+    },
+    {
+      "id": "74140",
+      "species": "arabica",
+      "name": "74140",
+      "kind": "Sélection éthiopienne JARC",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Metu, Illubabor. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique.",
+      "sources": [
+        "eth_disease2015",
+        "eth_breeding2021",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Diffusion (campagne) ",
+          "value": "1978/79",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en station (essai historique)",
+          "value": "19.7 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en exploitation (essai historique)",
+          "value": "9–10 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
+      ]
+    },
+    {
+      "id": "74148",
+      "species": "arabica",
+      "name": "74148",
+      "kind": "Sélection éthiopienne JARC",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Metu, Illubabor. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique.",
+      "sources": [
+        "eth_disease2015",
+        "eth_breeding2021",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Diffusion (campagne) ",
+          "value": "1979/80",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en station (essai historique)",
+          "value": "18 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en exploitation (essai historique)",
+          "value": "6–7 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "controversy": "Divergence d’une campagne de diffusion entre deux publications consultées.",
+      "unknown": "Date exacte de diffusion à confirmer auprès du registre EIAR."
+    },
+    {
+      "id": "74165",
+      "species": "arabica",
+      "name": "74165",
+      "kind": "Sélection éthiopienne JARC",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Metu, Illubabor. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique.",
+      "sources": [
+        "eth_disease2015",
+        "eth_breeding2021",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Diffusion (campagne) ",
+          "value": "1978/79",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en station (essai historique)",
+          "value": "17.3 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en exploitation (essai historique)",
+          "value": "8–9 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
+      ]
+    },
+    {
+      "id": "754",
+      "species": "arabica",
+      "name": "754",
+      "kind": "Sélection éthiopienne JARC",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Wush Wush, Kaffa. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique.",
+      "sources": [
+        "eth_disease2015",
+        "eth_breeding2021",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Diffusion (campagne) ",
+          "value": "1980/81",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en station (essai historique)",
+          "value": "14.8 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en exploitation (essai historique)",
+          "value": "7–8 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
+      ]
+    },
+    {
+      "id": "75227",
+      "species": "arabica",
+      "name": "75227",
+      "kind": "Sélection éthiopienne JARC",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Gera, Jimma. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique.",
+      "sources": [
+        "eth_disease2015",
+        "eth_breeding2021",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Diffusion (campagne) ",
+          "value": "1980/81",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en station (essai historique)",
+          "value": "17.9 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        },
+        {
+          "label": "Rendement en exploitation (essai historique)",
+          "value": "8–9 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
+      ]
+    },
+    {
+      "id": "dessu",
+      "species": "arabica",
+      "name": "Dessu",
+      "kind": "Sélection éthiopienne",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Matériel du programme JARC/EIAR utilisé dans les hybrides Ababuna et Melko CH2.",
+      "sources": [
+        "eth_breeding2021",
+        "eth_disease2015"
+      ]
+    },
+    {
+      "id": "7395",
+      "species": "arabica",
+      "name": "7395",
+      "kind": "Matériel parental",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Parent du Melko CH2 cité par la revue de 2021 ; identité et caractéristiques individuelles à préciser.",
+      "sources": [
+        "eth_breeding2021"
+      ]
+    },
+    {
+      "id": "ababuna",
+      "species": "arabica",
+      "name": "Ababuna",
+      "kind": "Hybride de sélection",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Hybride du JARC/EIAR, issu de 741 × dessu. Année de diffusion 1997 dans la revue de 2021 ; l’essai de 2015 indique 1998.",
+      "sources": [
+        "eth_breeding2021",
+        "eth_disease2015"
+      ],
+      "controversy": "Année de diffusion : 1997 ou 1998 selon les publications."
+    },
+    {
+      "id": "melko-ch2",
+      "species": "arabica",
+      "name": "Melko CH2",
+      "kind": "Hybride de sélection",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Hybride du JARC/EIAR, issu de 7395 × dessu. Année de diffusion 1997 dans la revue de 2021 ; l’essai de 2015 indique 1998.",
+      "sources": [
+        "eth_breeding2021",
+        "eth_disease2015"
+      ],
+      "controversy": "Année de diffusion : 1997 ou 1998 selon les publications."
+    },
+    {
+      "id": "gawe",
+      "species": "arabica",
+      "name": "Gawe",
+      "kind": "Hybride de sélection",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Matériel recensé dans le programme éthiopien, diffusé en 2002. Origine de collecte rapportée : Metu et Yayo. Parenté précise non déduite.",
+      "sources": [
+        "eth_disease2015",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Année de diffusion",
+          "value": "2002",
+          "source": "eth_disease2015"
+        }
+      ]
+    },
+    {
+      "id": "yachi",
+      "species": "arabica",
+      "name": "Yachi",
+      "kind": "Sélection éthiopienne",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Matériel recensé dans le programme éthiopien, diffusé en 2006. Origine de collecte rapportée : Yachi, Jimma. Parenté précise non déduite.",
+      "sources": [
+        "eth_disease2015",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Année de diffusion",
+          "value": "2006",
+          "source": "eth_disease2015"
+        }
+      ]
+    },
+    {
+      "id": "wush-wush-7514",
+      "species": "arabica",
+      "name": "Wush-wush (7514)",
+      "kind": "Sélection éthiopienne",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Matériel recensé dans le programme éthiopien, diffusé en 2006. Origine de collecte rapportée : Wush Wush, Kaffa. Parenté précise non déduite.",
+      "sources": [
+        "eth_disease2015",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Année de diffusion",
+          "value": "2006",
+          "source": "eth_disease2015"
+        }
+      ]
+    },
+    {
+      "id": "merdacheriko",
+      "species": "arabica",
+      "name": "Merdacheriko",
+      "kind": "Sélection éthiopienne",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Matériel recensé dans le programme éthiopien, diffusé en 2006. Origine de collecte rapportée : Gera, Jimma. Parenté précise non déduite.",
+      "sources": [
+        "eth_disease2015",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Année de diffusion",
+          "value": "2006",
+          "source": "eth_disease2015"
+        }
+      ]
+    },
+    {
+      "id": "bunowashi",
+      "species": "arabica",
+      "name": "Buno Washi",
+      "kind": "Sélection éthiopienne",
+      "group": "",
+      "country": "Éthiopie",
+      "alias": "",
+      "status": "documenté",
+      "note": "Matériel recensé dans le programme éthiopien, diffusé en 2006. Origine de collecte rapportée : Washi, Kaffa. Parenté précise non déduite.",
+      "sources": [
+        "eth_disease2015",
+        "eth_diversity2017"
+      ],
+      "agronomy": [
+        {
+          "label": "Année de diffusion",
+          "value": "2006",
+          "source": "eth_disease2015"
+        }
+      ]
     }
   ],
   "edges": [
@@ -6429,6 +7262,34 @@
       "type": "croisement (matériel jaune)",
       "source": "w_catuai",
       "confidence": "documenté"
+    },
+    {
+      "from": "741",
+      "to": "ababuna",
+      "type": "croisement",
+      "source": "eth_breeding2021",
+      "confidence": "documenté"
+    },
+    {
+      "from": "dessu",
+      "to": "ababuna",
+      "type": "croisement",
+      "source": "eth_breeding2021",
+      "confidence": "documenté"
+    },
+    {
+      "from": "7395",
+      "to": "melko-ch2",
+      "type": "croisement",
+      "source": "eth_breeding2021",
+      "confidence": "documenté"
+    },
+    {
+      "from": "dessu",
+      "to": "melko-ch2",
+      "type": "croisement",
+      "source": "eth_breeding2021",
+      "confidence": "documenté"
     }
   ],
   "audits": [
@@ -6620,11 +7481,11 @@
     ]
   ],
   "counts": {
-    "arabica": 121,
+    "arabica": 140,
     "canephora": 76,
-    "documented": 172,
-    "edges": 125,
-    "debated": 49
+    "documented": 195,
+    "edges": 129,
+    "debated": 53
   },
   "rarityMethod": {
     "version": "1.0",
