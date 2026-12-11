@@ -53,3 +53,7 @@ Foil global sur le recto des cartes standard Holo, Reverse, Gold et Obscure Pris
 ### Lot 01 : lancement direct de la préversion
 
 Un lanceur HTML autonome fourni à Raph ouvre la vraie page Netlify avec les cinq WebP optimisés dans le fragment d’URL. Le module les récupère uniquement sur deploy-preview-13--kissasoko.netlify.app, efface le fragment, vérifie les identifiants et le format et les conserve dans localStorage si possible. Aucun transfert au serveur, aucune publication des photos, aucun changement des données de l’atlas. Le bouton Retirer les photos efface aussi le lot local. Les crédits et droits restent à établir avant publication générale.
+
+### Lanceur V9
+
+Remplace la navigation à très long fragment par une ouverture de fenêtre et un transfert postMessage du lot après handshake avec jeton aléatoire. Le récepteur n’est actif que sur la préversion #13, exige l’opener et le jeton, valide les cinq identifiants et renvoie un accusé de réception. Le lanceur envoie les images uniquement à l’origine Netlify exacte. Aucun fichier publié ; le lot reste en stockage navigateur. L’ancien fragment reste compatible.
