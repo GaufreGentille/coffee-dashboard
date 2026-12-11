@@ -69,3 +69,7 @@ Le navigateur ne déclenchait pas nécessairement le chargement lazy d’une ima
 ### V12 : rareté et dégustation, carte agrandie
 
 Indice éditorial de rareté à cinq niveaux, sources et justification par carte, distinct des finitions et de la controverse. Les quatorze cartes ont une estimation révisable, sans recensement mondial. Descripteurs de lots déclarés et observations de sélection distincts. Aucune note aromatique inventée pour les clones non documentés. La loupe déplace la carte entière dans un dialogue natif, conserve le recto/verso et les effets, puis la remet dans la grille. Corpus synchronisé avec main ; photos conservées en preview uniquement.
+
+### V13 : lot 02 et foil diffus
+
+Cinq photos associées selon leurs noms d’origine, sans interversion stylistique. Pink Bourbon, Mibirizi, Pacas, Laurina Full Art, BP 936. Droits/identification à confirmer, préversion uniquement. Retrait des gradients répétitifs de la couche holo active, remplacement par nappes radiales et linéaires douces ; masque spécifique Laurina (fruits rouges et tracé branches), à vérifier à l’écran. Aucun transfert manuel. Les crédits provisoires restent au verso.

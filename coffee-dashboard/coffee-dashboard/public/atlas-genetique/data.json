@@ -1260,7 +1260,17 @@
         "number": "008",
         "edition": "Origines",
         "finish": "mat",
-        "rarity": "Peu commun"
+        "rarity": "Peu commun",
+        "art": {
+          "file": "/herbarium/art/008_pacas.webp",
+          "position": "52% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       },
       "history": [
         {
@@ -2673,7 +2683,17 @@
         "number": "007",
         "edition": "Obscure",
         "finish": "prism",
-        "rarity": "Très rare"
+        "rarity": "Très rare",
+        "art": {
+          "file": "/herbarium/art/007_mibirizi.webp",
+          "position": "48% 50%",
+          "layout": "obscure",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       },
       "rarityAssessment": {
         "level": 4,
@@ -2970,8 +2990,18 @@
       "collectible": {
         "number": "009",
         "edition": "Origines",
-        "finish": "emboss",
-        "rarity": "Très rare"
+        "finish": "gold",
+        "rarity": "Très rare",
+        "art": {
+          "file": "/herbarium/art/009_laurina.webp",
+          "position": "43% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       },
       "rarityAssessment": {
         "level": 4,
@@ -3078,7 +3108,17 @@
         "finish": "reverse",
         "place": "Colombie · lieu de culture",
         "placeSource": "pxlCol",
-        "rarity": "Rare"
+        "rarity": "Rare",
+        "art": {
+          "file": "/herbarium/art/005_pink_bourbon.webp",
+          "position": "50% 50%",
+          "layout": "obscure",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       },
       "rarityAssessment": {
         "level": 3,
@@ -3483,7 +3523,17 @@
         "number": "010",
         "edition": "Canephora",
         "finish": "holo",
-        "rarity": "Peu commun"
+        "rarity": "Peu commun",
+        "art": {
+          "file": "/herbarium/art/010_bp936.webp",
+          "position": "67% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       },
       "rarityAssessment": {
         "level": 2,
