@@ -5,6 +5,7 @@ import CommunityPage from './components/CommunityPage'
 import { gearVisual } from './lib/gearVisual.mjs'
 import { useCommunityAuth } from './components/CommunityAuth'
 import HomePage from './HomePage'
+import { useTwitchLive, TwitchLiveBadge, TwitchLiveDock } from './components/TwitchLive'
 import SiteMenu from './components/SiteMenu'
 import SiteFooter from './components/SiteFooter'
 import KoFiLink from './components/KoFiLink'
@@ -841,7 +842,7 @@ function OriginsPage({ harvestData, harvestLoading, harvestError }) {
   )
 }
 
-function SiteHeader({ tab, setTab, refresh, lastRefresh, onMenu, menuOpen }) {
+function SiteHeader({ tab, setTab, refresh, lastRefresh, onMenu, menuOpen, live, onLive }) {
   const nav = NAV_TABS
   return (
     <header className="ks-site-header">
@@ -856,6 +857,7 @@ function SiteHeader({ tab, setTab, refresh, lastRefresh, onMenu, menuOpen }) {
       </nav>
 
       <div className="ks-site-actions">
+        <TwitchLiveBadge live={live} onOpen={onLive} />
         <KoFiLink />
         {lastRefresh && <span className="ks-last-refresh">MAJ {lastRefresh}</span>}
         <button onClick={refresh} aria-label="Actualiser les données" title="Actualiser">↺</button>
@@ -933,6 +935,10 @@ export default function App() {
   const [tab, setTab] = useState('home')
   const [lastRefresh, setLastRefresh] = useState(null)
   const [menuOpen, setMenuOpen] = useState(false)
+  const live = useTwitchLive()
+  const [liveOpen, setLiveOpen] = useState(false)
+  useEffect(() => { if (!live) setLiveOpen(false) }, [live])
+  const openLive = useCallback(() => setLiveOpen(true), [])
   const [aiDisclosureOpen, setAIDisclosureOpen] = useState(() => !hasSeenAIDisclosure())
   const dismissAIDisclosure = useCallback(() => {
     rememberAIDisclosure()
@@ -998,6 +1004,7 @@ export default function App() {
           menuOpen={menuOpen}
           navTabs={NAV_TABS}
           news={news} markets={markets} harvest={harvest}
+          live={live} onLive={openLive}
         />
       ) : (
         <>
@@ -1006,6 +1013,7 @@ export default function App() {
             setTab={setTab}
             refresh={refresh}
             lastRefresh={lastRefresh}
+            live={live} onLive={openLive}
             onMenu={() => setMenuOpen(v => !v)}
             menuOpen={menuOpen}
           />
@@ -1063,6 +1071,7 @@ export default function App() {
           </main>
         </>
       )}
+      {live && liveOpen && <TwitchLiveDock stream={live} onClose={() => setLiveOpen(false)} />}
       <SiteFooter onOpenAIDisclosure={reopenAIDisclosure} />
     </div>
   )

@@ -27,7 +27,7 @@
     #   img-src https:  les visuels des actus, de la science et du matériel
     #                   viennent de nombreux sites
     #   supabase.co     connexion des membres, Comptoir, votes
-    Content-Security-Policy-Report-Only = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' blob:; font-src 'self' data:; connect-src 'self' https://*.supabase.co wss://*.supabase.co; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; report-uri /.netlify/functions/csp-report"
+    Content-Security-Policy-Report-Only = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' blob:; font-src 'self' data:; connect-src 'self' https://*.supabase.co wss://*.supabase.co; frame-src 'self' https://player.twitch.tv; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; report-uri /.netlify/functions/csp-report"
 
 # La page de connexion ne doit jamais être mise en cache ni indexée.
 [[headers]]
