@@ -214,6 +214,311 @@
       "label": "WCR · BRS 2314, évaluations sensorielles Embrapa",
       "url": "https://varieties.worldcoffeeresearch.org/varieties/brs-2314",
       "kind": "Fiche de sélection · profil sensoriel"
+    },
+    "incaper_tech": {
+      "label": "Incaper · Cultivars Conilon de l’Espírito Santo",
+      "url": "https://incaper.es.gov.br/cafeicultura-tecnologias",
+      "kind": "Sélectionneur · catalogue technique"
+    },
+    "embrapa_amazon": {
+      "label": "Embrapa · Robustas amazônicos",
+      "url": "https://www.embrapa.br/en/inteligencia-estrategica-para-pequenos-negocios/cafes-especiais-robustas-amazonicos",
+      "kind": "Sélectionneur"
+    },
+    "incaper_clonal_2019": {
+      "label": "Silva et al. (2023) · Jardins clonaux Conilon",
+      "url": "https://www.scielo.br/j/pab/a/V4JT9XvZJN6qnHKkMxNKdMg/?ilang=en&lang=en",
+      "kind": "Article scientifique"
+    },
+    "amazonian_2020": {
+      "label": "Amazonian Robustas (2020) · description et sélection des cultivars",
+      "url": "https://www.scielo.br/j/cbab/a/7tDrbhMfjzYDFFTXSVttXDt/?lang=en",
+      "kind": "Article scientifique · table des croisements à recouper"
+    },
+    "cirad_laurina": {
+      "label": "CIRAD · Morphologie et histologie de la mutation Laurina",
+      "url": "https://publications.cirad.fr/une_notice.php?dk=573264",
+      "kind": "Article scientifique"
+    },
+    "madoi_laurina": {
+      "label": "MADOI · Une histoire du Bourbon pointu",
+      "url": "https://museesreunion.fr/madoi/actualites-et-savoirs-du-madoi/une-histoire-du-cafe-bourbon-pointu/",
+      "kind": "Histoire documentée"
+    },
+    "w_bp-534": {
+      "label": "WCR · BP 534",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/bp-534",
+      "kind": "Fiche de sélection"
+    },
+    "w_bp-936": {
+      "label": "WCR · BP 936",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/bp-936",
+      "kind": "Fiche de sélection"
+    },
+    "w_bp-939": {
+      "label": "WCR · BP 939",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/bp-939",
+      "kind": "Fiche de sélection"
+    },
+    "w_sa-237": {
+      "label": "WCR · SA 237",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/sa-237",
+      "kind": "Fiche de sélection"
+    },
+    "w_brs-1216": {
+      "label": "WCR · BRS 1216",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/brs-1216",
+      "kind": "Fiche de sélection"
+    },
+    "w_brs-2299": {
+      "label": "WCR · BRS 2299",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/brs-2299",
+      "kind": "Fiche de sélection"
+    },
+    "w_brs-2336": {
+      "label": "WCR · BRS 2336",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/brs-2336",
+      "kind": "Fiche de sélection"
+    },
+    "w_brs-2357": {
+      "label": "WCR · BRS 2357",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/brs-2357",
+      "kind": "Fiche de sélection"
+    },
+    "w_brs-3137": {
+      "label": "WCR · BRS 3137",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/brs-3137",
+      "kind": "Fiche de sélection"
+    },
+    "w_brs-3193": {
+      "label": "WCR · BRS 3193",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/brs-3193",
+      "kind": "Fiche de sélection"
+    },
+    "w_brs-3210": {
+      "label": "WCR · BRS 3210",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/brs-3210",
+      "kind": "Fiche de sélection"
+    },
+    "w_brs-3213": {
+      "label": "WCR · BRS 3213",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/brs-3213",
+      "kind": "Fiche de sélection"
+    },
+    "w_brs-3220": {
+      "label": "WCR · BRS 3220",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/brs-3220",
+      "kind": "Fiche de sélection"
+    },
+    "w_tr4": {
+      "label": "WCR · TR4",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/tr4",
+      "kind": "Fiche de sélection"
+    },
+    "w_tr9": {
+      "label": "WCR · TR9",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/tr9",
+      "kind": "Fiche de sélection"
+    },
+    "w_tr11": {
+      "label": "WCR · TR11",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/tr11",
+      "kind": "Fiche de sélection"
+    },
+    "w_xanh-lun": {
+      "label": "WCR · XANH-LUN",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/xanh-lun",
+      "kind": "Fiche de sélection"
+    },
+    "w_inifap-00-24": {
+      "label": "WCR · INIFAP-00-24",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/inifap-00-24",
+      "kind": "Fiche de sélection"
+    },
+    "w_inifap-00-28": {
+      "label": "WCR · INIFAP-00-28",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/inifap-00-28",
+      "kind": "Fiche de sélection"
+    },
+    "w_inifap-95-9": {
+      "label": "WCR · INIFAP-95-9",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/inifap-95-9",
+      "kind": "Fiche de sélection"
+    },
+    "w_inifap-97-14": {
+      "label": "WCR · INIFAP-97-14",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/inifap-97-14",
+      "kind": "Fiche de sélection"
+    },
+    "w_inifap-97-15": {
+      "label": "WCR · INIFAP-97-15",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/inifap-97-15",
+      "kind": "Fiche de sélection"
+    },
+    "w_kr-1": {
+      "label": "WCR · NARO-Kituza Robusta 1",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/kr-1",
+      "kind": "Fiche de sélection"
+    },
+    "w_kr-2": {
+      "label": "WCR · NARO-Kituza Robusta 2",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/kr-2",
+      "kind": "Fiche de sélection"
+    },
+    "w_kr-3": {
+      "label": "WCR · NARO-Kituza Robusta 3",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/kr-3",
+      "kind": "Fiche de sélection"
+    },
+    "w_kr-4": {
+      "label": "WCR · NARO-Kituza Robusta 4",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/kr-4",
+      "kind": "Fiche de sélection"
+    },
+    "w_kr-5": {
+      "label": "WCR · NARO-Kituza Robusta 5",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/kr-5",
+      "kind": "Fiche de sélection"
+    },
+    "w_kr-6": {
+      "label": "WCR · NARO-Kituza Robusta 6",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/kr-6",
+      "kind": "Fiche de sélection"
+    },
+    "w_kr-7": {
+      "label": "WCR · NARO-Kituza Robusta 7",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/kr-7",
+      "kind": "Fiche de sélection"
+    },
+    "w_kr-8": {
+      "label": "WCR · NARO-Kituza Robusta 8",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/kr-8",
+      "kind": "Fiche de sélection"
+    },
+    "w_kr-9": {
+      "label": "WCR · NARO-Kituza Robusta 9",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/kr-9",
+      "kind": "Fiche de sélection"
+    },
+    "w_kr-10": {
+      "label": "WCR · NARO-Kituza Robusta 10",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/kr-10",
+      "kind": "Fiche de sélection"
+    },
+    "w_roubi-1": {
+      "label": "WCR · Roubi 1",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/roubi-1",
+      "kind": "Fiche de sélection"
+    },
+    "w_roubi-2": {
+      "label": "WCR · Roubi 2",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/roubi-2",
+      "kind": "Fiche de sélection"
+    },
+    "w_roubi-4": {
+      "label": "WCR · Roubi 4",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/roubi-4",
+      "kind": "Fiche de sélection"
+    },
+    "w_roubi-5": {
+      "label": "WCR · Roubi 5",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/roubi-5",
+      "kind": "Fiche de sélection"
+    },
+    "w_roubi-6": {
+      "label": "WCR · Roubi 6",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/roubi-6",
+      "kind": "Fiche de sélection"
+    },
+    "w_roubi-7": {
+      "label": "WCR · Roubi 7",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/roubi-7",
+      "kind": "Fiche de sélection"
+    },
+    "w_roubi-8": {
+      "label": "WCR · Roubi 8",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/roubi-8",
+      "kind": "Fiche de sélection"
+    },
+    "w_roubi-9": {
+      "label": "WCR · Roubi 9",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/roubi-9",
+      "kind": "Fiche de sélection"
+    },
+    "w_roubi-10": {
+      "label": "WCR · Roubi 10",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/roubi-10",
+      "kind": "Fiche de sélection"
+    },
+    "w_perdenia": {
+      "label": "WCR · Perdenia",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/perdenia",
+      "kind": "Fiche de sélection"
+    },
+    "w_sln-1-r": {
+      "label": "WCR · Sln.1R",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/sln-1-r",
+      "kind": "Fiche de sélection"
+    },
+    "w_sln-2-r": {
+      "label": "WCR · Sln.2R",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/sln-2-r",
+      "kind": "Fiche de sélection"
+    },
+    "w_sln-3-r": {
+      "label": "WCR · Sln.3R",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/sln-3-r",
+      "kind": "Fiche de sélection"
+    },
+    "w_t5175": {
+      "label": "WCR · T5175",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/t5175",
+      "kind": "Fiche de sélection"
+    },
+    "w_T8667": {
+      "label": "WCR · T8667",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/T8667",
+      "kind": "Fiche de sélection"
+    },
+    "w_costa-rica-95": {
+      "label": "WCR · Costa Rica 95",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/costa-rica-95",
+      "kind": "Fiche de sélection"
+    },
+    "w_catisic": {
+      "label": "WCR · Catisic",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/catisic",
+      "kind": "Fiche de sélection"
+    },
+    "w_ihcafe-90": {
+      "label": "WCR · IHCAFE 90",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/ihcafe-90",
+      "kind": "Fiche de sélection"
+    },
+    "w_lempira": {
+      "label": "WCR · Lempira",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/lempira",
+      "kind": "Fiche de sélection"
+    },
+    "w_oro-azteca": {
+      "label": "WCR · Oro Azteca",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/oro-azteca",
+      "kind": "Fiche de sélection"
+    },
+    "w_anacafe-14": {
+      "label": "WCR · Anacafé 14",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/anacafe-14",
+      "kind": "Fiche de sélection"
+    },
+    "w_batian": {
+      "label": "WCR · Batian",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/batian",
+      "kind": "Fiche de sélection"
+    },
+    "w_ruiru-11": {
+      "label": "WCR · Ruiru 11",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/ruiru-11",
+      "kind": "Fiche de sélection"
     }
   },
   "groups": {
@@ -1051,10 +1356,10 @@
       "country": "",
       "alias": "",
       "status": "documenté",
-      "note": "Matériel apparenté à Catimor ; filiation exacte à compléter.",
+      "note": "Descendance de Caturra × HDT 832/1 ; matériel F3 reçu par CATIE dans les années 1970, non uniforme.",
       "sources": [
-        "wA",
-        "rdA"
+        "w_t5175",
+        "wScope"
       ]
     },
     {
@@ -1066,10 +1371,10 @@
       "country": "",
       "alias": "",
       "status": "documenté",
-      "note": "Matériel apparenté à Catimor ; filiation exacte à compléter.",
+      "note": "Population de sélection Catimor issue de Caturra × HDT 832/1 ; matériel F5 introduit à CATIE en 1978, croisement H26.",
       "sources": [
-        "wA",
-        "rdA"
+        "w_T8667",
+        "wScope"
       ]
     },
     {
@@ -1090,28 +1395,33 @@
       "id": "anacafe-14",
       "species": "arabica",
       "name": "Anacafé 14",
-      "kind": "À préciser",
-      "group": "",
-      "country": "",
+      "kind": "Population sélectionnée",
+      "group": "Catimor",
+      "country": "Guatemala",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "à arbitrer",
+      "note": "Croisement naturel supposé autour de 1980 à Chiquimula, entre un Catimor et Pacamara. WCR ne considère pas le matériel uniforme et stable.",
       "sources": [
-        "wA"
-      ]
+        "w_anacafe-14",
+        "wScope"
+      ],
+      "controversy": "Parenté historique proposée, non établie définitivement."
     },
     {
       "id": "batian",
       "species": "arabica",
       "name": "Batian",
-      "kind": "À préciser",
-      "group": "",
-      "country": "",
+      "kind": "Cultivar composite",
+      "group": "Introgression",
+      "country": "Kenya",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Mélange de trois lignées pures obtenues par sélection dans les générations F5 de parents mâles utilisés pour certaines descendances Ruiru 11. Batian n’est pas un enfant direct de Ruiru 11.",
       "sources": [
-        "wA"
+        "w_batian"
+      ],
+      "related": [
+        "ruiru-11"
       ]
     },
     {
@@ -1174,28 +1484,30 @@
       "id": "catisic",
       "species": "arabica",
       "name": "Catisic",
-      "kind": "À préciser",
-      "group": "",
-      "country": "",
+      "kind": "Lignée sélectionnée",
+      "group": "Catimor",
+      "country": "Salvador",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Sélection généalogique ISIC/PROMECAFE ; matériel Catimor adapté aux sols acides.",
       "sources": [
-        "wA"
+        "w_catisic",
+        "w_T8667"
       ]
     },
     {
       "id": "costa-rica-95",
       "species": "arabica",
       "name": "Costa Rica 95",
-      "kind": "À préciser",
-      "group": "",
-      "country": "",
+      "kind": "Lignée sélectionnée",
+      "group": "Catimor",
+      "country": "Costa Rica",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Sélection nationale issue de T8667 ; sensibilité à certaines races de rouille désormais documentée.",
       "sources": [
-        "wA"
+        "w_costa-rica-95",
+        "w_T8667"
       ]
     },
     {
@@ -1258,14 +1570,15 @@
       "id": "ihcafe-90",
       "species": "arabica",
       "name": "IHCAFE 90",
-      "kind": "À préciser",
-      "group": "",
-      "country": "",
+      "kind": "Lignée sélectionnée",
+      "group": "Catimor",
+      "country": "Honduras",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Sélection du programme IHCAFE issue de T5175.",
       "sources": [
-        "wA"
+        "w_ihcafe-90",
+        "w_t5175"
       ]
     },
     {
@@ -1314,15 +1627,18 @@
       "id": "lempira",
       "species": "arabica",
       "name": "Lempira",
-      "kind": "À préciser",
-      "group": "",
-      "country": "",
+      "kind": "Lignée sélectionnée",
+      "group": "Catimor",
+      "country": "Honduras",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "à arbitrer",
+      "note": "WCR attribue son origine à T5175 dans sa fiche, mais cite T8667 dans l’historique de ce dernier. Parenté immédiate à arbitrer.",
       "sources": [
-        "wA"
-      ]
+        "w_lempira",
+        "w_t5175",
+        "w_T8667"
+      ],
+      "controversy": "Deux populations de sélection citées par WCR pour Lempira ; le fond Catimor est établi, le matériel immédiat reste à vérifier."
     },
     {
       "id": "mibirizi",
@@ -1402,14 +1718,26 @@
       "id": "oro-azteca",
       "species": "arabica",
       "name": "Oro Azteca",
-      "kind": "À préciser",
-      "group": "",
-      "country": "",
+      "kind": "Lignée sélectionnée",
+      "group": "Catimor",
+      "country": "Mexique",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Sélection généalogique INIFAP diffusée en 1995 ; ascendance Caturra × HDT 832/1.",
       "sources": [
-        "wA"
+        "w_oro-azteca"
+      ],
+      "agronomy": [
+        {
+          "label": "Adaptation",
+          "value": "Zones chaudes et sols acides",
+          "source": "w_oro-azteca"
+        },
+        {
+          "label": "Ojo de gallo",
+          "value": "Sensible",
+          "source": "w_oro-azteca"
+        }
       ]
     },
     {
@@ -1458,14 +1786,18 @@
       "id": "ruiru-11",
       "species": "arabica",
       "name": "Ruiru 11",
-      "kind": "À préciser",
-      "group": "",
-      "country": "",
+      "kind": "Hybride composite",
+      "group": "F1 introgressé",
+      "country": "Kenya",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Programme de sélection de Ruiru visant notamment la résistance à l’anthracnose des baies (CBD). Ensemble de croisements F1 ; les parents exacts varient selon les combinaisons.",
       "sources": [
-        "wA"
+        "w_ruiru-11",
+        "w_batian"
+      ],
+      "related": [
+        "batian"
       ]
     },
     {
@@ -1556,16 +1888,34 @@
       "id": "laurina",
       "species": "arabica",
       "name": "Laurina",
-      "kind": "À préciser",
-      "group": "",
-      "country": "",
-      "alias": "",
-      "status": "index",
-      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "kind": "Mutation",
+      "group": "Typica / Bourbon",
+      "country": "La Réunion",
+      "alias": "Bourbon pointu",
+      "status": "documenté",
+      "note": "Mutation naturelle de Bourbon, caractérisée par des entre-nœuds courts, une silhouette conique et une teneur en caféine réduite.",
       "sources": [
-        "book",
-        "pxl"
-      ]
+        "cirad_laurina",
+        "madoi_laurina"
+      ],
+      "agronomy": [
+        {
+          "label": "Caféine",
+          "value": "Teneur naturellement réduite par rapport au Bourbon",
+          "source": "cirad_laurina"
+        },
+        {
+          "label": "Morphologie",
+          "value": "Port compact pyramidal",
+          "source": "cirad_laurina"
+        }
+      ],
+      "collectible": {
+        "number": "009",
+        "edition": "Origines",
+        "finish": "emboss",
+        "rarity": null
+      }
     },
     {
       "id": "blue-mountain",
@@ -1716,16 +2066,16 @@
       "id": "maracaturra",
       "species": "arabica",
       "name": "Maracaturra",
-      "kind": "À préciser",
-      "group": "",
-      "country": "",
+      "kind": "Croisement naturel supposé",
+      "group": "Typica / Bourbon",
+      "country": "Nicaragua",
       "alias": "",
-      "status": "index",
-      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "status": "à arbitrer",
+      "note": "WCR propose un croisement Caturra × Maragogipe survenu au Nicaragua. Parenté probable, non vérifiée ici sur du matériel génotypé.",
       "sources": [
-        "book",
-        "pxl"
-      ]
+        "w_pacamara"
+      ],
+      "controversy": "Filiation présumée, à confirmer sur des accessions identifiées."
     },
     {
       "id": "castillo",
@@ -1896,70 +2246,159 @@
       "id": "bp-534",
       "species": "canephora",
       "name": "BP 534",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Sélection clonale",
+      "group": "Congo (WCR)",
       "country": "Indonésie",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "ICCRI a sélectionné l’arbre nº 6 dans une population Congolensis à Jember (Java oriental). Parenté individuelle non identifiée.",
       "sources": [
-        "wC"
+        "w_bp-534"
+      ],
+      "agronomy": [
+        {
+          "label": "Altitude de référence",
+          "value": "400–900 m",
+          "source": "w_bp-534"
+        },
+        {
+          "label": "Milieu",
+          "value": "Climat humide",
+          "source": "w_bp-534"
+        },
+        {
+          "label": "Morphologie",
+          "value": "Entre-nœuds courts",
+          "source": "w_bp-534"
+        },
+        {
+          "label": "Nématode P. coffeae",
+          "value": "Sensible",
+          "source": "w_bp-534"
+        }
       ]
     },
     {
       "id": "bp-936",
       "species": "canephora",
       "name": "BP 936",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Sélection clonale",
+      "group": "Congo (WCR)",
       "country": "Indonésie",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Issu de SA 164-11 × BP 42, après sélection généalogique. Arbre sélectionné SA mb 54, commercialisé sous BP 936.",
       "sources": [
-        "wC"
-      ]
+        "w_bp-936"
+      ],
+      "agronomy": [
+        {
+          "label": "Adaptation",
+          "value": "Milieux humides ; agroforesterie",
+          "source": "w_bp-936"
+        },
+        {
+          "label": "Nématode P. coffeae",
+          "value": "Sensible",
+          "source": "w_bp-936"
+        }
+      ],
+      "collectible": {
+        "number": "010",
+        "edition": "Canephora",
+        "finish": "holo",
+        "rarity": null
+      }
     },
     {
       "id": "bp-939",
       "species": "canephora",
       "name": "BP 939",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Sélection clonale",
+      "group": "Congo (WCR)",
       "country": "Indonésie",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Issu de BP 42 × SA 1366 ; sélection SA mb 38.",
       "sources": [
-        "wC"
+        "w_bp-939"
+      ],
+      "agronomy": [
+        {
+          "label": "Adaptation",
+          "value": "Bonne performance en milieu sec",
+          "source": "w_bp-939"
+        }
       ]
     },
     {
       "id": "brs-1216",
       "species": "canephora",
       "name": "BRS 1216",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Sélection clonale",
+      "group": "Guinea × Congo (WCR)",
       "country": "Brésil",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Embrapa : croisement contrôlé réalisé en 2004 entre Robusta 1675 et Encapa 03 ; sélection après six récoltes à Ouro Preto do Oeste.",
       "sources": [
-        "wC"
-      ]
+        "w_brs-1216",
+        "embrapa_amazon"
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Tiges rigides",
+          "source": "w_brs-1216"
+        },
+        {
+          "label": "Grains",
+          "value": "Gros",
+          "source": "w_brs-1216"
+        },
+        {
+          "label": "Rouille et nématodes",
+          "value": "Résistance rapportée",
+          "source": "w_brs-1216"
+        },
+        {
+          "label": "Productivité",
+          "value": "Élevée dans les essais du sélectionneur",
+          "source": "w_brs-1216"
+        }
+      ],
+      "collectible": {
+        "number": "011",
+        "edition": "Canephora",
+        "finish": "holo",
+        "rarity": null
+      }
     },
     {
       "id": "brs-2299",
       "species": "canephora",
       "name": "BRS 2299",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Sélection clonale",
+      "group": "Guinea × Congo (WCR)",
       "country": "Brésil",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone sélectionné en 1998 en Rondônia ; évalué sur huit récoltes. Composant de BRS Ouro Preto selon WCR.",
       "sources": [
-        "wC"
+        "w_brs-2299",
+        "embrapa_amazon"
+      ],
+      "agronomy": [
+        {
+          "label": "Rouille",
+          "value": "Résistance rapportée",
+          "source": "w_brs-2299"
+        },
+        {
+          "label": "Vent",
+          "value": "Défoliation possible",
+          "source": "w_brs-2299"
+        }
       ]
     },
     {
@@ -1997,468 +2436,680 @@
         ],
         "context": "Descripteurs rapportés dans les évaluations brésiliennes Embrapa reprises par WCR ; résultat dépendant des conditions de culture et de préparation.",
         "source": "w_brs2314_sensory"
-      }
+      },
+      "agronomy": [
+        {
+          "label": "Compatibilité pollinique",
+          "value": "Groupe II ; associer des clones des groupes I et III",
+          "source": "w_brs-2314"
+        }
+      ]
     },
     {
       "id": "brs-2336",
       "species": "canephora",
       "name": "BRS 2336",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Sélection clonale",
+      "group": "Guinea × Congo (WCR)",
       "country": "Brésil",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Génotype issu d’un croisement naturel entre matériels Conilon et Robusta ; parents individuels non nommés dans la fiche WCR.",
       "sources": [
-        "wC"
+        "w_brs-2336",
+        "embrapa_amazon"
+      ],
+      "agronomy": [
+        {
+          "label": "Grains",
+          "value": "Grosse taille recherchée",
+          "source": "w_brs-2336"
+        }
       ]
     },
     {
       "id": "brs-2357",
       "species": "canephora",
       "name": "BRS 2357",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Sélection clonale",
+      "group": "Guinea × Congo (WCR)",
       "country": "Brésil",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone repéré en 1998 en Rondônia, intégré à BRS Ouro Preto. Entre-nœuds courts.",
       "sources": [
-        "wC"
+        "w_brs-2357",
+        "embrapa_amazon"
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_brs-2357"
+        },
+        {
+          "label": "Densité",
+          "value": "Plantation rapprochée possible selon WCR",
+          "source": "w_brs-2357"
+        }
       ]
     },
     {
       "id": "brs-3137",
       "species": "canephora",
       "name": "BRS 3137",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Sélection clonale",
+      "group": "Guinea × Congo (WCR)",
       "country": "Brésil",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Sélection en exploitation en 2001 ; onze récoltes d’évaluation par Embrapa. Croisement naturel Conilon–Robusta, parents inconnus.",
       "sources": [
-        "wC"
+        "w_brs-3137",
+        "embrapa_amazon"
+      ],
+      "agronomy": [
+        {
+          "label": "Sécheresse",
+          "value": "Performances intéressantes en milieu sec",
+          "source": "w_brs-3137"
+        },
+        {
+          "label": "Grains",
+          "value": "Petits",
+          "source": "w_brs-3137"
+        },
+        {
+          "label": "Tiges",
+          "value": "Souples sous le poids des fruits",
+          "source": "w_brs-3137"
+        }
       ]
     },
     {
       "id": "brs-3193",
       "species": "canephora",
       "name": "BRS 3193",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Sélection clonale",
+      "group": "Guinea × Congo (WCR)",
       "country": "Brésil",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Sélection de 1998. Testé avec les clones de BRS Ouro Preto mais non retenu dans sa composition. Parents individuels inconnus.",
       "sources": [
-        "wC"
+        "w_brs-3193",
+        "embrapa_amazon"
+      ],
+      "agronomy": [
+        {
+          "label": "Maturation",
+          "value": "Uniforme",
+          "source": "w_brs-3193"
+        },
+        {
+          "label": "Productivité",
+          "value": "Montée en production progressive",
+          "source": "w_brs-3193"
+        }
       ]
     },
     {
       "id": "brs-3210",
       "species": "canephora",
       "name": "BRS 3210",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Sélection clonale",
+      "group": "Guinea × Congo (WCR)",
       "country": "Brésil",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Sélection de 2001 en Rondônia, issue de pollinisation naturelle entre matériels Conilon et Robusta.",
       "sources": [
-        "wC"
+        "w_brs-3210",
+        "embrapa_amazon"
+      ],
+      "agronomy": [
+        {
+          "label": "Adaptation",
+          "value": "Amazonie occidentale",
+          "source": "w_brs-3210"
+        },
+        {
+          "label": "Grains",
+          "value": "Taille intéressante",
+          "source": "w_brs-3210"
+        }
       ]
     },
     {
       "id": "brs-3213",
       "species": "canephora",
       "name": "BRS 3213",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Sélection clonale",
+      "group": "Guinea × Congo (WCR)",
       "country": "Brésil",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Origine rapportée : pollinisation naturelle entre Conilon et Robusta ; parents non individualisés.",
       "sources": [
-        "wC"
+        "w_brs-3213",
+        "embrapa_amazon"
+      ],
+      "agronomy": [
+        {
+          "label": "Compatibilité",
+          "value": "Groupe III selon WCR ; associer des clones I et II",
+          "source": "w_brs-3213"
+        }
       ]
     },
     {
       "id": "brs-3220",
       "species": "canephora",
       "name": "BRS 3220",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
       "country": "Brésil",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "à arbitrer",
+      "note": "Sélection et description de l’identité parentale à consolider : le catalogue WCR et la publication de sélection de 2020 nécessitent un recoupement.",
       "sources": [
-        "wC"
-      ]
+        "w_brs-3220",
+        "embrapa_amazon",
+        "amazonian_2020"
+      ],
+      "agronomy": [
+        {
+          "label": "Compatibilité",
+          "value": "Groupe III selon WCR",
+          "source": "w_brs-3220"
+        }
+      ],
+      "controversy": "La table des croisements de la publication de sélection mentionne Emcapa03 × IAC 1675 ; la notice WCR doit être rapprochée du document original avant de dessiner une filiation."
     },
     {
       "id": "inifap-00-24",
       "species": "canephora",
       "name": "INIFAP 00-24",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
       "country": "Mexique",
-      "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "alias": "Clon 24",
+      "status": "documenté",
+      "note": "Port compact ; adapté à la côte du Chiapas. Parenté directe non établie dans cette notice.",
       "sources": [
-        "wC"
+        "w_inifap-00-24"
       ]
     },
     {
       "id": "inifap-00-28",
       "species": "canephora",
       "name": "INIFAP 00-28",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
       "country": "Mexique",
-      "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "alias": "Clon 28",
+      "status": "documenté",
+      "note": "Port haut, fruits et feuilles développés. Parenté directe non établie dans cette notice.",
       "sources": [
-        "wC"
+        "w_inifap-00-28"
       ]
     },
     {
       "id": "inifap-95-9",
       "species": "canephora",
       "name": "INIFAP 95-9",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Sélection clonale",
+      "group": "Congo (WCR)",
       "country": "Mexique",
-      "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "alias": "Clon Romex 51",
+      "status": "documenté",
+      "note": "Gros fruits ; sensibilité aux foreurs de rameaux. Parenté directe non établie dans cette notice.",
       "sources": [
-        "wC"
+        "w_inifap-95-9"
       ]
     },
     {
       "id": "inifap-97-14",
       "species": "canephora",
       "name": "INIFAP 97-14",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Sélection clonale",
+      "group": "Congo (WCR)",
       "country": "Mexique",
-      "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "alias": "Clon 14",
+      "status": "documenté",
+      "note": "Introduit en 1997 dans le cadre d’une collaboration INIFAP–Nestlé ; sensibilité aux foreurs et à l’anthracnose. Parenté directe non établie dans cette notice.",
       "sources": [
-        "wC"
+        "w_inifap-97-14"
       ]
     },
     {
       "id": "inifap-97-15",
       "species": "canephora",
       "name": "INIFAP 97-15",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
       "country": "Mexique",
-      "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "alias": "Clon 15",
+      "status": "documenté",
+      "note": "Port haut ; adaptation aux régions côtières du Chiapas et de Veracruz. Parenté directe non établie dans cette notice.",
       "sources": [
-        "wC"
+        "w_inifap-97-15"
       ]
     },
     {
       "id": "naro-kituza-robusta-1",
       "species": "canephora",
       "name": "NARO-Kituza Robusta 1",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
       "country": "Ouganda",
       "alias": "KR1",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone ougandais de la série KR, sélectionné pour la résistance à la trachéomycose du caféier (Coffee Wilt Disease, d’origine fongique). Parenté individuelle à compléter.",
       "sources": [
-        "wC"
+        "w_kr-1"
+      ],
+      "agronomy": [
+        {
+          "label": "Trachéomycose (CWD)",
+          "value": "Résistance rapportée par le programme de sélection",
+          "source": "w_kr-1"
+        }
       ]
     },
     {
       "id": "naro-kituza-robusta-2",
       "species": "canephora",
       "name": "NARO-Kituza Robusta 2",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
       "country": "Ouganda",
       "alias": "KR2",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone ougandais de la série KR, sélectionné pour la résistance à la trachéomycose du caféier (Coffee Wilt Disease, d’origine fongique). Parenté individuelle à compléter.",
       "sources": [
-        "wC"
+        "w_kr-2"
+      ],
+      "agronomy": [
+        {
+          "label": "Trachéomycose (CWD)",
+          "value": "Résistance rapportée par le programme de sélection",
+          "source": "w_kr-2"
+        }
       ]
     },
     {
       "id": "naro-kituza-robusta-3",
       "species": "canephora",
       "name": "NARO-Kituza Robusta 3",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
       "country": "Ouganda",
       "alias": "KR3",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone ougandais de la série KR, sélectionné pour la résistance à la trachéomycose du caféier (Coffee Wilt Disease, d’origine fongique). Parenté individuelle à compléter.",
       "sources": [
-        "wC"
+        "w_kr-3"
+      ],
+      "agronomy": [
+        {
+          "label": "Trachéomycose (CWD)",
+          "value": "Résistance rapportée par le programme de sélection",
+          "source": "w_kr-3"
+        }
       ]
     },
     {
       "id": "naro-kituza-robusta-4",
       "species": "canephora",
       "name": "NARO-Kituza Robusta 4",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
       "country": "Ouganda",
       "alias": "KR4",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone ougandais de la série KR, sélectionné pour la résistance à la trachéomycose du caféier (Coffee Wilt Disease, d’origine fongique). Parenté individuelle à compléter.",
       "sources": [
-        "wC"
+        "w_kr-4"
+      ],
+      "agronomy": [
+        {
+          "label": "Trachéomycose (CWD)",
+          "value": "Résistance rapportée par le programme de sélection",
+          "source": "w_kr-4"
+        }
       ]
     },
     {
       "id": "naro-kituza-robusta-5",
       "species": "canephora",
       "name": "NARO-Kituza Robusta 5",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
       "country": "Ouganda",
       "alias": "KR5",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone ougandais de la série KR, sélectionné pour la résistance à la trachéomycose du caféier (Coffee Wilt Disease, d’origine fongique). Parenté individuelle à compléter.",
       "sources": [
-        "wC"
+        "w_kr-5"
+      ],
+      "agronomy": [
+        {
+          "label": "Trachéomycose (CWD)",
+          "value": "Résistance rapportée par le programme de sélection",
+          "source": "w_kr-5"
+        }
       ]
     },
     {
       "id": "naro-kituza-robusta-6",
       "species": "canephora",
       "name": "NARO-Kituza Robusta 6",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
       "country": "Ouganda",
       "alias": "KR6",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone ougandais de la série KR, sélectionné pour la résistance à la trachéomycose du caféier (Coffee Wilt Disease, d’origine fongique). Parenté individuelle à compléter.",
       "sources": [
-        "wC"
+        "w_kr-6"
+      ],
+      "agronomy": [
+        {
+          "label": "Trachéomycose (CWD)",
+          "value": "Résistance rapportée par le programme de sélection",
+          "source": "w_kr-6"
+        }
       ]
     },
     {
       "id": "naro-kituza-robusta-7",
       "species": "canephora",
       "name": "NARO-Kituza Robusta 7",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
       "country": "Ouganda",
       "alias": "KR7",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone ougandais de la série KR, sélectionné pour la résistance à la trachéomycose du caféier (Coffee Wilt Disease, d’origine fongique). Parenté individuelle à compléter.",
       "sources": [
-        "wC"
+        "w_kr-7"
+      ],
+      "agronomy": [
+        {
+          "label": "Trachéomycose (CWD)",
+          "value": "Résistance rapportée par le programme de sélection",
+          "source": "w_kr-7"
+        }
       ]
     },
     {
       "id": "naro-kituza-robusta-8",
       "species": "canephora",
       "name": "NARO-Kituza Robusta 8",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
       "country": "Ouganda",
       "alias": "KR8",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone ougandais de la série KR, sélectionné pour la résistance à la trachéomycose du caféier (Coffee Wilt Disease, d’origine fongique). Parenté individuelle à compléter.",
       "sources": [
-        "wC"
+        "w_kr-8"
+      ],
+      "agronomy": [
+        {
+          "label": "Trachéomycose (CWD)",
+          "value": "Résistance rapportée par le programme de sélection",
+          "source": "w_kr-8"
+        }
       ]
     },
     {
       "id": "naro-kituza-robusta-9",
       "species": "canephora",
       "name": "NARO-Kituza Robusta 9",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
       "country": "Ouganda",
       "alias": "KR9",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone ougandais de la série KR, sélectionné pour la résistance à la trachéomycose du caféier (Coffee Wilt Disease, d’origine fongique). Parenté individuelle à compléter.",
       "sources": [
-        "wC"
+        "w_kr-9"
+      ],
+      "agronomy": [
+        {
+          "label": "Trachéomycose (CWD)",
+          "value": "Résistance rapportée par le programme de sélection",
+          "source": "w_kr-9"
+        }
       ]
     },
     {
       "id": "naro-kituza-robusta-10",
       "species": "canephora",
       "name": "NARO-Kituza Robusta 10",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
       "country": "Ouganda",
       "alias": "KR10",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone ougandais de la série KR, sélectionné pour la résistance à la trachéomycose du caféier (Coffee Wilt Disease, d’origine fongique). Parenté individuelle à compléter.",
       "sources": [
-        "wC"
-      ]
+        "w_kr-10"
+      ],
+      "agronomy": [
+        {
+          "label": "Trachéomycose (CWD)",
+          "value": "Résistance rapportée par le programme de sélection",
+          "source": "w_kr-10"
+        },
+        {
+          "label": "Rendement d’essai",
+          "value": "4 800 kg de café vert/ha ; non garanti",
+          "source": "w_kr-10"
+        },
+        {
+          "label": "Taille de grain",
+          "value": "Crible 15–16",
+          "source": "w_kr-10"
+        }
+      ],
+      "collectible": {
+        "number": "014",
+        "edition": "Canephora",
+        "finish": "mat",
+        "rarity": null
+      }
     },
     {
       "id": "roubi-1",
       "species": "canephora",
       "name": "Roubi 1",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
-      "country": "Côte d’Ivoire",
+      "country": "Mexique, Philippines (diffusion)",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone Nestlé Research diffusé aux Philippines en 2017 et au Mexique en 2018. Origine génétique et parents inconnus d’après WCR.",
       "sources": [
-        "wC"
-      ]
+        "w_roubi-1"
+      ],
+      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer."
     },
     {
       "id": "roubi-2",
       "species": "canephora",
       "name": "Roubi 2",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
-      "country": "Côte d’Ivoire",
+      "country": "",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone de la série Roubi ; ascendance non établie dans cette notice.",
       "sources": [
-        "wC"
-      ]
+        "w_roubi-2"
+      ],
+      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer."
     },
     {
       "id": "roubi-4",
       "species": "canephora",
       "name": "Roubi 4",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
-      "country": "Côte d’Ivoire",
+      "country": "",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone de la série Roubi ; ascendance non établie dans cette notice.",
       "sources": [
-        "wC"
+        "w_roubi-4"
+      ],
+      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer.",
+      "agronomy": [
+        {
+          "label": "Grains",
+          "value": "Gros selon le catalogue",
+          "source": "w_roubi-4"
+        }
       ]
     },
     {
       "id": "roubi-5",
       "species": "canephora",
       "name": "Roubi 5",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
-      "country": "Côte d’Ivoire",
+      "country": "",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone de la série Roubi ; ascendance non établie dans cette notice.",
       "sources": [
-        "wC"
+        "w_roubi-5"
+      ],
+      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer.",
+      "agronomy": [
+        {
+          "label": "Grains",
+          "value": "Gros selon le catalogue",
+          "source": "w_roubi-5"
+        }
       ]
     },
     {
       "id": "roubi-6",
       "species": "canephora",
       "name": "Roubi 6",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
-      "country": "Côte d’Ivoire",
+      "country": "",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone de la série Roubi ; ascendance non établie dans cette notice.",
       "sources": [
-        "wC"
-      ]
+        "w_roubi-6"
+      ],
+      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer."
     },
     {
       "id": "roubi-7",
       "species": "canephora",
       "name": "Roubi 7",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
-      "country": "Côte d’Ivoire",
+      "country": "",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone de la série Roubi ; ascendance non établie dans cette notice.",
       "sources": [
-        "wC"
-      ]
+        "w_roubi-7"
+      ],
+      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer."
     },
     {
       "id": "roubi-8",
       "species": "canephora",
       "name": "Roubi 8",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
-      "country": "Côte d’Ivoire",
+      "country": "",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone de la série Roubi ; ascendance non établie dans cette notice.",
       "sources": [
-        "wC"
-      ]
+        "w_roubi-8"
+      ],
+      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer."
     },
     {
       "id": "roubi-9",
       "species": "canephora",
       "name": "Roubi 9",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
-      "country": "Côte d’Ivoire",
+      "country": "",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone de la série Roubi ; ascendance non établie dans cette notice.",
       "sources": [
-        "wC"
-      ]
+        "w_roubi-9"
+      ],
+      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer."
     },
     {
       "id": "roubi-10",
       "species": "canephora",
       "name": "Roubi 10",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
-      "country": "Côte d’Ivoire",
+      "country": "",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Clone de la série Roubi ; ascendance non établie dans cette notice.",
       "sources": [
-        "wC"
-      ]
+        "w_roubi-10"
+      ],
+      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer."
     },
     {
       "id": "sa-237",
       "species": "canephora",
       "name": "SA 237",
-      "kind": "À préciser",
-      "group": "",
-      "country": "Inde",
+      "kind": "Sélection clonale",
+      "group": "Congo (WCR)",
+      "country": "Indonésie",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Arbre nº 18 sélectionné à West Kendenglembu, puis évalué à Sumber Asin par l’ICCRI. WCR rapporte une proximité génétique avec le groupe R.",
       "sources": [
-        "wC"
+        "w_sa-237"
+      ],
+      "controversy": "Le manuscrit associait ce clone à l’Inde ; la fiche de sélection le rattache à l’ICCRI indonésien.",
+      "agronomy": [
+        {
+          "label": "Adaptation",
+          "value": "Agroforesterie en climat sec",
+          "source": "w_sa-237"
+        },
+        {
+          "label": "Nématode P. coffeae",
+          "value": "Sensible",
+          "source": "w_sa-237"
+        }
       ]
     },
     {
       "id": "sln-1r",
       "species": "canephora",
       "name": "Sln.1R",
-      "kind": "Matériel introgressé",
+      "kind": "Cultivar composite",
       "group": "Congusta",
       "country": "Inde",
       "alias": "",
       "status": "documenté",
-      "note": "Famille indienne impliquant des croisements C. canephora et C. congensis. Filiation individuelle à compléter.",
+      "note": "Cultivar composé de S.270 et S.274, à planter ensemble pour une meilleure fructification.",
       "sources": [
-        "wC",
+        "w_sln-1-r",
         "rdC"
       ]
     },
@@ -2466,14 +3117,14 @@
       "id": "sln-2r",
       "species": "canephora",
       "name": "Sln.2R",
-      "kind": "Matériel introgressé",
+      "kind": "Cultivar composite",
       "group": "Congusta",
       "country": "Inde",
       "alias": "",
       "status": "documenté",
-      "note": "Famille indienne impliquant des croisements C. canephora et C. congensis. Filiation individuelle à compléter.",
+      "note": "Mélange de semences provenant de trois sélections du programme indien : BR 9, BR 10, BR 11.",
       "sources": [
-        "wC",
+        "w_sln-2-r",
         "rdC"
       ]
     },
@@ -2486,9 +3137,9 @@
       "country": "Inde",
       "alias": "",
       "status": "documenté",
-      "note": "Famille indienne impliquant des croisements C. canephora et C. congensis. Filiation individuelle à compléter.",
+      "note": "Matériel du programme Congensis × Robusta, de port compact ; composition individuelle à compléter.",
       "sources": [
-        "wC",
+        "w_sln-3-r",
         "rdC"
       ]
     },
@@ -2496,42 +3147,78 @@
       "id": "tr11",
       "species": "canephora",
       "name": "TR11",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Sélection clonale",
+      "group": "Congo (WCR)",
       "country": "Vietnam",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Arbre mère issu d’une exploitation du Đắk Lắk, sélection WASI.",
       "sources": [
-        "wC"
+        "w_tr11"
+      ],
+      "agronomy": [
+        {
+          "label": "Vigueur",
+          "value": "Forte",
+          "source": "w_tr11"
+        },
+        {
+          "label": "Productivité",
+          "value": "Élevée",
+          "source": "w_tr11"
+        }
       ]
     },
     {
       "id": "tr4",
       "species": "canephora",
       "name": "TR4",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Sélection clonale",
+      "group": "Congo (WCR)",
       "country": "Vietnam",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Sélection issue d’un arbre de ferme du Đắk Lắk, évaluée par WASI.",
       "sources": [
-        "wC"
+        "w_tr4"
+      ],
+      "agronomy": [
+        {
+          "label": "Adaptation",
+          "value": "Large",
+          "source": "w_tr4"
+        },
+        {
+          "label": "Productivité",
+          "value": "Élevée",
+          "source": "w_tr4"
+        }
       ]
     },
     {
       "id": "tr9",
       "species": "canephora",
       "name": "TR9",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Sélection clonale",
+      "group": "Congo (WCR)",
       "country": "Vietnam",
       "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Arbre mère repéré au Đắk Lắk ; sélection vietnamienne.",
       "sources": [
-        "wC"
+        "w_tr9"
+      ],
+      "agronomy": [
+        {
+          "label": "Grains",
+          "value": "Gros",
+          "source": "w_tr9"
+        },
+        {
+          "label": "Productivité",
+          "value": "Élevée",
+          "source": "w_tr9"
+        }
       ]
     },
     {
@@ -2546,34 +3233,69 @@
       "note": "Matériel issu d’un programme de jardins semenciers avec quatre clones parentaux ; ce n’est pas un croisement biparental unique.",
       "sources": [
         "w_trs1"
-      ]
+      ],
+      "agronomy": [
+        {
+          "label": "Obtention",
+          "value": "Jardins semenciers établis en 2003 ; diffusion officielle 2015",
+          "source": "w_trs1"
+        },
+        {
+          "label": "Propagation",
+          "value": "Semences issues de jardins parentaux",
+          "source": "w_trs1"
+        }
+      ],
+      "collectible": {
+        "number": "012",
+        "edition": "Canephora",
+        "finish": "mat",
+        "rarity": null
+      }
     },
     {
       "id": "xanh-lun",
       "species": "canephora",
       "name": "Xanh lun",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Sélection clonale",
+      "group": "Congo (WCR)",
       "country": "Vietnam",
       "alias": "TS5",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "status": "documenté",
+      "note": "Arbre mère issu de Bao Lam, province de Lâm Đồng. Également nommé TS5.",
       "sources": [
-        "wC"
+        "w_xanh-lun"
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_xanh-lun"
+        },
+        {
+          "label": "Maturité",
+          "value": "Tardive",
+          "source": "w_xanh-lun"
+        },
+        {
+          "label": "Sécheresse",
+          "value": "Tolérance relative",
+          "source": "w_xanh-lun"
+        }
       ]
     },
     {
       "id": "perdenia",
       "species": "canephora",
       "name": "Perdenia",
-      "kind": "À préciser",
+      "kind": "Sélection clonale",
       "group": "",
       "country": "",
-      "alias": "",
-      "status": "index",
-      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "alias": "Old Robusta",
+      "status": "documenté",
+      "note": "Ancienne sélection Robusta, dite Old Robusta. Port étalé et petits grains ; parenté à consolider.",
       "sources": [
-        "wC"
+        "w_perdenia"
       ]
     },
     {
@@ -2601,7 +3323,8 @@
       "status": "documenté",
       "note": "Parent nommé par Embrapa dans le catalogue WCR.",
       "sources": [
-        "w_brs-2314"
+        "w_brs-2314",
+        "w_brs-1216"
       ]
     },
     {
@@ -2693,75 +3416,153 @@
       "id": "vitoria-incaper-8142",
       "species": "canephora",
       "name": "Vitória Incaper 8142",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Cultivar polyclonal",
+      "group": "Conilon (programme Incaper)",
       "country": "Brésil",
       "alias": "",
-      "status": "index",
-      "note": "Programme brésilien ; composition clonale et parenté à confirmer auprès du sélectionneur.",
+      "status": "documenté",
+      "note": "Sélection Incaper à partir de clones élites ; évaluation sur huit récoltes sans irrigation.",
       "sources": [
-        "pxlBr",
-        "pxl"
-      ]
+        "incaper_tech"
+      ],
+      "agronomy": [
+        {
+          "label": "Composition",
+          "value": "13 clones",
+          "source": "incaper_tech"
+        },
+        {
+          "label": "Productivité",
+          "value": "Élevée dans les essais",
+          "source": "incaper_tech"
+        }
+      ],
+      "collectible": {
+        "number": "013",
+        "edition": "Canephora",
+        "finish": "emboss",
+        "rarity": null
+      }
     },
     {
       "id": "emcapa-8141",
       "species": "canephora",
       "name": "Emcapa 8141",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Cultivar polyclonal",
+      "group": "Conilon (programme Incaper)",
       "country": "Brésil",
-      "alias": "",
-      "status": "index",
-      "note": "Programme brésilien ; composition clonale et parenté à confirmer auprès du sélectionneur.",
+      "alias": "Robustão Capixaba",
+      "status": "documenté",
+      "note": "Robustão Capixaba, diffusé en 1999. Clones compatibles sélectionnés pour les situations de déficit hydrique.",
       "sources": [
-        "pxlBr",
-        "pxl"
+        "incaper_tech"
+      ],
+      "agronomy": [
+        {
+          "label": "Composition",
+          "value": "10 clones",
+          "source": "incaper_tech"
+        },
+        {
+          "label": "Sécheresse",
+          "value": "Tolérance",
+          "source": "incaper_tech"
+        },
+        {
+          "label": "Maturation",
+          "value": "Échelonnée",
+          "source": "incaper_tech"
+        }
       ]
     },
     {
       "id": "emcaper-8151",
       "species": "canephora",
       "name": "Emcaper 8151",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Population synthétique",
+      "group": "Conilon (programme Incaper)",
       "country": "Brésil",
-      "alias": "",
-      "status": "index",
-      "note": "Programme brésilien ; composition clonale et parenté à confirmer auprès du sélectionneur.",
+      "alias": "Robusta Tropical",
+      "status": "documenté",
+      "note": "Robusta Tropical (2000). Recombinaison libre en champ isolé de 53 clones élites ; multiplication par semences.",
       "sources": [
-        "pxlBr",
-        "pxl"
+        "incaper_tech"
+      ],
+      "agronomy": [
+        {
+          "label": "Composition",
+          "value": "53 clones parentaux",
+          "source": "incaper_tech"
+        },
+        {
+          "label": "Propagation",
+          "value": "Semences",
+          "source": "incaper_tech"
+        }
       ]
     },
     {
       "id": "diamante-es8112",
       "species": "canephora",
       "name": "Diamante ES8112",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Cultivar polyclonal",
+      "group": "Conilon (programme Incaper)",
       "country": "Brésil",
       "alias": "",
-      "status": "index",
-      "note": "Programme brésilien ; composition clonale et parenté à confirmer auprès du sélectionneur.",
+      "status": "documenté",
+      "note": "Cultivar Conilon à maturité précoce, avec clones compatibles.",
       "sources": [
-        "pxlBr",
-        "pxl"
+        "incaper_tech",
+        "incaper_clonal_2019"
+      ],
+      "agronomy": [
+        {
+          "label": "Composition",
+          "value": "9 clones",
+          "source": "incaper_tech"
+        },
+        {
+          "label": "Maturité",
+          "value": "Précoce",
+          "source": "incaper_tech"
+        },
+        {
+          "label": "Rouille",
+          "value": "Résistance modérée",
+          "source": "incaper_tech"
+        }
       ]
     },
     {
       "id": "marilandia-es-8143",
       "species": "canephora",
       "name": "Marilândia ES 8143",
-      "kind": "À préciser",
-      "group": "",
+      "kind": "Cultivar polyclonal",
+      "group": "Conilon (programme Incaper)",
       "country": "Brésil",
       "alias": "",
-      "status": "index",
-      "note": "Programme brésilien ; composition clonale et parenté à confirmer auprès du sélectionneur.",
+      "status": "documenté",
+      "note": "Cultivar sélectionné pour la tolérance au déficit hydrique.",
       "sources": [
-        "pxlBr",
-        "pxl"
+        "incaper_tech",
+        "incaper_clonal_2019"
+      ],
+      "agronomy": [
+        {
+          "label": "Composition",
+          "value": "12 clones",
+          "source": "incaper_tech"
+        },
+        {
+          "label": "Sécheresse",
+          "value": "Tolérance",
+          "source": "incaper_tech"
+        },
+        {
+          "label": "Maturation",
+          "value": "Uniforme",
+          "source": "incaper_tech"
+        }
       ]
     },
     {
@@ -2843,6 +3644,312 @@
           "title": "Accession de collection discordante",
           "text": "Les auteurs envisagent un mélange ou une erreur d’étiquetage au cours de la circulation du matériel.",
           "source": "mont2021"
+        }
+      ]
+    },
+    {
+      "id": "bp-42",
+      "name": "BP 42",
+      "species": "canephora",
+      "kind": "Accession parentale",
+      "group": "",
+      "country": "Indonésie (programme ICCRI)",
+      "alias": "",
+      "status": "documenté",
+      "note": "Parent cité dans le pedigree de sélection ICCRI. Caractéristiques propres et ascendance à préciser.",
+      "sources": [
+        "w_bp-936",
+        "w_bp-939"
+      ]
+    },
+    {
+      "id": "sa-164-11",
+      "name": "SA 164-11",
+      "species": "canephora",
+      "kind": "Accession parentale",
+      "group": "",
+      "country": "Indonésie (programme ICCRI)",
+      "alias": "",
+      "status": "documenté",
+      "note": "Parent cité dans le pedigree de sélection ICCRI. Caractéristiques propres et ascendance à préciser.",
+      "sources": [
+        "w_bp-936"
+      ]
+    },
+    {
+      "id": "sa-1366",
+      "name": "SA 1366",
+      "species": "canephora",
+      "kind": "Accession parentale",
+      "group": "",
+      "country": "Indonésie (programme ICCRI)",
+      "alias": "",
+      "status": "documenté",
+      "note": "Parent cité dans le pedigree de sélection ICCRI. Caractéristiques propres et ascendance à préciser.",
+      "sources": [
+        "w_bp-939"
+      ]
+    },
+    {
+      "id": "robusta-1675",
+      "name": "Robusta 1675",
+      "species": "canephora",
+      "kind": "Accession parentale",
+      "group": "",
+      "country": "Brésil (collection)",
+      "alias": "",
+      "status": "documenté",
+      "note": "Génotype parental du BRS 1216 ; identité fine à documenter.",
+      "sources": [
+        "w_brs-1216"
+      ]
+    },
+    {
+      "id": "brs-ouro-preto",
+      "name": "BRS Ouro Preto",
+      "species": "canephora",
+      "kind": "Cultivar polyclonal",
+      "group": "",
+      "country": "Brésil",
+      "alias": "",
+      "status": "documenté",
+      "note": "Ensemble de clones sélectionnés par Embrapa. Les deux composants nommés ici sont documentés par WCR ; la composition exhaustive reste à vérifier.",
+      "sources": [
+        "w_brs-2299",
+        "w_brs-2357",
+        "amazonian_2020"
+      ]
+    },
+    {
+      "id": "s-270",
+      "name": "S.270",
+      "species": "canephora",
+      "kind": "Accession parentale",
+      "group": "Congusta",
+      "country": "Inde",
+      "alias": "",
+      "status": "documenté",
+      "note": "Génotype constitutif cité par WCR ; filiation individuelle à compléter.",
+      "sources": [
+        "w_sln-1-r"
+      ]
+    },
+    {
+      "id": "s-274",
+      "name": "S.274",
+      "species": "canephora",
+      "kind": "Accession parentale",
+      "group": "Congusta",
+      "country": "Inde",
+      "alias": "",
+      "status": "documenté",
+      "note": "Génotype constitutif cité par WCR ; filiation individuelle à compléter.",
+      "sources": [
+        "w_sln-1-r"
+      ]
+    },
+    {
+      "id": "br-9",
+      "name": "BR 9",
+      "species": "canephora",
+      "kind": "Accession parentale",
+      "group": "Congusta",
+      "country": "Inde",
+      "alias": "",
+      "status": "documenté",
+      "note": "Génotype constitutif cité par WCR ; filiation individuelle à compléter.",
+      "sources": [
+        "w_sln-2-r"
+      ]
+    },
+    {
+      "id": "br-10",
+      "name": "BR 10",
+      "species": "canephora",
+      "kind": "Accession parentale",
+      "group": "Congusta",
+      "country": "Inde",
+      "alias": "",
+      "status": "documenté",
+      "note": "Génotype constitutif cité par WCR ; filiation individuelle à compléter.",
+      "sources": [
+        "w_sln-2-r"
+      ]
+    },
+    {
+      "id": "br-11",
+      "name": "BR 11",
+      "species": "canephora",
+      "kind": "Accession parentale",
+      "group": "Congusta",
+      "country": "Inde",
+      "alias": "",
+      "status": "documenté",
+      "note": "Génotype constitutif cité par WCR ; filiation individuelle à compléter.",
+      "sources": [
+        "w_sln-2-r"
+      ]
+    },
+    {
+      "id": "jequitiba-es8122",
+      "name": "Jequitibá ES8122",
+      "species": "canephora",
+      "kind": "Cultivar polyclonal",
+      "group": "Conilon (programme Incaper)",
+      "country": "Brésil",
+      "alias": "",
+      "status": "documenté",
+      "note": "Cultivar à maturation intermédiaire.",
+      "sources": [
+        "incaper_tech",
+        "incaper_clonal_2019"
+      ],
+      "agronomy": [
+        {
+          "label": "Composition",
+          "value": "9 clones",
+          "source": "incaper_tech"
+        },
+        {
+          "label": "Maturité",
+          "value": "Intermédiaire",
+          "source": "incaper_tech"
+        }
+      ]
+    },
+    {
+      "id": "centenaria-es8132",
+      "name": "Centenária ES8132",
+      "species": "canephora",
+      "kind": "Cultivar polyclonal",
+      "group": "Conilon (programme Incaper)",
+      "country": "Brésil",
+      "alias": "",
+      "status": "documenté",
+      "note": "Cultivar à maturation tardive.",
+      "sources": [
+        "incaper_tech",
+        "incaper_clonal_2019"
+      ],
+      "agronomy": [
+        {
+          "label": "Composition",
+          "value": "9 clones",
+          "source": "incaper_tech"
+        },
+        {
+          "label": "Maturité",
+          "value": "Tardive",
+          "source": "incaper_tech"
+        }
+      ]
+    },
+    {
+      "id": "emcapa-8111",
+      "name": "Emcapa 8111",
+      "species": "canephora",
+      "kind": "Cultivar polyclonal",
+      "group": "Conilon (programme Incaper)",
+      "country": "Brésil",
+      "alias": "",
+      "status": "documenté",
+      "note": "Lancé dans la première série clonale de 1993.",
+      "sources": [
+        "incaper_tech"
+      ],
+      "agronomy": [
+        {
+          "label": "Composition",
+          "value": "9 clones",
+          "source": "incaper_tech"
+        },
+        {
+          "label": "Maturité",
+          "value": "Précoce",
+          "source": "incaper_tech"
+        }
+      ]
+    },
+    {
+      "id": "emcapa-8121",
+      "name": "Emcapa 8121",
+      "species": "canephora",
+      "kind": "Cultivar polyclonal",
+      "group": "Conilon (programme Incaper)",
+      "country": "Brésil",
+      "alias": "",
+      "status": "documenté",
+      "note": "Lancé dans la première série clonale de 1993.",
+      "sources": [
+        "incaper_tech"
+      ],
+      "agronomy": [
+        {
+          "label": "Composition",
+          "value": "14 clones",
+          "source": "incaper_tech"
+        },
+        {
+          "label": "Maturité",
+          "value": "Intermédiaire",
+          "source": "incaper_tech"
+        }
+      ]
+    },
+    {
+      "id": "emcapa-8131",
+      "name": "Emcapa 8131",
+      "species": "canephora",
+      "kind": "Cultivar polyclonal",
+      "group": "Conilon (programme Incaper)",
+      "country": "Brésil",
+      "alias": "",
+      "status": "documenté",
+      "note": "Lancé dans la première série clonale de 1993.",
+      "sources": [
+        "incaper_tech"
+      ],
+      "agronomy": [
+        {
+          "label": "Composition",
+          "value": "9 clones",
+          "source": "incaper_tech"
+        },
+        {
+          "label": "Maturité",
+          "value": "Tardive",
+          "source": "incaper_tech"
+        }
+      ]
+    },
+    {
+      "id": "conquista-es8152",
+      "name": "Conquista ES8152",
+      "species": "canephora",
+      "kind": "Population synthétique",
+      "group": "Conilon (programme Incaper)",
+      "country": "Brésil",
+      "alias": "",
+      "status": "documenté",
+      "note": "Recombinaison naturelle en parcelle isolée de 56 descendances supérieures (clones et hybrides).",
+      "sources": [
+        "incaper_tech"
+      ],
+      "agronomy": [
+        {
+          "label": "Composition",
+          "value": "56 descendances parentales",
+          "source": "incaper_tech"
+        },
+        {
+          "label": "Propagation",
+          "value": "Semences",
+          "source": "incaper_tech"
+        },
+        {
+          "label": "Rouille",
+          "value": "Résistance modérée",
+          "source": "incaper_tech"
         }
       ]
     }
@@ -3218,6 +4325,209 @@
       "type": "croisement",
       "source": "w_nemaya",
       "confidence": "documenté"
+    },
+    {
+      "from": "bp-42",
+      "to": "bp-936",
+      "type": "croisement puis sélection",
+      "source": "w_bp-936",
+      "confidence": "documenté"
+    },
+    {
+      "from": "sa-164-11",
+      "to": "bp-936",
+      "type": "croisement puis sélection",
+      "source": "w_bp-936",
+      "confidence": "documenté"
+    },
+    {
+      "from": "bp-42",
+      "to": "bp-939",
+      "type": "croisement puis sélection",
+      "source": "w_bp-939",
+      "confidence": "documenté"
+    },
+    {
+      "from": "sa-1366",
+      "to": "bp-939",
+      "type": "croisement puis sélection",
+      "source": "w_bp-939",
+      "confidence": "documenté"
+    },
+    {
+      "from": "robusta-1675",
+      "to": "brs-1216",
+      "type": "croisement puis sélection clonale",
+      "source": "w_brs-1216",
+      "confidence": "documenté"
+    },
+    {
+      "from": "encapa-03",
+      "to": "brs-1216",
+      "type": "croisement puis sélection clonale",
+      "source": "w_brs-1216",
+      "confidence": "documenté"
+    },
+    {
+      "from": "brs-2299",
+      "to": "brs-ouro-preto",
+      "type": "composition clonale",
+      "source": "w_brs-2299",
+      "confidence": "documenté"
+    },
+    {
+      "from": "brs-2357",
+      "to": "brs-ouro-preto",
+      "type": "composition clonale",
+      "source": "w_brs-2357",
+      "confidence": "documenté"
+    },
+    {
+      "from": "s-270",
+      "to": "sln-1r",
+      "type": "composition clonale",
+      "source": "w_sln-1-r",
+      "confidence": "documenté"
+    },
+    {
+      "from": "s-274",
+      "to": "sln-1r",
+      "type": "composition clonale",
+      "source": "w_sln-1-r",
+      "confidence": "documenté"
+    },
+    {
+      "from": "br-9",
+      "to": "sln-2r",
+      "type": "clones parentaux",
+      "source": "w_sln-2-r",
+      "confidence": "documenté"
+    },
+    {
+      "from": "br-10",
+      "to": "sln-2r",
+      "type": "clones parentaux",
+      "source": "w_sln-2-r",
+      "confidence": "documenté"
+    },
+    {
+      "from": "br-11",
+      "to": "sln-2r",
+      "type": "clones parentaux",
+      "source": "w_sln-2-r",
+      "confidence": "documenté"
+    },
+    {
+      "from": "hdt-832-1",
+      "to": "t5175",
+      "type": "croisement puis sélection",
+      "source": "w_t5175",
+      "confidence": "documenté"
+    },
+    {
+      "from": "caturra",
+      "to": "t5175",
+      "type": "croisement puis sélection",
+      "source": "w_t5175",
+      "confidence": "documenté"
+    },
+    {
+      "from": "hdt-832-1",
+      "to": "t8667",
+      "type": "croisement puis sélection",
+      "source": "w_T8667",
+      "confidence": "documenté"
+    },
+    {
+      "from": "caturra",
+      "to": "t8667",
+      "type": "croisement puis sélection",
+      "source": "w_T8667",
+      "confidence": "documenté"
+    },
+    {
+      "from": "t8667",
+      "to": "costa-rica-95",
+      "type": "sélection",
+      "source": "w_T8667",
+      "confidence": "documenté"
+    },
+    {
+      "from": "t8667",
+      "to": "catisic",
+      "type": "sélection",
+      "source": "w_T8667",
+      "confidence": "documenté"
+    },
+    {
+      "from": "t5175",
+      "to": "ihcafe-90",
+      "type": "sélection",
+      "source": "w_t5175",
+      "confidence": "documenté"
+    },
+    {
+      "from": "t5175",
+      "to": "lempira",
+      "type": "sélection proposée",
+      "source": "w_t5175",
+      "confidence": "hypothèse"
+    },
+    {
+      "from": "t8667",
+      "to": "lempira",
+      "type": "sélection proposée",
+      "source": "w_T8667",
+      "confidence": "hypothèse"
+    },
+    {
+      "from": "caturra",
+      "to": "oro-azteca",
+      "type": "croisement puis sélection",
+      "source": "w_oro-azteca",
+      "confidence": "documenté"
+    },
+    {
+      "from": "hdt-832-1",
+      "to": "oro-azteca",
+      "type": "croisement puis sélection",
+      "source": "w_oro-azteca",
+      "confidence": "documenté"
+    },
+    {
+      "from": "catimor",
+      "to": "anacafe-14",
+      "type": "croisement naturel supposé",
+      "source": "w_anacafe-14",
+      "confidence": "hypothèse"
+    },
+    {
+      "from": "pacamara",
+      "to": "anacafe-14",
+      "type": "croisement naturel supposé",
+      "source": "w_anacafe-14",
+      "confidence": "hypothèse"
+    },
+    {
+      "from": "bourbon",
+      "to": "laurina",
+      "type": "mutation",
+      "source": "cirad_laurina",
+      "confidence": "documenté"
+    },
+    {
+      "from": "caturra",
+      "to": "maracaturra",
+      "type": "croisement naturel supposé",
+      "source": "w_pacamara",
+      "confidence": "hypothèse"
+    },
+    {
+      "from": "maragogipe",
+      "to": "maracaturra",
+      "type": "croisement naturel supposé",
+      "source": "w_pacamara",
+      "confidence": "hypothèse"
     }
   ],
   "audits": [
@@ -3331,13 +4641,41 @@
         "wC",
         "pxlAtlas"
       ]
+    ],
+    [
+      "SA 237 : provenance",
+      "Tasse imparfaite attribue SA 237 à l’Inde.",
+      "Le catalogue WCR documente sa sélection en Indonésie par l’ICCRI. Corriger la provenance de l’atlas sans modifier le manuscrit.",
+      [
+        "book",
+        "w_sa-237"
+      ]
+    ],
+    [
+      "Roubi : provenance et pollinisation",
+      "Le manuscrit présente les Roubi comme une série ivoirienne.",
+      "WCR documente notamment les diffusions de Roubi 1 au Mexique et aux Philippines ; le catalogue ne précise pas son ascendance. Ne pas confondre diffusion et origine.",
+      [
+        "book",
+        "w_roubi-1"
+      ]
+    ],
+    [
+      "Lempira : accession parentale",
+      "Les historiques WCR mentionnent T5175 et T8667.",
+      "Conserver les deux propositions en pointillés rouges ; vérifier le pedigree IHCAFE.",
+      [
+        "w_lempira",
+        "w_t5175",
+        "w_T8667"
+      ]
     ]
   ],
   "counts": {
     "arabica": 106,
-    "canephora": 60,
-    "documented": 65,
-    "edges": 53,
-    "debated": 21
+    "canephora": 76,
+    "documented": 134,
+    "edges": 82,
+    "debated": 35
   }
 }

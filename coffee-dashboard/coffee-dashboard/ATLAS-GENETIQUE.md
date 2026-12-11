@@ -25,3 +25,7 @@ Le recadrage n'est plus déclenché par le ResizeObserver du SVG. Observation du
 ## Prototype 03 : séparation et lecture
 
 Herbarium est accessible via /herbarium/ et une entrée dédiée du menu, l’atlas via /atlas-genetique/. Une seule base data.json. L’atlas affiche un résumé à droite, la fiche intégrale sous la carte mentale (ou au centre en mode fiche), et conserve les données précédentes. Les cartes ont une inclinaison maximale ±6° avec amortissement et un foil surtout dans l’illustration ou le cadre, déplacement réduit et différé. Liens directs vers la fiche via ?cultivar=identifiant#detail. Aucun changement de production ni Supabase.
+
+## Enrichissement documentaire : Canephora et Arabica
+
+Notices de travail WCR, Incaper et Embrapa, liens parentaux BP 42, Encapa 03, groupes WCR explicitement nommés, compositions clonales séparées des croisements. Les informations de rendement sont contextualisées. Les divergences SA 237, Roubi, BRS 3220 et Lempira sont signalées ; les documents de sélection originaux restent à recouper. Enrichissement des Catimors, Laurina, Maracaturra, Batian et Ruiru 11. Les données agronomiques sont sourcées individuellement. Les codes expérimentaux de clones Incaper ne sont pas assimilés à des noms officiels. Les fiches de l’inventaire sans preuve individuelle restent à documenter.
