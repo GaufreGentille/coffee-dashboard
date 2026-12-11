@@ -1,0 +1,3011 @@
+{
+  "sources": {
+    "book": {
+      "label": "Tasse imparfaite · chapitre 1",
+      "url": "/tasse-imparfaite/chapitre-1.html",
+      "kind": "Manuscrit"
+    },
+    "rdA": {
+      "label": "RD2 Vision · Arabica : histoire et diversité",
+      "url": "https://rd2vision.com/c-arabica-history-movements-and-genetic-diversity/",
+      "kind": "Synthèse génétique"
+    },
+    "rdC": {
+      "label": "RD2 Vision · Canephora : histoire et diversité",
+      "url": "https://rd2vision.com/c-canephora-history-and-genetic-diversity/",
+      "kind": "Synthèse génétique"
+    },
+    "rdT": {
+      "label": "RD2 Vision · Catégories de cultivars",
+      "url": "https://rd2vision.com/understanding-the-different-categories-of-coffee-cultivars/",
+      "kind": "Terminologie"
+    },
+    "pxl": {
+      "label": "PXL Roasters · Marco De Sousa Rosa, L’intégrale",
+      "url": "https://www.pxlroasters.com/integrale.html",
+      "kind": "Synthèse éditoriale"
+    },
+    "pxlAtlas": {
+      "label": "PXL Roasters · Atlas des variétés",
+      "url": "https://www.pxlroasters.com/en/carte.html",
+      "kind": "Inventaire à recouper"
+    },
+    "pxlCol": {
+      "label": "PXL Roasters · Colombie",
+      "url": "https://www.pxlroasters.com/pays-colombie.html",
+      "kind": "Synthèse éditoriale"
+    },
+    "pxlBr": {
+      "label": "PXL Roasters · Brésil",
+      "url": "https://www.pxlroasters.com/pays-bresil.html",
+      "kind": "Synthèse éditoriale"
+    },
+    "wA": {
+      "label": "World Coffee Research · Index Arabica",
+      "url": "https://varieties.worldcoffeeresearch.org/arabica/varieties",
+      "kind": "Catalogue"
+    },
+    "wC": {
+      "label": "World Coffee Research · Index Robusta",
+      "url": "https://varieties.worldcoffeeresearch.org/robusta/varieties",
+      "kind": "Catalogue"
+    },
+    "wScope": {
+      "label": "World Coffee Research · Périmètre du catalogue",
+      "url": "https://varieties.worldcoffeeresearch.org/about-the-catalog/whats-included",
+      "kind": "Méthode"
+    },
+    "w_bourbon": {
+      "label": "WCR · Bourbon",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/bourbon",
+      "kind": "Fiche de sélection"
+    },
+    "w_maragogipe": {
+      "label": "WCR · Maragogipe",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/maragogipe",
+      "kind": "Fiche de sélection"
+    },
+    "w_pacas": {
+      "label": "WCR · Pacas",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/pacas",
+      "kind": "Fiche de sélection"
+    },
+    "w_pache": {
+      "label": "WCR · Pache",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/pache",
+      "kind": "Fiche de sélection"
+    },
+    "w_pacamara": {
+      "label": "WCR · Pacamara",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/pacamara",
+      "kind": "Fiche de sélection"
+    },
+    "w_java": {
+      "label": "WCR · Java",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/java",
+      "kind": "Fiche de sélection"
+    },
+    "w_bourbon-mayaguez-139": {
+      "label": "WCR · Bourbon Mayaguez 139",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/bourbon-mayaguez-139",
+      "kind": "Fiche de sélection"
+    },
+    "w_bourbon-mayaguez-71": {
+      "label": "WCR · Bourbon Mayaguez 71",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/bourbon-mayaguez-71",
+      "kind": "Fiche de sélection"
+    },
+    "w_t5296": {
+      "label": "WCR · T5296",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/t5296",
+      "kind": "Fiche de sélection"
+    },
+    "w_iapar-59": {
+      "label": "WCR · IAPAR 59",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/iapar-59",
+      "kind": "Fiche de sélection"
+    },
+    "w_obata-red": {
+      "label": "WCR · Obata rouge",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/obata-red",
+      "kind": "Fiche de sélection"
+    },
+    "w_starmaya": {
+      "label": "WCR · Starmaya",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/starmaya",
+      "kind": "Fiche de sélection"
+    },
+    "w_ipr-107": {
+      "label": "WCR · IPR 107",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/ipr-107",
+      "kind": "Fiche de sélection"
+    },
+    "w_centroamericano": {
+      "label": "WCR · Centroamericano",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/centroamericano",
+      "kind": "Fiche de sélection"
+    },
+    "w_milenio": {
+      "label": "WCR · Milenio",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/milenio",
+      "kind": "Fiche de sélection"
+    },
+    "w_mundo-maya": {
+      "label": "WCR · Mundo Maya",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/mundo-maya",
+      "kind": "Fiche de sélection"
+    },
+    "w_esperanza": {
+      "label": "WCR · Esperanza",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/esperanza",
+      "kind": "Fiche de sélection"
+    },
+    "w_casiopea": {
+      "label": "WCR · Casiopea",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/casiopea",
+      "kind": "Fiche de sélection"
+    },
+    "w_h3": {
+      "label": "WCR · H3",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/h3",
+      "kind": "Fiche de sélection"
+    },
+    "w_s795": {
+      "label": "WCR · S795",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/s795",
+      "kind": "Fiche de sélection"
+    },
+    "w_brs-2314": {
+      "label": "WCR · BRS 2314",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/brs-2314",
+      "kind": "Fiche de sélection"
+    },
+    "w_trs1": {
+      "label": "WCR · TRS1",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/trs1",
+      "kind": "Fiche de sélection"
+    },
+    "w_nemaya": {
+      "label": "WCR · Nemaya",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/nemaya",
+      "kind": "Fiche de sélection"
+    }
+  },
+  "groups": {
+    "arabica": [
+      [
+        "Core Ethiopia",
+        "Deux ensembles natifs, regroupés ici pour la lecture."
+      ],
+      [
+        "South Sudan",
+        "Population native distincte ; Rume Sudan est une ressource de sélection."
+      ],
+      [
+        "Ethiopian Legacy",
+        "Population à l’interface de la domestication au Yémen."
+      ],
+      [
+        "Typica / Bourbon",
+        "Principales lignées domestiquées diffusées mondialement."
+      ],
+      [
+        "New-Yemen",
+        "Population différenciée du nord des régions caféières du Yémen."
+      ],
+      [
+        "Harrar",
+        "Population de l’est éthiopien ; retour depuis le Yémen proposé par RD2."
+      ]
+    ],
+    "canephora": [
+      [
+        "Guinean",
+        "Afrique de l’Ouest."
+      ],
+      [
+        "Nana",
+        "Zone Cameroun, Congo et République centrafricaine."
+      ],
+      [
+        "Conilon",
+        "Façade atlantique de l’Afrique centrale."
+      ],
+      [
+        "Robusta",
+        "Bassin du Congo et régions d’Afrique centrale et orientale."
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "id": "typica",
+      "species": "arabica",
+      "name": "Typica",
+      "kind": "Cultivar historique",
+      "group": "Typica / Bourbon",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Lignée issue de la diffusion ancienne depuis le Yémen.",
+      "sources": [
+        "rdA",
+        "book"
+      ]
+    },
+    {
+      "id": "bourbon",
+      "species": "arabica",
+      "name": "Bourbon",
+      "kind": "Cultivar historique",
+      "group": "Typica / Bourbon",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Lignée historique domestiquée, diffusée notamment par La Réunion.",
+      "sources": [
+        "rdA",
+        "w_bourbon"
+      ]
+    },
+    {
+      "id": "caturra",
+      "species": "arabica",
+      "name": "Caturra",
+      "kind": "Mutation",
+      "group": "Typica / Bourbon",
+      "country": "Brésil",
+      "alias": "",
+      "status": "documenté",
+      "note": "Sélection d’un mutant spontané de Bourbon.",
+      "sources": [
+        "rdA",
+        "book"
+      ]
+    },
+    {
+      "id": "villa-sarchi",
+      "species": "arabica",
+      "name": "Villa Sarchi",
+      "kind": "Mutation",
+      "group": "Typica / Bourbon",
+      "country": "Costa Rica",
+      "alias": "",
+      "status": "documenté",
+      "note": "Sélection d’un mutant spontané de Bourbon.",
+      "sources": [
+        "rdA",
+        "book"
+      ]
+    },
+    {
+      "id": "maragogipe",
+      "species": "arabica",
+      "name": "Maragogipe",
+      "kind": "Mutation",
+      "group": "Typica / Bourbon",
+      "country": "Brésil",
+      "alias": "",
+      "status": "documenté",
+      "note": "Sélection d’un mutant spontané de Typica.",
+      "sources": [
+        "w_maragogipe",
+        "book"
+      ]
+    },
+    {
+      "id": "pacas",
+      "species": "arabica",
+      "name": "Pacas",
+      "kind": "Mutation",
+      "group": "Typica / Bourbon",
+      "country": "Salvador",
+      "alias": "",
+      "status": "documenté",
+      "note": "Sélection d’un mutant spontané de Bourbon.",
+      "sources": [
+        "w_pacas",
+        "book"
+      ]
+    },
+    {
+      "id": "pache",
+      "species": "arabica",
+      "name": "Pache",
+      "kind": "Mutation",
+      "group": "Typica / Bourbon",
+      "country": "Guatemala",
+      "alias": "",
+      "status": "documenté",
+      "note": "Sélection d’un mutant spontané de Typica.",
+      "sources": [
+        "w_pache",
+        "book"
+      ]
+    },
+    {
+      "id": "mundo-novo",
+      "species": "arabica",
+      "name": "Mundo Novo",
+      "kind": "Croisement naturel",
+      "group": "Typica / Bourbon",
+      "country": "Brésil",
+      "alias": "",
+      "status": "documenté",
+      "note": "Fond génétique Typica et Bourbon.",
+      "sources": [
+        "rdA",
+        "book"
+      ]
+    },
+    {
+      "id": "catuai",
+      "species": "arabica",
+      "name": "Catuaí",
+      "kind": "Lignée sélectionnée",
+      "group": "Typica / Bourbon",
+      "country": "Brésil",
+      "alias": "Catuai",
+      "status": "documenté",
+      "note": "Croisement suivi de sélection.",
+      "sources": [
+        "rdA",
+        "book"
+      ]
+    },
+    {
+      "id": "pacamara",
+      "species": "arabica",
+      "name": "Pacamara",
+      "kind": "Population sélectionnée",
+      "group": "Typica / Bourbon",
+      "country": "Salvador",
+      "alias": "",
+      "status": "documenté",
+      "note": "La sélection généalogique n’a pas abouti à une population uniforme et stable.",
+      "sources": [
+        "w_pacamara",
+        "wScope"
+      ]
+    },
+    {
+      "id": "sl28",
+      "species": "arabica",
+      "name": "SL28",
+      "kind": "Sélection",
+      "group": "Typica / Bourbon",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
+      "sources": [
+        "rdA"
+      ]
+    },
+    {
+      "id": "sl34",
+      "species": "arabica",
+      "name": "SL34",
+      "kind": "Sélection",
+      "group": "Ethiopian Legacy",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
+      "sources": [
+        "rdA"
+      ]
+    },
+    {
+      "id": "k7",
+      "species": "arabica",
+      "name": "K7",
+      "kind": "Sélection",
+      "group": "Ethiopian Legacy",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
+      "sources": [
+        "rdA"
+      ]
+    },
+    {
+      "id": "kent",
+      "species": "arabica",
+      "name": "Kent",
+      "kind": "Sélection",
+      "group": "Typica / Bourbon",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
+      "sources": [
+        "rdA"
+      ]
+    },
+    {
+      "id": "jackson-2-1257",
+      "species": "arabica",
+      "name": "Jackson 2/1257",
+      "kind": "Sélection",
+      "group": "Typica / Bourbon",
+      "country": "",
+      "alias": "Jackson",
+      "status": "documenté",
+      "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
+      "sources": [
+        "rdA"
+      ]
+    },
+    {
+      "id": "rume-sudan",
+      "species": "arabica",
+      "name": "Rume Sudan",
+      "kind": "Ressource génétique",
+      "group": "South Sudan",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Matériel du groupe sud-soudanais selon RD2. L’origine géographique indiquée sur certaines fiches WCR diverge.",
+      "sources": [
+        "rdA"
+      ]
+    },
+    {
+      "id": "geisha-panama",
+      "species": "arabica",
+      "name": "Geisha (Panama)",
+      "kind": "Sélection de landrace",
+      "group": "Core Ethiopia",
+      "country": "",
+      "alias": "Gesha",
+      "status": "documenté",
+      "note": "La dénomination Geisha seule ne garantit pas l’identité du matériel panaméen.",
+      "sources": [
+        "wA",
+        "rdA"
+      ]
+    },
+    {
+      "id": "java",
+      "species": "arabica",
+      "name": "Java",
+      "kind": "Sélection de landrace",
+      "group": "Core Ethiopia",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Les origines éthiopiennes ont été confirmées, contrairement à l’ancienne hypothèse Typica.",
+      "sources": [
+        "w_java",
+        "rdA"
+      ]
+    },
+    {
+      "id": "bourbon-mayaguez-139",
+      "species": "arabica",
+      "name": "Bourbon Mayaguez 139",
+      "kind": "Sélection",
+      "group": "Typica / Bourbon",
+      "country": "",
+      "alias": "BM139",
+      "status": "documenté",
+      "note": "Fond apparenté à Bourbon ; la mention d’une mutation de Typica dans le manuscrit reste à corriger.",
+      "sources": [
+        "w_bourbon-mayaguez-139",
+        "book"
+      ]
+    },
+    {
+      "id": "bourbon-mayaguez-71",
+      "species": "arabica",
+      "name": "Bourbon Mayaguez 71",
+      "kind": "Sélection",
+      "group": "Typica / Bourbon",
+      "country": "",
+      "alias": "BM71",
+      "status": "documenté",
+      "note": "Matériel apparenté à Bourbon.",
+      "sources": [
+        "w_bourbon-mayaguez-71"
+      ]
+    },
+    {
+      "id": "hybride-de-timor",
+      "species": "arabica",
+      "name": "Hybride de Timor",
+      "kind": "Famille d’hybrides interspécifiques",
+      "group": "Introgression",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Croisements naturels historiques Arabica × Canephora. Les accessions distinctes sont à conserver.",
+      "sources": [
+        "rdA",
+        "rdT",
+        "pxl"
+      ]
+    },
+    {
+      "id": "hdt-832-1",
+      "species": "arabica",
+      "name": "HDT 832/1",
+      "kind": "Accession parentale",
+      "group": "Introgression",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Matériel de sélection cité par RD2 parmi les parents Timor.",
+      "sources": [
+        "rdA"
+      ]
+    },
+    {
+      "id": "hdt-832-2",
+      "species": "arabica",
+      "name": "HDT 832/2",
+      "kind": "Accession parentale",
+      "group": "Introgression",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Matériel de sélection cité par RD2 parmi les parents Timor.",
+      "sources": [
+        "rdA"
+      ]
+    },
+    {
+      "id": "hdt-1343",
+      "species": "arabica",
+      "name": "HDT 1343",
+      "kind": "Accession parentale",
+      "group": "Introgression",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Matériel de sélection cité par RD2 parmi les parents Timor.",
+      "sources": [
+        "rdA"
+      ]
+    },
+    {
+      "id": "hdt-2570",
+      "species": "arabica",
+      "name": "HDT 2570",
+      "kind": "Accession parentale",
+      "group": "Introgression",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Matériel de sélection cité par RD2 parmi les parents Timor.",
+      "sources": [
+        "rdA"
+      ]
+    },
+    {
+      "id": "catimor",
+      "species": "arabica",
+      "name": "Catimor",
+      "kind": "Famille de croisements",
+      "group": "Introgression",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Désigne un ensemble de cultivars, non un cultivar unique.",
+      "sources": [
+        "rdA",
+        "rdT"
+      ]
+    },
+    {
+      "id": "sarchimor",
+      "species": "arabica",
+      "name": "Sarchimor",
+      "kind": "Famille de croisements",
+      "group": "Introgression",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Désigne un ensemble de cultivars, non un cultivar unique.",
+      "sources": [
+        "rdA",
+        "rdT"
+      ]
+    },
+    {
+      "id": "cavimor",
+      "species": "arabica",
+      "name": "Cavimor",
+      "kind": "Famille de croisements",
+      "group": "Introgression",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Désigne un ensemble de cultivars, non un cultivar unique.",
+      "sources": [
+        "rdA",
+        "rdT"
+      ]
+    },
+    {
+      "id": "t5296",
+      "species": "arabica",
+      "name": "T5296",
+      "kind": "Population de sélection",
+      "group": "Sarchimor",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Population CATIE issue du programme Sarchimor ; matériel non fixé.",
+      "sources": [
+        "w_t5296",
+        "wScope"
+      ]
+    },
+    {
+      "id": "cuscatleco",
+      "species": "arabica",
+      "name": "Cuscatleco",
+      "kind": "Sélection généalogique",
+      "group": "Sarchimor",
+      "country": "Salvador",
+      "alias": "",
+      "status": "documenté",
+      "note": "Sélection nationale issue de T5296.",
+      "sources": [
+        "w_t5296"
+      ]
+    },
+    {
+      "id": "parainema",
+      "species": "arabica",
+      "name": "Parainema",
+      "kind": "Sélection généalogique",
+      "group": "Sarchimor",
+      "country": "Honduras",
+      "alias": "",
+      "status": "documenté",
+      "note": "Sélection nationale issue de T5296.",
+      "sources": [
+        "w_t5296"
+      ]
+    },
+    {
+      "id": "limani",
+      "species": "arabica",
+      "name": "Limani",
+      "kind": "Population de sélection",
+      "group": "Sarchimor",
+      "country": "Porto Rico",
+      "alias": "",
+      "status": "documenté",
+      "note": "Nom du matériel Sarchimor à Porto Rico.",
+      "sources": [
+        "w_t5296"
+      ]
+    },
+    {
+      "id": "iapar-59",
+      "species": "arabica",
+      "name": "IAPAR 59",
+      "kind": "Lignée sélectionnée",
+      "group": "Sarchimor",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Issu du croisement Villa Sarchi et HDT 832/2, suivi d’une sélection.",
+      "sources": [
+        "w_iapar-59",
+        "w_t5296"
+      ]
+    },
+    {
+      "id": "obata-red",
+      "species": "arabica",
+      "name": "Obata (Red)",
+      "kind": "Lignée sélectionnée",
+      "group": "Sarchimor",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Issu du croisement Villa Sarchi et HDT 832/2, suivi d’une sélection.",
+      "sources": [
+        "w_obata-red",
+        "w_t5296"
+      ]
+    },
+    {
+      "id": "marsellesa",
+      "species": "arabica",
+      "name": "Marsellesa",
+      "kind": "Lignée sélectionnée",
+      "group": "Sarchimor",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Issu du croisement Villa Sarchi et HDT 832/2, suivi d’une sélection.",
+      "sources": [
+        "w_starmaya",
+        "w_t5296"
+      ]
+    },
+    {
+      "id": "ipr-107",
+      "species": "arabica",
+      "name": "IPR 107",
+      "kind": "Lignée sélectionnée",
+      "group": "Introgression",
+      "country": "Brésil",
+      "alias": "",
+      "status": "documenté",
+      "note": "Programme IDR-PR au Brésil.",
+      "sources": [
+        "w_ipr-107"
+      ]
+    },
+    {
+      "id": "centroamericano",
+      "species": "arabica",
+      "name": "Centroamericano",
+      "kind": "Hybride F1",
+      "group": "F1 introgressé",
+      "country": "",
+      "alias": "H1",
+      "status": "documenté",
+      "note": "Croisement de première génération.",
+      "sources": [
+        "w_centroamericano"
+      ]
+    },
+    {
+      "id": "milenio",
+      "species": "arabica",
+      "name": "Milenio",
+      "kind": "Hybride F1",
+      "group": "F1 introgressé",
+      "country": "",
+      "alias": "H10",
+      "status": "documenté",
+      "note": "WCR indique les mêmes parents que Centroamericano ; les deux matériels restent distincts.",
+      "sources": [
+        "w_milenio"
+      ]
+    },
+    {
+      "id": "et01",
+      "species": "arabica",
+      "name": "ET01",
+      "kind": "Accession de collection",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Parent de Mundo Maya nommé dans la fiche de sélection ; sous-groupe non attribué.",
+      "sources": [
+        "w_mundo-maya"
+      ]
+    },
+    {
+      "id": "mundo-maya",
+      "species": "arabica",
+      "name": "Mundo Maya",
+      "kind": "Hybride F1",
+      "group": "F1 introgressé",
+      "country": "",
+      "alias": "EC16",
+      "status": "documenté",
+      "note": "Croisement de première génération.",
+      "sources": [
+        "w_mundo-maya"
+      ]
+    },
+    {
+      "id": "et25",
+      "species": "arabica",
+      "name": "ET25",
+      "kind": "Accession de collection",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Parent de Esperanza nommé dans la fiche de sélection ; sous-groupe non attribué.",
+      "sources": [
+        "w_esperanza"
+      ]
+    },
+    {
+      "id": "esperanza",
+      "species": "arabica",
+      "name": "Esperanza",
+      "kind": "Hybride F1",
+      "group": "F1 introgressé",
+      "country": "",
+      "alias": "L4 A5",
+      "status": "documenté",
+      "note": "Croisement de première génération.",
+      "sources": [
+        "w_esperanza"
+      ]
+    },
+    {
+      "id": "et41",
+      "species": "arabica",
+      "name": "ET41",
+      "kind": "Accession de collection",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Parent de Casiopea nommé dans la fiche de sélection ; sous-groupe non attribué.",
+      "sources": [
+        "w_casiopea"
+      ]
+    },
+    {
+      "id": "casiopea",
+      "species": "arabica",
+      "name": "Casiopea",
+      "kind": "Hybride F1",
+      "group": "F1 non introgressé",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Croisement de première génération.",
+      "sources": [
+        "w_casiopea"
+      ]
+    },
+    {
+      "id": "e531",
+      "species": "arabica",
+      "name": "E531",
+      "kind": "Accession de collection",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Parent de H3 nommé dans la fiche de sélection ; sous-groupe non attribué.",
+      "sources": [
+        "w_h3"
+      ]
+    },
+    {
+      "id": "h3",
+      "species": "arabica",
+      "name": "H3",
+      "kind": "Hybride F1",
+      "group": "F1 non introgressé",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Croisement de première génération.",
+      "sources": [
+        "w_h3"
+      ]
+    },
+    {
+      "id": "parent-male-sterile-starmaya",
+      "species": "arabica",
+      "name": "Parent mâle-stérile Starmaya",
+      "kind": "Accession parentale",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Matériel sauvage éthiopien ou soudanais selon WCR ; identité précise à consolider.",
+      "sources": [
+        "w_starmaya"
+      ]
+    },
+    {
+      "id": "starmaya",
+      "species": "arabica",
+      "name": "Starmaya",
+      "kind": "Hybride F1",
+      "group": "F1 introgressé",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Semences F1 produites grâce à un parent mâle-stérile ; ne pas confondre avec la ressemence de F1.",
+      "sources": [
+        "w_starmaya",
+        "rdA"
+      ]
+    },
+    {
+      "id": "s288",
+      "species": "arabica",
+      "name": "S288",
+      "kind": "Lignée introgressée",
+      "group": "Introgression",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Ascendance C. liberica selon la fiche S795.",
+      "sources": [
+        "w_s795"
+      ]
+    },
+    {
+      "id": "s795",
+      "species": "arabica",
+      "name": "S795",
+      "kind": "Lignée sélectionnée",
+      "group": "Introgression",
+      "country": "Inde",
+      "alias": "Jember, Selection 3",
+      "status": "documenté",
+      "note": "Croisement S288 et Kent, distinct des familles issues du Timor.",
+      "sources": [
+        "w_s795"
+      ]
+    },
+    {
+      "id": "t5175",
+      "species": "arabica",
+      "name": "T5175",
+      "kind": "Population de sélection",
+      "group": "Catimor",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Matériel apparenté à Catimor ; filiation exacte à compléter.",
+      "sources": [
+        "wA",
+        "rdA"
+      ]
+    },
+    {
+      "id": "t8667",
+      "species": "arabica",
+      "name": "T8667",
+      "kind": "Population de sélection",
+      "group": "Catimor",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Matériel apparenté à Catimor ; filiation exacte à compléter.",
+      "sources": [
+        "wA",
+        "rdA"
+      ]
+    },
+    {
+      "id": "ab3-java",
+      "species": "arabica",
+      "name": "AB3 Java",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "anacafe-14",
+      "species": "arabica",
+      "name": "Anacafé 14",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "batian",
+      "species": "arabica",
+      "name": "Batian",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "bpl10-java",
+      "species": "arabica",
+      "name": "BPL10 Java",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "caripe-criollo",
+      "species": "arabica",
+      "name": "Caripe Criollo",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "catigua-mg2",
+      "species": "arabica",
+      "name": "Catiguá MG2",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "catimor-129",
+      "species": "arabica",
+      "name": "Catimor 129",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "catisic",
+      "species": "arabica",
+      "name": "Catisic",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "costa-rica-95",
+      "species": "arabica",
+      "name": "Costa Rica 95",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "ec15-mundomex",
+      "species": "arabica",
+      "name": "EC15 MundoMex",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "evaluna",
+      "species": "arabica",
+      "name": "Evaluna",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "fronton",
+      "species": "arabica",
+      "name": "Fronton",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "harar-rwanda",
+      "species": "arabica",
+      "name": "Harar Rwanda",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "ihcafe-90",
+      "species": "arabica",
+      "name": "IHCAFE 90",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "ipr-103",
+      "species": "arabica",
+      "name": "IPR 103",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "kartika-1",
+      "species": "arabica",
+      "name": "Kartika 1",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "kp423",
+      "species": "arabica",
+      "name": "KP423",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "lempira",
+      "species": "arabica",
+      "name": "Lempira",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "mibirizi",
+      "species": "arabica",
+      "name": "Mibirizi",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "monte-claro",
+      "species": "arabica",
+      "name": "Monte Claro",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "nayarita",
+      "species": "arabica",
+      "name": "Nayarita",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "nyasaland",
+      "species": "arabica",
+      "name": "Nyasaland",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "oro-azteca",
+      "species": "arabica",
+      "name": "Oro Azteca",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "paraiso",
+      "species": "arabica",
+      "name": "Paraiso",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "pop3303-21",
+      "species": "arabica",
+      "name": "Pop3303/21",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "rab-c15",
+      "species": "arabica",
+      "name": "RAB C15",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "ruiru-11",
+      "species": "arabica",
+      "name": "Ruiru 11",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "s4808",
+      "species": "arabica",
+      "name": "S4808",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "sl14",
+      "species": "arabica",
+      "name": "SL14",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "sln-5b",
+      "species": "arabica",
+      "name": "Sln.5B",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "sln-6",
+      "species": "arabica",
+      "name": "Sln.6",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "tekisic",
+      "species": "arabica",
+      "name": "Tekisic",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "venecia",
+      "species": "arabica",
+      "name": "Venecia",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wA"
+      ]
+    },
+    {
+      "id": "laurina",
+      "species": "arabica",
+      "name": "Laurina",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "sources": [
+        "book",
+        "pxl"
+      ]
+    },
+    {
+      "id": "blue-mountain",
+      "species": "arabica",
+      "name": "Blue Mountain",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "sources": [
+        "book",
+        "pxl"
+      ]
+    },
+    {
+      "id": "wush-wush",
+      "species": "arabica",
+      "name": "Wush Wush",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "sources": [
+        "book",
+        "pxl"
+      ]
+    },
+    {
+      "id": "pink-bourbon",
+      "species": "arabica",
+      "name": "Pink Bourbon",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "à arbitrer",
+      "note": "PXL signale les limites des tests génétiques commerciaux. Ne pas déduire une parenté à partir du nom commercial.",
+      "sources": [
+        "pxlCol",
+        "book"
+      ]
+    },
+    {
+      "id": "chiroso",
+      "species": "arabica",
+      "name": "Chiroso",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "à arbitrer",
+      "note": "PXL signale les limites des tests génétiques commerciaux. Ne pas déduire une parenté à partir du nom commercial.",
+      "sources": [
+        "pxlCol",
+        "book"
+      ]
+    },
+    {
+      "id": "maracaturra",
+      "species": "arabica",
+      "name": "Maracaturra",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "sources": [
+        "book",
+        "pxl"
+      ]
+    },
+    {
+      "id": "castillo",
+      "species": "arabica",
+      "name": "Castillo",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "sources": [
+        "book",
+        "pxl"
+      ]
+    },
+    {
+      "id": "colombia",
+      "species": "arabica",
+      "name": "Colombia",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "sources": [
+        "book",
+        "pxl"
+      ]
+    },
+    {
+      "id": "icatu",
+      "species": "arabica",
+      "name": "Icatu",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "sources": [
+        "book",
+        "pxl"
+      ]
+    },
+    {
+      "id": "acaia",
+      "species": "arabica",
+      "name": "Acaiá",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "sources": [
+        "book",
+        "pxl"
+      ]
+    },
+    {
+      "id": "yellow-bourbon",
+      "species": "arabica",
+      "name": "Yellow Bourbon",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "sources": [
+        "book",
+        "pxl"
+      ]
+    },
+    {
+      "id": "red-bourbon",
+      "species": "arabica",
+      "name": "Red Bourbon",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "sources": [
+        "book",
+        "pxl"
+      ]
+    },
+    {
+      "id": "74110",
+      "species": "arabica",
+      "name": "74110",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "sources": [
+        "book",
+        "pxl"
+      ]
+    },
+    {
+      "id": "74112",
+      "species": "arabica",
+      "name": "74112",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "sources": [
+        "book",
+        "pxl"
+      ]
+    },
+    {
+      "id": "74158",
+      "species": "arabica",
+      "name": "74158",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "sources": [
+        "book",
+        "pxl"
+      ]
+    },
+    {
+      "id": "sende",
+      "species": "arabica",
+      "name": "Sende",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "sources": [
+        "book",
+        "pxl"
+      ]
+    },
+    {
+      "id": "limu-1",
+      "species": "arabica",
+      "name": "Limu 1",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "sources": [
+        "book",
+        "pxl"
+      ]
+    },
+    {
+      "id": "bp-534",
+      "species": "canephora",
+      "name": "BP 534",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Indonésie",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "bp-936",
+      "species": "canephora",
+      "name": "BP 936",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Indonésie",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "bp-939",
+      "species": "canephora",
+      "name": "BP 939",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Indonésie",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "brs-1216",
+      "species": "canephora",
+      "name": "BRS 1216",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Brésil",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "brs-2299",
+      "species": "canephora",
+      "name": "BRS 2299",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Brésil",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "brs-2314",
+      "species": "canephora",
+      "name": "BRS 2314",
+      "kind": "Sélection clonale",
+      "group": "Guinea × Congo (WCR)",
+      "country": "Brésil",
+      "alias": "",
+      "status": "documenté",
+      "note": "Croisement contrôlé par Embrapa en 2004 ; mère sélectionnée puis clonée. Correspondance précise avec les quatre groupes RD2 non déduite.",
+      "sources": [
+        "w_brs-2314",
+        "pxlBr"
+      ]
+    },
+    {
+      "id": "brs-2336",
+      "species": "canephora",
+      "name": "BRS 2336",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Brésil",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "brs-2357",
+      "species": "canephora",
+      "name": "BRS 2357",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Brésil",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "brs-3137",
+      "species": "canephora",
+      "name": "BRS 3137",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Brésil",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "brs-3193",
+      "species": "canephora",
+      "name": "BRS 3193",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Brésil",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "brs-3210",
+      "species": "canephora",
+      "name": "BRS 3210",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Brésil",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "brs-3213",
+      "species": "canephora",
+      "name": "BRS 3213",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Brésil",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "brs-3220",
+      "species": "canephora",
+      "name": "BRS 3220",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Brésil",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "inifap-00-24",
+      "species": "canephora",
+      "name": "INIFAP 00-24",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Mexique",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "inifap-00-28",
+      "species": "canephora",
+      "name": "INIFAP 00-28",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Mexique",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "inifap-95-9",
+      "species": "canephora",
+      "name": "INIFAP 95-9",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Mexique",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "inifap-97-14",
+      "species": "canephora",
+      "name": "INIFAP 97-14",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Mexique",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "inifap-97-15",
+      "species": "canephora",
+      "name": "INIFAP 97-15",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Mexique",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "naro-kituza-robusta-1",
+      "species": "canephora",
+      "name": "NARO-Kituza Robusta 1",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Ouganda",
+      "alias": "KR1",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "naro-kituza-robusta-2",
+      "species": "canephora",
+      "name": "NARO-Kituza Robusta 2",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Ouganda",
+      "alias": "KR2",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "naro-kituza-robusta-3",
+      "species": "canephora",
+      "name": "NARO-Kituza Robusta 3",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Ouganda",
+      "alias": "KR3",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "naro-kituza-robusta-4",
+      "species": "canephora",
+      "name": "NARO-Kituza Robusta 4",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Ouganda",
+      "alias": "KR4",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "naro-kituza-robusta-5",
+      "species": "canephora",
+      "name": "NARO-Kituza Robusta 5",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Ouganda",
+      "alias": "KR5",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "naro-kituza-robusta-6",
+      "species": "canephora",
+      "name": "NARO-Kituza Robusta 6",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Ouganda",
+      "alias": "KR6",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "naro-kituza-robusta-7",
+      "species": "canephora",
+      "name": "NARO-Kituza Robusta 7",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Ouganda",
+      "alias": "KR7",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "naro-kituza-robusta-8",
+      "species": "canephora",
+      "name": "NARO-Kituza Robusta 8",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Ouganda",
+      "alias": "KR8",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "naro-kituza-robusta-9",
+      "species": "canephora",
+      "name": "NARO-Kituza Robusta 9",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Ouganda",
+      "alias": "KR9",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "naro-kituza-robusta-10",
+      "species": "canephora",
+      "name": "NARO-Kituza Robusta 10",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Ouganda",
+      "alias": "KR10",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "roubi-1",
+      "species": "canephora",
+      "name": "Roubi 1",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Côte d’Ivoire",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "roubi-2",
+      "species": "canephora",
+      "name": "Roubi 2",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Côte d’Ivoire",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "roubi-4",
+      "species": "canephora",
+      "name": "Roubi 4",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Côte d’Ivoire",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "roubi-5",
+      "species": "canephora",
+      "name": "Roubi 5",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Côte d’Ivoire",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "roubi-6",
+      "species": "canephora",
+      "name": "Roubi 6",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Côte d’Ivoire",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "roubi-7",
+      "species": "canephora",
+      "name": "Roubi 7",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Côte d’Ivoire",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "roubi-8",
+      "species": "canephora",
+      "name": "Roubi 8",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Côte d’Ivoire",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "roubi-9",
+      "species": "canephora",
+      "name": "Roubi 9",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Côte d’Ivoire",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "roubi-10",
+      "species": "canephora",
+      "name": "Roubi 10",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Côte d’Ivoire",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "sa-237",
+      "species": "canephora",
+      "name": "SA 237",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Inde",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "sln-1r",
+      "species": "canephora",
+      "name": "Sln.1R",
+      "kind": "Matériel introgressé",
+      "group": "Congusta",
+      "country": "Inde",
+      "alias": "",
+      "status": "documenté",
+      "note": "Famille indienne impliquant des croisements C. canephora et C. congensis. Filiation individuelle à compléter.",
+      "sources": [
+        "wC",
+        "rdC"
+      ]
+    },
+    {
+      "id": "sln-2r",
+      "species": "canephora",
+      "name": "Sln.2R",
+      "kind": "Matériel introgressé",
+      "group": "Congusta",
+      "country": "Inde",
+      "alias": "",
+      "status": "documenté",
+      "note": "Famille indienne impliquant des croisements C. canephora et C. congensis. Filiation individuelle à compléter.",
+      "sources": [
+        "wC",
+        "rdC"
+      ]
+    },
+    {
+      "id": "sln-3r",
+      "species": "canephora",
+      "name": "Sln.3R",
+      "kind": "Matériel introgressé",
+      "group": "Congusta",
+      "country": "Inde",
+      "alias": "",
+      "status": "documenté",
+      "note": "Famille indienne impliquant des croisements C. canephora et C. congensis. Filiation individuelle à compléter.",
+      "sources": [
+        "wC",
+        "rdC"
+      ]
+    },
+    {
+      "id": "tr11",
+      "species": "canephora",
+      "name": "TR11",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Vietnam",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "tr4",
+      "species": "canephora",
+      "name": "TR4",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Vietnam",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "tr9",
+      "species": "canephora",
+      "name": "TR9",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Vietnam",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "trs1",
+      "species": "canephora",
+      "name": "TRS1",
+      "kind": "Cultivar synthétique / polyclonal",
+      "group": "Congo (WCR)",
+      "country": "Vietnam",
+      "alias": "",
+      "status": "documenté",
+      "note": "Matériel issu d’un programme de jardins semenciers avec quatre clones parentaux ; ce n’est pas un croisement biparental unique.",
+      "sources": [
+        "w_trs1"
+      ]
+    },
+    {
+      "id": "xanh-lun",
+      "species": "canephora",
+      "name": "Xanh lun",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Vietnam",
+      "alias": "TS5",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "perdenia",
+      "species": "canephora",
+      "name": "Perdenia",
+      "kind": "À préciser",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "index",
+      "note": "Nom inventorié ; parenté et caractéristiques individuelles non encore auditées.",
+      "sources": [
+        "wC"
+      ]
+    },
+    {
+      "id": "robusta-640",
+      "species": "canephora",
+      "name": "Robusta 640",
+      "kind": "Génotype parental",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Parent nommé par Embrapa dans le catalogue WCR.",
+      "sources": [
+        "w_brs-2314"
+      ]
+    },
+    {
+      "id": "encapa-03",
+      "species": "canephora",
+      "name": "Encapa 03",
+      "kind": "Génotype parental",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Parent nommé par Embrapa dans le catalogue WCR.",
+      "sources": [
+        "w_brs-2314"
+      ]
+    },
+    {
+      "id": "tr12",
+      "species": "canephora",
+      "name": "TR12",
+      "kind": "Clone parental",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Clone parental cité pour TRS1.",
+      "sources": [
+        "w_trs1"
+      ]
+    },
+    {
+      "id": "nemaya",
+      "species": "canephora",
+      "name": "Nemaya",
+      "kind": "Porte-greffe",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Cultivar de C. canephora utilisé en greffage d’Arabica.",
+      "sources": [
+        "w_nemaya"
+      ]
+    },
+    {
+      "id": "t3561",
+      "species": "canephora",
+      "name": "T3561",
+      "kind": "Accession parentale",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Parent nommé dans la fiche Nemaya.",
+      "sources": [
+        "w_nemaya"
+      ]
+    },
+    {
+      "id": "t3751",
+      "species": "canephora",
+      "name": "T3751",
+      "kind": "Accession parentale",
+      "group": "",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Parent nommé dans la fiche Nemaya.",
+      "sources": [
+        "w_nemaya"
+      ]
+    },
+    {
+      "id": "game",
+      "species": "canephora",
+      "name": "Gamé",
+      "kind": "Landrace historique",
+      "group": "Guinean",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Matériel traditionnel de Guinée cité par RD2.",
+      "sources": [
+        "rdC"
+      ]
+    },
+    {
+      "id": "maclaudii",
+      "species": "canephora",
+      "name": "Maclaudii",
+      "kind": "Landrace historique",
+      "group": "Guinean",
+      "country": "",
+      "alias": "",
+      "status": "documenté",
+      "note": "Matériel traditionnel de Guinée cité par RD2.",
+      "sources": [
+        "rdC"
+      ]
+    },
+    {
+      "id": "vitoria-incaper-8142",
+      "species": "canephora",
+      "name": "Vitória Incaper 8142",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Brésil",
+      "alias": "",
+      "status": "index",
+      "note": "Programme brésilien ; composition clonale et parenté à confirmer auprès du sélectionneur.",
+      "sources": [
+        "pxlBr",
+        "pxl"
+      ]
+    },
+    {
+      "id": "emcapa-8141",
+      "species": "canephora",
+      "name": "Emcapa 8141",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Brésil",
+      "alias": "",
+      "status": "index",
+      "note": "Programme brésilien ; composition clonale et parenté à confirmer auprès du sélectionneur.",
+      "sources": [
+        "pxlBr",
+        "pxl"
+      ]
+    },
+    {
+      "id": "emcaper-8151",
+      "species": "canephora",
+      "name": "Emcaper 8151",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Brésil",
+      "alias": "",
+      "status": "index",
+      "note": "Programme brésilien ; composition clonale et parenté à confirmer auprès du sélectionneur.",
+      "sources": [
+        "pxlBr",
+        "pxl"
+      ]
+    },
+    {
+      "id": "diamante-es8112",
+      "species": "canephora",
+      "name": "Diamante ES8112",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Brésil",
+      "alias": "",
+      "status": "index",
+      "note": "Programme brésilien ; composition clonale et parenté à confirmer auprès du sélectionneur.",
+      "sources": [
+        "pxlBr",
+        "pxl"
+      ]
+    },
+    {
+      "id": "marilandia-es-8143",
+      "species": "canephora",
+      "name": "Marilândia ES 8143",
+      "kind": "À préciser",
+      "group": "",
+      "country": "Brésil",
+      "alias": "",
+      "status": "index",
+      "note": "Programme brésilien ; composition clonale et parenté à confirmer auprès du sélectionneur.",
+      "sources": [
+        "pxlBr",
+        "pxl"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "bourbon",
+      "to": "caturra",
+      "type": "mutation",
+      "source": "rdA",
+      "confidence": "documenté"
+    },
+    {
+      "from": "bourbon",
+      "to": "villa-sarchi",
+      "type": "mutation",
+      "source": "rdA",
+      "confidence": "documenté"
+    },
+    {
+      "from": "typica",
+      "to": "maragogipe",
+      "type": "mutation",
+      "source": "w_maragogipe",
+      "confidence": "documenté"
+    },
+    {
+      "from": "bourbon",
+      "to": "pacas",
+      "type": "mutation",
+      "source": "w_pacas",
+      "confidence": "documenté"
+    },
+    {
+      "from": "typica",
+      "to": "pache",
+      "type": "mutation",
+      "source": "w_pache",
+      "confidence": "documenté"
+    },
+    {
+      "from": "typica",
+      "to": "mundo-novo",
+      "type": "croisement naturel",
+      "source": "rdA",
+      "confidence": "documenté"
+    },
+    {
+      "from": "bourbon",
+      "to": "mundo-novo",
+      "type": "croisement naturel",
+      "source": "rdA",
+      "confidence": "documenté"
+    },
+    {
+      "from": "mundo-novo",
+      "to": "catuai",
+      "type": "croisement",
+      "source": "rdA",
+      "confidence": "documenté"
+    },
+    {
+      "from": "caturra",
+      "to": "catuai",
+      "type": "croisement",
+      "source": "rdA",
+      "confidence": "documenté"
+    },
+    {
+      "from": "pacas",
+      "to": "pacamara",
+      "type": "croisement",
+      "source": "w_pacamara",
+      "confidence": "documenté"
+    },
+    {
+      "from": "maragogipe",
+      "to": "pacamara",
+      "type": "croisement",
+      "source": "w_pacamara",
+      "confidence": "documenté"
+    },
+    {
+      "from": "caturra",
+      "to": "catimor",
+      "type": "origine de famille",
+      "source": "rdA",
+      "confidence": "schématique"
+    },
+    {
+      "from": "hybride-de-timor",
+      "to": "catimor",
+      "type": "origine de famille",
+      "source": "rdA",
+      "confidence": "schématique"
+    },
+    {
+      "from": "villa-sarchi",
+      "to": "sarchimor",
+      "type": "origine de famille",
+      "source": "rdA",
+      "confidence": "schématique"
+    },
+    {
+      "from": "hybride-de-timor",
+      "to": "sarchimor",
+      "type": "origine de famille",
+      "source": "rdA",
+      "confidence": "schématique"
+    },
+    {
+      "from": "catuai",
+      "to": "cavimor",
+      "type": "origine de famille",
+      "source": "rdA",
+      "confidence": "schématique"
+    },
+    {
+      "from": "hybride-de-timor",
+      "to": "cavimor",
+      "type": "origine de famille",
+      "source": "rdA",
+      "confidence": "schématique"
+    },
+    {
+      "from": "hdt-832-2",
+      "to": "t5296",
+      "type": "croisement puis sélection",
+      "source": "w_t5296",
+      "confidence": "documenté"
+    },
+    {
+      "from": "villa-sarchi",
+      "to": "t5296",
+      "type": "croisement puis sélection",
+      "source": "w_t5296",
+      "confidence": "documenté"
+    },
+    {
+      "from": "t5296",
+      "to": "cuscatleco",
+      "type": "sélection",
+      "source": "w_t5296",
+      "confidence": "documenté"
+    },
+    {
+      "from": "t5296",
+      "to": "parainema",
+      "type": "sélection",
+      "source": "w_t5296",
+      "confidence": "documenté"
+    },
+    {
+      "from": "hdt-832-2",
+      "to": "iapar-59",
+      "type": "croisement puis sélection",
+      "source": "w_iapar-59",
+      "confidence": "documenté"
+    },
+    {
+      "from": "villa-sarchi",
+      "to": "iapar-59",
+      "type": "croisement puis sélection",
+      "source": "w_iapar-59",
+      "confidence": "documenté"
+    },
+    {
+      "from": "hdt-832-2",
+      "to": "obata-red",
+      "type": "croisement puis sélection",
+      "source": "w_obata-red",
+      "confidence": "documenté"
+    },
+    {
+      "from": "villa-sarchi",
+      "to": "obata-red",
+      "type": "croisement puis sélection",
+      "source": "w_obata-red",
+      "confidence": "documenté"
+    },
+    {
+      "from": "hdt-832-2",
+      "to": "marsellesa",
+      "type": "croisement puis sélection",
+      "source": "w_starmaya",
+      "confidence": "documenté"
+    },
+    {
+      "from": "villa-sarchi",
+      "to": "marsellesa",
+      "type": "croisement puis sélection",
+      "source": "w_starmaya",
+      "confidence": "documenté"
+    },
+    {
+      "from": "iapar-59",
+      "to": "ipr-107",
+      "type": "croisement",
+      "source": "w_ipr-107",
+      "confidence": "documenté"
+    },
+    {
+      "from": "mundo-novo",
+      "to": "ipr-107",
+      "type": "croisement",
+      "source": "w_ipr-107",
+      "confidence": "documenté"
+    },
+    {
+      "from": "t5296",
+      "to": "centroamericano",
+      "type": "croisement F1",
+      "source": "w_centroamericano",
+      "confidence": "documenté"
+    },
+    {
+      "from": "rume-sudan",
+      "to": "centroamericano",
+      "type": "croisement F1",
+      "source": "w_centroamericano",
+      "confidence": "documenté"
+    },
+    {
+      "from": "t5296",
+      "to": "milenio",
+      "type": "croisement F1",
+      "source": "w_milenio",
+      "confidence": "documenté"
+    },
+    {
+      "from": "rume-sudan",
+      "to": "milenio",
+      "type": "croisement F1",
+      "source": "w_milenio",
+      "confidence": "documenté"
+    },
+    {
+      "from": "t5296",
+      "to": "mundo-maya",
+      "type": "croisement F1",
+      "source": "w_mundo-maya",
+      "confidence": "documenté"
+    },
+    {
+      "from": "et01",
+      "to": "mundo-maya",
+      "type": "croisement F1",
+      "source": "w_mundo-maya",
+      "confidence": "documenté"
+    },
+    {
+      "from": "t5296",
+      "to": "esperanza",
+      "type": "croisement F1",
+      "source": "w_esperanza",
+      "confidence": "documenté"
+    },
+    {
+      "from": "et25",
+      "to": "esperanza",
+      "type": "croisement F1",
+      "source": "w_esperanza",
+      "confidence": "documenté"
+    },
+    {
+      "from": "caturra",
+      "to": "casiopea",
+      "type": "croisement F1",
+      "source": "w_casiopea",
+      "confidence": "documenté"
+    },
+    {
+      "from": "et41",
+      "to": "casiopea",
+      "type": "croisement F1",
+      "source": "w_casiopea",
+      "confidence": "documenté"
+    },
+    {
+      "from": "caturra",
+      "to": "h3",
+      "type": "croisement F1",
+      "source": "w_h3",
+      "confidence": "documenté"
+    },
+    {
+      "from": "e531",
+      "to": "h3",
+      "type": "croisement F1",
+      "source": "w_h3",
+      "confidence": "documenté"
+    },
+    {
+      "from": "marsellesa",
+      "to": "starmaya",
+      "type": "croisement F1",
+      "source": "w_starmaya",
+      "confidence": "documenté"
+    },
+    {
+      "from": "parent-male-sterile-starmaya",
+      "to": "starmaya",
+      "type": "croisement F1",
+      "source": "w_starmaya",
+      "confidence": "documenté"
+    },
+    {
+      "from": "s288",
+      "to": "s795",
+      "type": "croisement",
+      "source": "w_s795",
+      "confidence": "documenté"
+    },
+    {
+      "from": "kent",
+      "to": "s795",
+      "type": "croisement",
+      "source": "w_s795",
+      "confidence": "documenté"
+    },
+    {
+      "from": "robusta-640",
+      "to": "brs-2314",
+      "type": "croisement puis sélection clonale",
+      "source": "w_brs-2314",
+      "confidence": "documenté"
+    },
+    {
+      "from": "encapa-03",
+      "to": "brs-2314",
+      "type": "croisement puis sélection clonale",
+      "source": "w_brs-2314",
+      "confidence": "documenté"
+    },
+    {
+      "from": "tr4",
+      "to": "trs1",
+      "type": "clones parentaux",
+      "source": "w_trs1",
+      "confidence": "documenté"
+    },
+    {
+      "from": "tr9",
+      "to": "trs1",
+      "type": "clones parentaux",
+      "source": "w_trs1",
+      "confidence": "documenté"
+    },
+    {
+      "from": "tr11",
+      "to": "trs1",
+      "type": "clones parentaux",
+      "source": "w_trs1",
+      "confidence": "documenté"
+    },
+    {
+      "from": "tr12",
+      "to": "trs1",
+      "type": "clones parentaux",
+      "source": "w_trs1",
+      "confidence": "documenté"
+    },
+    {
+      "from": "t3561",
+      "to": "nemaya",
+      "type": "croisement",
+      "source": "w_nemaya",
+      "confidence": "documenté"
+    },
+    {
+      "from": "t3751",
+      "to": "nemaya",
+      "type": "croisement",
+      "source": "w_nemaya",
+      "confidence": "documenté"
+    }
+  ],
+  "audits": [
+    [
+      "Chiroso et Pink Bourbon",
+      "Le chapitre donne deux filiations incompatibles pour Chiroso. PXL rappelle les limites du génotypage commercial.",
+      "Laisser les parentés ouvertes. Documenter les résultats par échantillon avant toute attribution.",
+      [
+        "book",
+        "pxlCol"
+      ]
+    ],
+    [
+      "Java, SL34, K7",
+      "Le livre les range parmi les Typica.",
+      "Java : matériel éthiopien ; SL34 et K7 : Ethiopian Legacy selon RD2. Propositions à valider.",
+      [
+        "book",
+        "rdA",
+        "w_java"
+      ]
+    ],
+    [
+      "Rume Sudan",
+      "RD2 le place dans South Sudan ; WCR emploie parfois une désignation éthiopienne.",
+      "Retenir le cadre de RD2 pour le groupe et conserver la divergence textuelle.",
+      [
+        "rdA",
+        "w_centroamericano"
+      ]
+    ],
+    [
+      "T5296 et Centroamericano",
+      "Le livre donne T5296 comme Catimor et H1 comme T5175 × Rume Sudan.",
+      "WCR décrit T5296 comme Sarchimor, puis H1 comme T5296 × Rume Sudan.",
+      [
+        "book",
+        "w_t5296",
+        "w_centroamericano"
+      ]
+    ],
+    [
+      "Milenio, Mundo Maya, Esperanza, H3, Casiopea",
+      "Les parentés divergent entre le manuscrit et les fiches WCR.",
+      "Présenter la parenté publiée sur chaque fiche avec statut documentaire ; validation éditoriale requise.",
+      [
+        "book",
+        "w_milenio",
+        "w_mundo-maya",
+        "w_esperanza",
+        "w_h3",
+        "w_casiopea"
+      ]
+    ],
+    [
+      "S795",
+      "Le livre indique Typica × Timor.",
+      "WCR indique S288 (introgression Liberica) × Kent.",
+      [
+        "book",
+        "w_s795"
+      ]
+    ],
+    [
+      "Nemaya",
+      "Le catalogue Arabica contient un porte-greffe Canephora.",
+      "Classer le matériel dans Canephora tout en conservant son usage sur Arabica.",
+      [
+        "book",
+        "w_nemaya"
+      ]
+    ],
+    [
+      "Canephora : niveaux de classification",
+      "RD2 présente quatre ensembles ; WCR utilise d’autres catégories ; PXL retrace plusieurs résolutions moléculaires.",
+      "Ne pas convertir automatiquement un groupe WCR, un lieu de diffusion ou un pays de sélection en groupe RD2.",
+      [
+        "rdC",
+        "wC",
+        "pxl"
+      ]
+    ],
+    [
+      "Catalogue et couverture",
+      "WCR annonce 55 entrées dans son catalogue Arabica (dont Nemaya) et 47 dans Robusta. PXL annonce plus de 270 fiches.",
+      "L’inventaire de travail dépasse le WCR, mais ne revendique pas l’exhaustivité ni une importation complète de PXL.",
+      [
+        "wA",
+        "wC",
+        "pxlAtlas"
+      ]
+    ]
+  ],
+  "counts": {
+    "arabica": 102,
+    "canephora": 60,
+    "documented": 65,
+    "edges": 53
+  }
+}
