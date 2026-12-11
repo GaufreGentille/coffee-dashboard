@@ -46,3 +46,6 @@
 .herbarium-page .tcg-card.lit .tcg-masked-foil{opacity:.78}.herbarium-page .tcg-card[data-finish=mat] .tcg-masked-foil,.herbarium-page .tcg-card[data-finish=emboss] .tcg-masked-foil{display:none}
 .herbarium-page .tcg-full-art .tcg-face> :not(.tcg-full-photo):not(.tcg-masked-foil){position:relative;z-index:1}.herbarium-page .tcg-full-art .tcg-face::before{z-index:-1}.herbarium-page .tcg-full-art .tcg-meta{margin-top:auto;text-shadow:0 1px 2px #07172b}.herbarium-page .tcg-full-art h3,.herbarium-page .tcg-full-art .tcg-kicker{color:#ffebbb;text-shadow:0 1px 4px #07172b}
 .local-photo-tools{border:1px solid var(--line);padding:16px;margin:12px 0 20px;background:#faf5eb}.local-photo-tools summary{font-size:14px;font-weight:650}.local-photo-tools p{font-size:13px;margin:8px 0}.local-photo-tools input{max-width:100%;font-size:13px}.local-photo-tools button{border:1px solid var(--line);background:transparent;padding:6px 10px;font-size:12px;margin:8px 0}
+
+/* Photo loading state: never conceal a failed photographic card behind a generic drawing. */
+.tcg-art[data-photo-state=loading]{display:block}.tcg-art[data-photo-state=error]{display:grid;place-items:center}.tcg-photo-error{font-size:12px;padding:12px;text-align:center;color:inherit}

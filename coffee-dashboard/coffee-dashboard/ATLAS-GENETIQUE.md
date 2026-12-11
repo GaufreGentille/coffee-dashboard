@@ -61,3 +61,7 @@ Remplace la navigation à très long fragment par une ouverture de fenêtre et u
 ### V10 : photos intégrées au dépôt de test
 
 Les cinq WebP du lot de travail sont désormais des blobs Git réels dans public/herbarium/art/. Affichage automatique uniquement sur la préversion #13, sans lanceur ni import. Premier lot affiché par défaut ; décocher pour voir les autres gabarits. Les champs rights et enabled restent en attente pour la publication générale. Ne pas fusionner les fichiers Herbarium ni les photos dans main avant validation des crédits/licences.
+
+### V11 : correctif de chargement photographique
+
+Le navigateur ne déclenchait pas nécessairement le chargement lazy d’une image détachée du DOM : le code attendait load avant de l’insérer. Insérer l’image immédiatement, utiliser eager pour les cinq cartes du lot, signaler les erreurs explicitement et conserver le Full Art après chargement. Les anciennes fonctions de lanceur ne s’activent plus sans panneau de statut. Aucun changement de données, production ou Supabase.
