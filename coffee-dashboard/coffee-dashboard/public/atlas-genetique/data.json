@@ -204,6 +204,16 @@
       "label": "Perfect Daily Grind (2024) · Chiroso",
       "url": "https://perfectdailygrind.com/2024/02/chiroso-up-and-coming-competition-coffee/",
       "kind": "Presse spécialisée · témoignages"
+    },
+    "w_gesha_panama": {
+      "label": "WCR · Geisha (Panama), accession T2722",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama",
+      "kind": "Fiche de sélection · potentiel sensoriel"
+    },
+    "w_brs2314_sensory": {
+      "label": "WCR · BRS 2314, évaluations sensorielles Embrapa",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/brs-2314",
+      "kind": "Fiche de sélection · profil sensoriel"
     }
   },
   "groups": {
@@ -273,8 +283,7 @@
         "finish": "mat",
         "place": "Yémen · diffusion historique",
         "placeSource": "rdA",
-        "rarity": null,
-        "sensory": []
+        "rarity": null
       }
     },
     {
@@ -297,8 +306,7 @@
         "finish": "emboss",
         "place": "La Réunion · diffusion historique",
         "placeSource": "rdA",
-        "rarity": null,
-        "sensory": []
+        "rarity": null
       }
     },
     {
@@ -364,8 +372,7 @@
         "number": "008",
         "edition": "Origines",
         "finish": "mat",
-        "rarity": null,
-        "sensory": []
+        "rarity": null
       }
     },
     {
@@ -527,16 +534,28 @@
       "note": "La dénomination Geisha seule ne garantit pas l’identité du matériel panaméen.",
       "sources": [
         "wA",
-        "rdA"
+        "rdA",
+        "w_gesha_panama"
       ],
       "collectible": {
         "number": "003",
         "edition": "Origines",
         "finish": "gold",
         "place": "Éthiopie · matériel diffusé au Panama",
-        "placeSource": "wA",
-        "rarity": null,
-        "sensory": []
+        "placeSource": "w_gesha_panama",
+        "rarity": null
+      },
+      "sensory": {
+        "families": [
+          "Florale",
+          "Fruits jaunes"
+        ],
+        "descriptors": [
+          "Jasmin",
+          "Pêche"
+        ],
+        "context": "Potentiel décrit par WCR pour le matériel panaméen T2722 cultivé en altitude et bien conduit ; les autres Gesha ne sont pas assimilés à cette accession.",
+        "source": "w_gesha_panama"
       }
     },
     {
@@ -1334,8 +1353,7 @@
         "number": "007",
         "edition": "Obscure",
         "finish": "prism",
-        "rarity": null,
-        "sensory": []
+        "rarity": null
       }
     },
     {
@@ -1622,8 +1640,7 @@
         "finish": "reverse",
         "place": "Colombie · lieu de culture",
         "placeSource": "pxlCol",
-        "rarity": null,
-        "sensory": []
+        "rarity": null
       }
     },
     {
@@ -1692,8 +1709,7 @@
         "finish": "prism",
         "place": "Colombie · lieu de culture",
         "placeSource": "chiro2024",
-        "rarity": null,
-        "sensory": []
+        "rarity": null
       }
     },
     {
@@ -1958,7 +1974,8 @@
       "note": "Croisement contrôlé par Embrapa en 2004 ; mère sélectionnée puis clonée. Correspondance précise avec les quatre groupes RD2 non déduite.",
       "sources": [
         "w_brs-2314",
-        "pxlBr"
+        "pxlBr",
+        "w_brs2314_sensory"
       ],
       "collectible": {
         "number": "006",
@@ -1966,8 +1983,20 @@
         "finish": "holo",
         "place": "Brésil · sélection",
         "placeSource": "w_brs-2314",
-        "rarity": null,
-        "sensory": []
+        "rarity": null
+      },
+      "sensory": {
+        "families": [
+          "Gourmande",
+          "Fruitée"
+        ],
+        "descriptors": [
+          "Chocolat",
+          "Caramel",
+          "Fruits"
+        ],
+        "context": "Descripteurs rapportés dans les évaluations brésiliennes Embrapa reprises par WCR ; résultat dépendant des conditions de culture et de préparation.",
+        "source": "w_brs2314_sensory"
       }
     },
     {
