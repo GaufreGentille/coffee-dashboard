@@ -41,3 +41,7 @@ Mode sombre local à l’atlas, rangement par niveaux des filiations documentée
 ### Ajustement de la manipulation
 
 Seuls les nœuds participant à au moins un lien explicite avec un autre matériel présent dans le graphe sont déplaçables individuellement (parenté, composition, association ou hypothèse signalée). La simple appartenance à un groupe ne suffit pas. Les cadres et nœuds isolés sont fixes dans la disposition ; les glisser déplace la caméra. Le survol et la sélection restent disponibles sur toutes les entrées. Aucun changement de données ou de cartes.
+
+## Herbarium : lot photographique 01
+
+Les chemins des cinq photos fournies sont préparés (Typica, Bourbon, Gesha Panama Full Art, Chiroso Obscure, BRS 2314). Les photos ne sont pas incluses dans ce commit : transfert binaire depuis le chat non disponible via ce connecteur, et crédits/licences individuels non confirmés. `collectible.art` reste désactivé ; ne passer `enabled` à true qu’après dépôt de l’image, vérification de son identité, source et crédit, et `rights: cleared`. Bourbon orange conservé séparément, sans attribution taxonomique automatique. La galerie conserve le dessin symbolique tant que la photo ne charge pas. Aucune modification du corpus scientifique.

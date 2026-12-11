@@ -723,7 +723,16 @@
         "finish": "mat",
         "place": "Yémen · diffusion historique",
         "placeSource": "rdA",
-        "rarity": null
+        "rarity": null,
+        "art": {
+          "file": "/herbarium/art/001_typica.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false
+        }
       }
     },
     {
@@ -746,7 +755,16 @@
         "finish": "emboss",
         "place": "La Réunion · diffusion historique",
         "placeSource": "rdA",
-        "rarity": null
+        "rarity": null,
+        "art": {
+          "file": "/herbarium/art/002_bourbon.webp",
+          "position": "45% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false
+        }
       }
     },
     {
@@ -983,7 +1001,16 @@
         "finish": "gold",
         "place": "Éthiopie · matériel diffusé au Panama",
         "placeSource": "w_gesha_panama",
-        "rarity": null
+        "rarity": null,
+        "art": {
+          "file": "/herbarium/art/003_gesha.webp",
+          "position": "53% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false
+        }
       },
       "sensory": {
         "families": [
@@ -2260,7 +2287,16 @@
         "finish": "prism",
         "place": "Colombie · lieu de culture",
         "placeSource": "chiro2024",
-        "rarity": null
+        "rarity": null,
+        "art": {
+          "file": "/herbarium/art/004_chiroso.webp",
+          "position": "50% 42%",
+          "layout": "obscure",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false
+        }
       }
     },
     {
@@ -2622,7 +2658,16 @@
         "finish": "holo",
         "place": "Brésil · sélection",
         "placeSource": "w_brs-2314",
-        "rarity": null
+        "rarity": null,
+        "art": {
+          "file": "/herbarium/art/006_brs2314.webp",
+          "position": "50% 43%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false
+        }
       },
       "sensory": {
         "families": [
