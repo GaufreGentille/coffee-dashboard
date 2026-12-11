@@ -266,7 +266,16 @@
       "sources": [
         "rdA",
         "book"
-      ]
+      ],
+      "collectible": {
+        "number": "001",
+        "edition": "Origines",
+        "finish": "mat",
+        "place": "Yémen · diffusion historique",
+        "placeSource": "rdA",
+        "rarity": null,
+        "sensory": []
+      }
     },
     {
       "id": "bourbon",
@@ -281,7 +290,16 @@
       "sources": [
         "rdA",
         "w_bourbon"
-      ]
+      ],
+      "collectible": {
+        "number": "002",
+        "edition": "Origines",
+        "finish": "emboss",
+        "place": "La Réunion · diffusion historique",
+        "placeSource": "rdA",
+        "rarity": null,
+        "sensory": []
+      }
     },
     {
       "id": "caturra",
@@ -341,7 +359,14 @@
       "sources": [
         "w_pacas",
         "book"
-      ]
+      ],
+      "collectible": {
+        "number": "008",
+        "edition": "Origines",
+        "finish": "mat",
+        "rarity": null,
+        "sensory": []
+      }
     },
     {
       "id": "pache",
@@ -503,7 +528,16 @@
       "sources": [
         "wA",
         "rdA"
-      ]
+      ],
+      "collectible": {
+        "number": "003",
+        "edition": "Origines",
+        "finish": "gold",
+        "place": "Éthiopie · matériel diffusé au Panama",
+        "placeSource": "wA",
+        "rarity": null,
+        "sensory": []
+      }
     },
     {
       "id": "java",
@@ -1295,7 +1329,14 @@
           "source": "mont2021"
         }
       ],
-      "unknown": "L’identité du matériel historique d’origine reste à résoudre."
+      "unknown": "L’identité du matériel historique d’origine reste à résoudre.",
+      "collectible": {
+        "number": "007",
+        "edition": "Obscure",
+        "finish": "prism",
+        "rarity": null,
+        "sensory": []
+      }
     },
     {
       "id": "monte-claro",
@@ -1574,7 +1615,16 @@
           "source": "cen2026"
         }
       ],
-      "unknown": "Il manque une comparaison indépendante des mêmes plantes avec des références éthiopiennes et colombiennes. Ne pas attribuer une parenté unique à tous les lots."
+      "unknown": "Il manque une comparaison indépendante des mêmes plantes avec des références éthiopiennes et colombiennes. Ne pas attribuer une parenté unique à tous les lots.",
+      "collectible": {
+        "number": "005",
+        "edition": "Obscure",
+        "finish": "reverse",
+        "place": "Colombie · lieu de culture",
+        "placeSource": "pxlCol",
+        "rarity": null,
+        "sensory": []
+      }
     },
     {
       "id": "chiroso",
@@ -1635,7 +1685,16 @@
         "caturra-chiroso",
         "bourbon-chiroso",
         "chiroso-stricto"
-      ]
+      ],
+      "collectible": {
+        "number": "004",
+        "edition": "Obscure",
+        "finish": "prism",
+        "place": "Colombie · lieu de culture",
+        "placeSource": "chiro2024",
+        "rarity": null,
+        "sensory": []
+      }
     },
     {
       "id": "maracaturra",
@@ -1900,7 +1959,16 @@
       "sources": [
         "w_brs-2314",
         "pxlBr"
-      ]
+      ],
+      "collectible": {
+        "number": "006",
+        "edition": "Canephora",
+        "finish": "holo",
+        "place": "Brésil · sélection",
+        "placeSource": "w_brs-2314",
+        "rarity": null,
+        "sensory": []
+      }
     },
     {
       "id": "brs-2336",
