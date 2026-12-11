@@ -1,0 +1,55 @@
+# Atlas génétique · prototype 01
+
+Page autonome /atlas-genetique/ (noindex). Branche séparée du live, aucun lien de navigation sur le site public. Les entrées `index` ne sont pas des fiches validées ; elles sont explicitement signalées. Les liens sont typés et sourcés individuellement dans data.json. Sources prioritaires : Tasse imparfaite et RD2 Vision pour le cadre, WCR pour les généalogies de sélection, PXL Roasters (Marco De Sousa Rosa) pour l'inventaire et le contexte historique, avec crédit. L'atlas PXL annoncé à 272 entrées n'a pas pu être lu intégralement ; pas de copie intégrale revendiquée. Les divergences sont documentées plutôt que corrigées silencieusement. La page est un prototype, non un catalogue exhaustif.
+
+## Vérification
+- Vérifier le build, le chargement de data.json et l'accessibilité de la page /atlas-genetique/.
+- Tester recherche, filtres, parentés, changement d'espèce, mobile, liens sources.
+- Revoir chaque attribution, les parentés et les sources avant publication. Compléter l'inventaire PXL avec export fourni par l'auteur si possible.
+- Ne pas fusionner sans validation éditoriale et graphique.
+
+## Dossiers d’enquête
+
+Les fiches `controversy` portent un indicateur Sujet à débat, indépendamment de leur statut documentaire. Les observations `evidence` sont datées, attribuées et liées à une source ; `unknown` décrit ce qui ne peut pas être conclu ; `related` désigne des appellations associées sans lien de parenté. Ne jamais convertir une similitude de marqueurs en pourcentage d’ascendance. Une origine génétique ne démontre ni une route de circulation, ni une fraude. Le dossier Chiroso inclut les travaux 2021/2024 et les résultats institutionnels Cenicafé 2025/2026, qui nécessitent un recoupement sur des échantillons identiques. Les rapports PDF Cenicafé ont été consultés en texte, mais leur capture de page a échoué ; contrôler les tableaux sur les PDF originaux avant publication.
+
+## Cartographie et Herbarium (prototype 02)
+
+Deux vues synchronisées : fiche, carte SVG (focus et réseau). Les affiliations sont séparées des liens de filiation ; co-parents affichés dans le focus ; les nœuds non documentés restent explicitement marqués. Les lignes du petit arbre sont ancrées dans des cellules de taille uniforme. Navigation clavier, déplacement et zoom. Pas de dépendance externe ajoutée. Les 8 cartes TCG de démonstration partagent les données de l’atlas (`collectible` ne contient que métadonnées éditoriales et champs à compléter). Format 63:88, recto/verso, six finitions, Obscure pour les identités controversées. Rareté et profil sensoriel volontairement non évalués ; provenance contextualisée quand disponible. Les illustrations SVG sont symboliques, pas des diagnostics morphologiques. Les finitions peuvent être changées dans la galerie de test. Aucune persistance ni compte, aucune modification Supabase. Vérifier rendu, lisibilité, alignement, interactions et mobile avant fusion.
+
+Les filtres génétique et sensoriel sont également actifs dans la galerie. Deux profils sourcés de démonstration (Geisha Panama T2722 et BRS 2314) sont stockés au niveau de la fiche botanique et affichés sur la carte ; aucune valeur n’est inventée pour les autres entrées. Les familles sensorielles sont des regroupements éditoriaux des descripteurs des sources, pas des caractères génétiques absolus.
+
+### Correctif caméra
+
+Le recadrage n'est plus déclenché par le ResizeObserver du SVG. Observation du panneau HTML et comparaison des dimensions réelles du viewport : un vrai redimensionnement préserve le centre et l'échelle. En réseau, sélection d'un nœud sans modification des filtres = cadrage conservé ; nouveau focus, nouveau périmètre réseau ou bouton Ajuster = recadrage. Déplacement possible depuis un nœud avec seuil de 5 px et suppression du clic après glissement. Vérifier molette, glissement sur fond/nœud, sélection en réseau, changement de focus, retour fiche/carte, redimensionnement et Ajuster.
+
+## Prototype 03 : séparation et lecture
+
+Herbarium est accessible via /herbarium/ et une entrée dédiée du menu, l’atlas via /atlas-genetique/. Une seule base data.json. L’atlas affiche un résumé à droite, la fiche intégrale sous la carte mentale (ou au centre en mode fiche), et conserve les données précédentes. Les cartes ont une inclinaison maximale ±6° avec amortissement et un foil surtout dans l’illustration ou le cadre, déplacement réduit et différé. Liens directs vers la fiche via ?cultivar=identifiant#detail. Aucun changement de production ni Supabase.
+
+## Enrichissement documentaire : Canephora et Arabica
+
+Notices de travail WCR, Incaper et Embrapa, liens parentaux BP 42, Encapa 03, groupes WCR explicitement nommés, compositions clonales séparées des croisements. Les informations de rendement sont contextualisées. Les divergences SA 237, Roubi, BRS 3220 et Lempira sont signalées ; les documents de sélection originaux restent à recouper. Enrichissement des Catimors, Laurina, Maracaturra, Batian et Ruiru 11. Les données agronomiques sont sourcées individuellement. Les codes expérimentaux de clones Incaper ne sont pas assimilés à des noms officiels. Les fiches de l’inventaire sans preuve individuelle restent à documenter.
+
+### Arabica : seconde passe
+
+Pedigrees détaillés WCR, Cenicafé et littérature brésilienne. Les liens interspécifiques restent visibles en mode focus, par exemple S.274 → croisement initial de Sln.6. Une accession sans pedigree confirmé conserve son statut à documenter. Les controverses incluent les classifications discordantes, les hypothèses alternatives et les corrections du manuscrit ; aucun changement silencieux du livre. Les entrées et les liens ne sont pas un inventaire mondial exhaustif.
+
+## Prototype 04
+
+Mode sombre local à l’atlas, rangement par niveaux des filiations documentées, liens directs au survol ou à la sélection en vue réseau, bouton tous les liens. Déplacement des nœuds et groupes avec recalcul des arêtes, positions conservées durant la session par disposition. Agrandissement et réinitialisation des blocs. Pas de modification des données ou des cartes.
+
+### Ajustement de la manipulation
+
+Seuls les nœuds participant à au moins un lien explicite avec un autre matériel présent dans le graphe sont déplaçables individuellement (parenté, composition, association ou hypothèse signalée). La simple appartenance à un groupe ne suffit pas. Les cadres et nœuds isolés sont fixes dans la disposition ; les glisser déplace la caméra. Le survol et la sélection restent disponibles sur toutes les entrées. Aucun changement de données ou de cartes.
+
+## Herbarium : lot photographique 01
+
+Les chemins des cinq photos fournies sont préparés (Typica, Bourbon, Gesha Panama Full Art, Chiroso Obscure, BRS 2314). Les photos ne sont pas incluses dans ce commit : transfert binaire depuis le chat non disponible via ce connecteur, et crédits/licences individuels non confirmés. `collectible.art` reste désactivé ; ne passer `enabled` à true qu’après dépôt de l’image, vérification de son identité, source et crédit, et `rights: cleared`. Bourbon orange conservé séparément, sans attribution taxonomique automatique. La galerie conserve le dessin symbolique tant que la photo ne charge pas. Aucune modification du corpus scientifique.
+
+### Finitions v7
+
+Foil global sur le recto des cartes standard Holo, Reverse, Gold et Obscure Prism ; matte et emboss inchangés. Full Art Gesha : couche indépendante masquée par sélection de pixels rouges et tracé manuel des branches sur la photo de référence (prototype spécifique, à contrôler visuellement ; aucun foil global de secours). L’atelier photo local accepte les noms des fichiers du lot 01 d’origine ou optimisés, sans téléversement ; URLs objet éphémères, aucune persistance. Les données de publication restent verrouillées jusqu’à attribution et droits vérifiés. Les autres Full Art demanderont chacun un masque propre.
+
+### Lot 01 : lancement direct de la préversion
+
+Un lanceur HTML autonome fourni à Raph ouvre la vraie page Netlify avec les cinq WebP optimisés dans le fragment d’URL. Le module les récupère uniquement sur deploy-preview-13--kissasoko.netlify.app, efface le fragment, vérifie les identifiants et le format et les conserve dans localStorage si possible. Aucun transfert au serveur, aucune publication des photos, aucun changement des données de l’atlas. Le bouton Retirer les photos efface aussi le lot local. Les crédits et droits restent à établir avant publication générale.
