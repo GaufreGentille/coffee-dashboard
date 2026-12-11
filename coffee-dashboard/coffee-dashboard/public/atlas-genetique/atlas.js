@@ -3,7 +3,7 @@ import { mountCards } from './atlas-cards.js';
 const $=s=>document.querySelector(s),el=(t,c,txt)=>{const n=document.createElement(t);if(c)n.className=c;if(txt!=null)n.textContent=txt;return n};
 const res=await fetch('./data.json');if(!res.ok)throw Error('Atlas indisponible');const data=await res.json(),byId=new Map(data.rows.map(r=>[r.id,r]));
 let species='arabica',selected='typica',view='graph';
-const graph=createGraph($('#graph-panel'),data,id=>select(id,true),g=>{if([...$('#filter').options].some(o=>o.value===g)){ $('#filter').value=g;$('#search').value='';renderList() }});
+const graph=createGraph($('#graph-panel'),data,id=>select(id,!filtered().some(r=>r.id===id)),g=>{if([...$('#filter').options].some(o=>o.value===g)){ $('#filter').value=g;$('#search').value='';renderList() }});
 function setView(v){view=v;$('#work').dataset.view=v;$('#graph-panel').hidden=v!=='graph';document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===v)));renderList()}
 const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function link(key){const v=data.sources[key],a=el('a','',v.label);a.href=v.url;if(v.url.startsWith('http')){a.target='_blank';a.rel='noopener noreferrer'}return a}
