@@ -21,3 +21,7 @@ Les filtres génétique et sensoriel sont également actifs dans la galerie. Deu
 ### Correctif caméra
 
 Le recadrage n'est plus déclenché par le ResizeObserver du SVG. Observation du panneau HTML et comparaison des dimensions réelles du viewport : un vrai redimensionnement préserve le centre et l'échelle. En réseau, sélection d'un nœud sans modification des filtres = cadrage conservé ; nouveau focus, nouveau périmètre réseau ou bouton Ajuster = recadrage. Déplacement possible depuis un nœud avec seuil de 5 px et suppression du clic après glissement. Vérifier molette, glissement sur fond/nœud, sélection en réseau, changement de focus, retour fiche/carte, redimensionnement et Ajuster.
+
+## Prototype 03 : séparation et lecture
+
+Herbarium est accessible via /herbarium/ et une entrée dédiée du menu, l’atlas via /atlas-genetique/. Une seule base data.json. L’atlas affiche un résumé à droite, la fiche intégrale sous la carte mentale (ou au centre en mode fiche), et conserve les données précédentes. Les cartes ont une inclinaison maximale ±6° avec amortissement et un foil surtout dans l’illustration ou le cadre, déplacement réduit et différé. Liens directs vers la fiche via ?cultivar=identifiant#detail. Aucun changement de production ni Supabase.
