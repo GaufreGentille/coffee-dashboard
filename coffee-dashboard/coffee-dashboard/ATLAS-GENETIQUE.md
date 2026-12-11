@@ -33,3 +33,7 @@ Notices de travail WCR, Incaper et Embrapa, liens parentaux BP 42, Encapa 03, gr
 ### Arabica : seconde passe
 
 Pedigrees détaillés WCR, Cenicafé et littérature brésilienne. Les liens interspécifiques restent visibles en mode focus, par exemple S.274 → croisement initial de Sln.6. Une accession sans pedigree confirmé conserve son statut à documenter. Les controverses incluent les classifications discordantes, les hypothèses alternatives et les corrections du manuscrit ; aucun changement silencieux du livre. Les entrées et les liens ne sont pas un inventaire mondial exhaustif.
+
+## Prototype 04
+
+Mode sombre local à l’atlas, rangement par niveaux des filiations documentées, liens directs au survol ou à la sélection en vue réseau, bouton tous les liens. Déplacement des nœuds et groupes avec recalcul des arêtes, positions conservées durant la session par disposition. Agrandissement et réinitialisation des blocs. Pas de modification des données ou des cartes.
