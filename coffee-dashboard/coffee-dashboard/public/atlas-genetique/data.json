@@ -654,6 +654,46 @@
       "label": "WCR · Venecia",
       "url": "https://varieties.worldcoffeeresearch.org/varieties/venecia",
       "kind": "Fiche de sélection"
+    },
+    "w_typica": {
+      "label": "WCR · Typica",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/typica",
+      "kind": "Catalogue agronomique"
+    },
+    "w_caturra": {
+      "label": "WCR · Caturra",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/caturra",
+      "kind": "Catalogue agronomique"
+    },
+    "w_villa-sarchi": {
+      "label": "WCR · Villa Sarchi",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/villa-sarchi",
+      "kind": "Catalogue agronomique"
+    },
+    "w_mundo-novo": {
+      "label": "WCR · Mundo Novo",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/mundo-novo",
+      "kind": "Catalogue agronomique"
+    },
+    "w_catuai": {
+      "label": "WCR · Catuaí",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/catuai",
+      "kind": "Catalogue agronomique"
+    },
+    "w_sl28": {
+      "label": "WCR · SL28",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/sl28",
+      "kind": "Catalogue agronomique"
+    },
+    "w_sl34": {
+      "label": "WCR · SL34",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/sl34",
+      "kind": "Catalogue agronomique"
+    },
+    "w_k7": {
+      "label": "WCR · K7",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/k7",
+      "kind": "Catalogue agronomique"
     }
   },
   "groups": {
@@ -715,7 +755,8 @@
       "note": "Lignée issue de la diffusion ancienne depuis le Yémen.",
       "sources": [
         "rdA",
-        "book"
+        "book",
+        "w_typica"
       ],
       "collectible": {
         "number": "001",
@@ -733,6 +774,83 @@
           "rights": "pending",
           "enabled": false
         }
+      },
+      "history": [
+        {
+          "text": "Issue du fonds domestiqué au Yémen, cette lignée est passée par l’Inde puis Java à la fin du XVIIe siècle. Un plant arrive à Amsterdam en 1706 ; les réseaux coloniaux diffusent ensuite le matériel vers les Guyanes, le Brésil et les Antilles. Sa culture a reculé face aux sélections plus productives et résistantes.",
+          "source": "w_typica"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Haut",
+          "source": "w_typica"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Bronze",
+          "source": "w_typica"
+        },
+        {
+          "label": "Grains",
+          "value": "Gros",
+          "source": "w_typica"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Faible",
+          "source": "w_typica"
+        },
+        {
+          "label": "Rouille",
+          "value": "Sensible",
+          "source": "w_typica"
+        },
+        {
+          "label": "Nématodes",
+          "value": "Sensible",
+          "source": "w_typica"
+        },
+        {
+          "label": "CBD (anthracnose des baies)",
+          "value": "Sensible",
+          "source": "w_typica"
+        },
+        {
+          "label": "Première production",
+          "value": "4e année",
+          "source": "w_typica"
+        },
+        {
+          "label": "Nutrition",
+          "value": "Moyenne",
+          "source": "w_typica"
+        },
+        {
+          "label": "Maturation",
+          "value": "Intermédiaire",
+          "source": "w_typica"
+        },
+        {
+          "label": "Rendement fruit/grain",
+          "value": "Moyen",
+          "source": "w_typica"
+        },
+        {
+          "label": "Densité indicative",
+          "value": "3 000–4 000 plants/ha, conduite monocaulaire",
+          "source": "w_typica"
+        },
+        {
+          "label": "Altitude de référence",
+          "value": "Élevée : >1 600 m à ±5° de latitude ; >1 300 m entre 5 et 15° ; >1 000 m au-delà",
+          "source": "w_typica"
+        }
+      ],
+      "cupPotential": {
+        "text": "Très bon potentiel qualitatif à haute altitude ; aucun descripteur universel ne peut être garanti.",
+        "source": "w_typica"
       }
     },
     {
@@ -765,6 +883,33 @@
           "rights": "pending",
           "enabled": false
         }
+      },
+      "history": [
+        {
+          "text": "Introduit depuis le Yémen sur l’île de Bourbon (La Réunion) au début du XVIIIe siècle, puis diffusé en Afrique et en Amérique latine au XIXe siècle. Il constitue une base de sélection majeure en Amérique centrale et au Brésil.",
+          "source": "w_bourbon"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Haut",
+          "source": "w_bourbon"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Moyenne (référence WCR)",
+          "source": "w_bourbon"
+        },
+        {
+          "label": "Rouille",
+          "value": "Sensible",
+          "source": "w_bourbon"
+        }
+      ],
+      "cupPotential": {
+        "text": "Très bon potentiel en altitude, recherché en particulier pour la qualité de tasse.",
+        "source": "w_bourbon"
       }
     },
     {
@@ -779,7 +924,71 @@
       "note": "Sélection d’un mutant spontané de Bourbon.",
       "sources": [
         "rdA",
-        "book"
+        "book",
+        "w_caturra"
+      ],
+      "history": [
+        {
+          "text": "Repéré au Minas Gerais entre 1915 et 1918, ce mutant compact de Bourbon a été sélectionné par l’IAC à partir de 1937. Diffusé en Amérique centrale à partir du Guatemala, il a permis une intensification des plantations et servi de référence dans de nombreux essais. Son port compact est à l’origine de son utilisation dans les croisements Catimor.",
+          "source": "w_caturra"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_caturra"
+        },
+        {
+          "label": "Grains",
+          "value": "Calibre moyen (référence)",
+          "source": "w_caturra"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Moyenne (référence WCR)",
+          "source": "w_caturra"
+        },
+        {
+          "label": "Rouille",
+          "value": "Sensible",
+          "source": "w_caturra"
+        },
+        {
+          "label": "Nématodes",
+          "value": "Sensible",
+          "source": "w_caturra"
+        },
+        {
+          "label": "CBD",
+          "value": "Sensible",
+          "source": "w_caturra"
+        },
+        {
+          "label": "Première production",
+          "value": "3e année",
+          "source": "w_caturra"
+        },
+        {
+          "label": "Nutrition",
+          "value": "Élevée",
+          "source": "w_caturra"
+        },
+        {
+          "label": "Maturation",
+          "value": "Intermédiaire",
+          "source": "w_caturra"
+        },
+        {
+          "label": "Rendement fruit/grain",
+          "value": "Moyen",
+          "source": "w_caturra"
+        },
+        {
+          "label": "Densité indicative",
+          "value": "5 000–6 000 plants/ha, conduite monocaulaire",
+          "source": "w_caturra"
+        }
       ]
     },
     {
@@ -794,7 +1003,26 @@
       "note": "Sélection d’un mutant spontané de Bourbon.",
       "sources": [
         "rdA",
-        "book"
+        "book",
+        "w_villa-sarchi"
+      ],
+      "history": [
+        {
+          "text": "Mutation de Bourbon sélectionnée au Costa Rica, également appelée La Luisa ou Villalobos Bourbon. Employée dans les croisements avec l’Hybride de Timor 832/2 qui fondent la famille Sarchimor.",
+          "source": "w_villa-sarchi"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_villa-sarchi"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Altitude élevée, tolérance au vent fort",
+          "source": "w_villa-sarchi"
+        }
       ]
     },
     {
@@ -810,6 +1038,34 @@
       "sources": [
         "w_maragogipe",
         "book"
+      ],
+      "history": [
+        {
+          "text": "Mutation spontanée de Typica observée au Brésil, connue pour l’augmentation simultanée de la taille des grains, des feuilles et des entre-nœuds. Ce caractère est associé à un gène dominant. Maragogipe a été utilisé dans le croisement qui a donné Pacamara.",
+          "source": "w_maragogipe"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Grains",
+          "value": "Très gros, dits éléphants",
+          "source": "w_maragogipe"
+        },
+        {
+          "label": "Entre-nœuds",
+          "value": "Longs",
+          "source": "w_maragogipe"
+        },
+        {
+          "label": "Feuilles",
+          "value": "Grandes",
+          "source": "w_maragogipe"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Faible (manuscrit, à contextualiser)",
+          "source": "book"
+        }
       ]
     },
     {
@@ -831,7 +1087,20 @@
         "edition": "Origines",
         "finish": "mat",
         "rarity": null
-      }
+      },
+      "history": [
+        {
+          "text": "Mutation spontanée de Bourbon identifiée au Salvador. Son port réduit facilite les plantations rapprochées ; Pacas constitue le parent compact du Pacamara.",
+          "source": "w_pacas"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_pacas"
+        }
+      ]
     },
     {
       "id": "pache",
@@ -846,6 +1115,19 @@
       "sources": [
         "w_pache",
         "book"
+      ],
+      "history": [
+        {
+          "text": "Mutation de Typica affectant la taille de l’arbre. Le port réduit rend possible une densité de plantation supérieure à celle du Typica traditionnel.",
+          "source": "w_pache"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_pache"
+        }
       ]
     },
     {
@@ -860,7 +1142,26 @@
       "note": "Fond génétique Typica et Bourbon.",
       "sources": [
         "rdA",
-        "book"
+        "book",
+        "w_mundo-novo"
+      ],
+      "history": [
+        {
+          "text": "Croisement spontané entre Typica et Bourbon repéré à Mineiros do Tietê, dans l’État de São Paulo. La sélection réalisée à Novo Mundo (aujourd’hui Urupês) a donné un matériel vigoureux, ensuite croisé avec Caturra pour créer Catuaí.",
+          "source": "w_mundo-novo"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Haut",
+          "source": "w_mundo-novo"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Vertes ou bronze",
+          "source": "w_mundo-novo"
+        }
       ]
     },
     {
@@ -875,7 +1176,26 @@
       "note": "Croisement suivi de sélection.",
       "sources": [
         "rdA",
-        "book"
+        "book",
+        "w_catuai"
+      ],
+      "history": [
+        {
+          "text": "Le programme brésilien a combiné le port compact de Caturra et la vigueur de Mundo Novo. La densification rend possible une productivité élevée par hectare. Les sélections à fruits jaunes et rouges doivent être distinguées lorsqu’une accession précise est connue.",
+          "source": "w_catuai"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_catuai"
+        },
+        {
+          "label": "Productivité",
+          "value": "Élevée par surface dans les conditions adaptées",
+          "source": "w_catuai"
+        }
       ]
     },
     {
@@ -891,7 +1211,24 @@
       "sources": [
         "w_pacamara",
         "wScope"
-      ]
+      ],
+      "history": [
+        {
+          "text": "Croisement Pacas × Maragogipe réalisé au Salvador. La sélection n’a pas abouti à une population entièrement uniforme et stable ; les plants et les lots peuvent présenter de la variabilité. La présence de ce matériel dans les concours salvadoriens illustre son potentiel qualitatif.",
+          "source": "w_pacamara"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Grains",
+          "value": "Gros",
+          "source": "w_pacamara"
+        }
+      ],
+      "cupPotential": {
+        "text": "Potentiel qualitatif élevé, notamment en altitude ; la variabilité de la population impose de préciser le lot.",
+        "source": "w_pacamara"
+      }
     },
     {
       "id": "sl28",
@@ -904,8 +1241,46 @@
       "status": "documenté",
       "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
       "sources": [
-        "rdA"
-      ]
+        "rdA",
+        "w_sl28"
+      ],
+      "history": [
+        {
+          "text": "Sélection historique des Scott Agricultural Laboratories au Kenya. Sa réputation en spécialité est liée aux cafés produits en altitude ; la tolérance au déficit hydrique ne s’accompagne pas d’une résistance aux principales maladies.",
+          "source": "w_sl28"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Altitude",
+          "value": "Moyenne à élevée",
+          "source": "w_sl28"
+        },
+        {
+          "label": "Sécheresse",
+          "value": "Tolérance",
+          "source": "w_sl28"
+        },
+        {
+          "label": "Rouille et CBD",
+          "value": "Sensible",
+          "source": "w_sl28"
+        },
+        {
+          "label": "Grains",
+          "value": "Gros (référence Arabica WCR)",
+          "source": "w_sl28"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Faible (référence WCR)",
+          "source": "w_sl28"
+        }
+      ],
+      "cupPotential": {
+        "text": "Très recherché pour son potentiel qualitatif ; les notes fruitées observées sur certains lots ne sont pas un caractère invariant.",
+        "source": "w_sl28"
+      }
     },
     {
       "id": "sl34",
@@ -918,9 +1293,27 @@
       "status": "documenté",
       "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
       "sources": [
-        "rdA"
+        "rdA",
+        "w_sl34"
       ],
-      "controversy": "Classement du manuscrit différent de l’affiliation génétique RD2 ; lire le registre des arbitrages."
+      "controversy": "Classement du manuscrit différent de l’affiliation génétique RD2 ; lire le registre des arbitrages.",
+      "history": [
+        {
+          "text": "Sélectionnée au Kenya à la fin des années 1930 aux Scott Agricultural Laboratories. Son histoire est liée aux introductions de café par les missions ; l’origine génétique doit être distinguée de ces routes de diffusion.",
+          "source": "w_sl34"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "CBD",
+          "value": "Très sensible",
+          "source": "w_sl34"
+        }
+      ],
+      "cupPotential": {
+        "text": "Potentiel qualitatif exceptionnel rapporté par WCR.",
+        "source": "w_sl34"
+      }
     },
     {
       "id": "k7",
@@ -933,9 +1326,23 @@
       "status": "documenté",
       "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
       "sources": [
-        "rdA"
+        "rdA",
+        "w_k7"
       ],
-      "controversy": "Classement du manuscrit différent de l’affiliation génétique RD2 ; lire le registre des arbitrages."
+      "controversy": "Classement du manuscrit différent de l’affiliation génétique RD2 ; lire le registre des arbitrages.",
+      "history": [
+        {
+          "text": "Matériel de sélection kényan historique. Le catalogue WCR l’emploie comme référence de rendement intermédiaire, sans que cela garantisse un rendement individuel en exploitation.",
+          "source": "w_k7"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Moyenne (référence WCR)",
+          "source": "w_k7"
+        }
+      ]
     },
     {
       "id": "kent",
@@ -1023,7 +1430,25 @@
         ],
         "context": "Potentiel décrit par WCR pour le matériel panaméen T2722 cultivé en altitude et bien conduit ; les autres Gesha ne sont pas assimilés à cette accession.",
         "source": "w_gesha_panama"
-      }
+      },
+      "history": [
+        {
+          "text": "Le matériel éthiopien diffusé par CATIE sous l’accession T2722 atteint le Panama dans les années 1960. Les analyses génétiques WCR distinguent ce matériel des autres cafés portant le même nom. Sa réputation commerciale tient à des lots cultivés et préparés avec soin, en particulier en altitude.",
+          "source": "w_gesha_panama"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Identité de référence",
+          "value": "T2722",
+          "source": "w_gesha_panama"
+        },
+        {
+          "label": "Altitude",
+          "value": "Conditions élevées favorables à l’expression qualitative",
+          "source": "w_gesha_panama"
+        }
+      ]
     },
     {
       "id": "java",
@@ -1042,7 +1467,24 @@
       "controversy": "Classement du manuscrit différent de l’affiliation génétique RD2 ; lire le registre des arbitrages.",
       "related": [
         "ab3-java"
-      ]
+      ],
+      "history": [
+        {
+          "text": "Des introductions directes d’Éthiopie vers Java au XIXe siècle expliquent son nom. Longtemps considéré comme un dérivé de Typica, ce matériel a été réattribué à un fond éthiopien.",
+          "source": "w_java"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Rouille et CBD",
+          "value": "Meilleure tolérance relative que Gesha Panama selon WCR",
+          "source": "w_java"
+        }
+      ],
+      "cupPotential": {
+        "text": "Potentiel de tasse élevé ; alternative intéressante au Gesha dans certains environnements.",
+        "source": "w_java"
+      }
     },
     {
       "id": "bourbon-mayaguez-139",
@@ -1072,7 +1514,29 @@
       "note": "Matériel apparenté à Bourbon.",
       "sources": [
         "w_bourbon-mayaguez-71"
-      ]
+      ],
+      "history": [
+        {
+          "text": "Sélection diffusée en Afrique de l’Est, à distinguer du BM139 malgré la proximité des noms.",
+          "source": "w_bourbon-mayaguez-71"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Moyenne",
+          "source": "w_bourbon-mayaguez-71"
+        },
+        {
+          "label": "Maladies principales",
+          "value": "Sensible",
+          "source": "w_bourbon-mayaguez-71"
+        }
+      ],
+      "cupPotential": {
+        "text": "Bon potentiel qualitatif.",
+        "source": "w_bourbon-mayaguez-71"
+      }
     },
     {
       "id": "hybride-de-timor",
@@ -1277,6 +1741,24 @@
       "sources": [
         "w_obata-red",
         "w_t5296"
+      ],
+      "history": [
+        {
+          "text": "Sélection brésilienne à fruits rouges issue du matériel Villa Sarchi CIFC 971/10 × HDT 832/2, introduite ensuite au Costa Rica.",
+          "source": "w_obata-red"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_obata-red"
+        },
+        {
+          "label": "Rouille",
+          "value": "Résistance rapportée",
+          "source": "w_obata-red"
+        }
       ]
     },
     {
@@ -1306,6 +1788,24 @@
       "note": "Programme IDR-PR au Brésil.",
       "sources": [
         "w_ipr-107"
+      ],
+      "history": [
+        {
+          "text": "Le programme du Paraná a croisé IAPAR 59 avec Mundo Novo pour combiner compacité, adaptation et résistance à la rouille. Diffusé en 2010.",
+          "source": "w_ipr-107"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_ipr-107"
+        },
+        {
+          "label": "Rouille",
+          "value": "Résistance élevée observée lors de la diffusion et des essais multilocaux",
+          "source": "w_ipr-107"
+        }
       ]
     },
     {
@@ -1321,7 +1821,25 @@
       "sources": [
         "w_centroamericano"
       ],
-      "controversy": "Parenté ou famille contradictoire entre manuscrit et WCR ; proposition documentée, à arbitrer."
+      "controversy": "Parenté ou famille contradictoire entre manuscrit et WCR ; proposition documentée, à arbitrer.",
+      "history": [
+        {
+          "text": "Hybride F1 issu de T5296 et Rume Sudan dans le programme CIRAD–CATIE–PROMECAFE. La multiplication doit préserver l’identité F1 : les descendants issus de semences récoltées sur le F1 ne reproduisent pas nécessairement ses caractères.",
+          "source": "w_centroamericano"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Rouille",
+          "value": "Résistance rapportée",
+          "source": "w_centroamericano"
+        },
+        {
+          "label": "Productivité",
+          "value": "+22 à +47 % dans les évaluations de sélection par rapport aux références régionales",
+          "source": "w_centroamericano"
+        }
+      ]
     },
     {
       "id": "milenio",
@@ -1336,7 +1854,14 @@
       "sources": [
         "w_milenio"
       ],
-      "controversy": "Parenté différente dans le manuscrit et dans WCR ; la fiche présente la proposition documentaire."
+      "controversy": "Parenté différente dans le manuscrit et dans WCR ; la fiche présente la proposition documentaire.",
+      "history": [
+        {
+          "text": "F1 obtenu avec les mêmes parents nommés que Centroamericano, dans la première génération du programme régional. Les deux sélections ne doivent pas être confondues.",
+          "source": "w_milenio"
+        }
+      ],
+      "agronomy": []
     },
     {
       "id": "et01",
@@ -1365,7 +1890,24 @@
       "sources": [
         "w_mundo-maya"
       ],
-      "controversy": "Parenté différente dans le manuscrit et dans WCR ; la fiche présente la proposition documentaire."
+      "controversy": "Parenté différente dans le manuscrit et dans WCR ; la fiche présente la proposition documentaire.",
+      "history": [
+        {
+          "text": "Hybride F1 sélectionné pour conjuguer performances agronomiques et qualité de tasse.",
+          "source": "w_mundo-maya"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Très élevée en sol sain",
+          "source": "w_mundo-maya"
+        }
+      ],
+      "cupPotential": {
+        "text": "Très bon potentiel qualitatif rapporté au-dessus de 1 300 m dans le contexte du catalogue.",
+        "source": "w_mundo-maya"
+      }
     },
     {
       "id": "et25",
@@ -1394,7 +1936,14 @@
       "sources": [
         "w_esperanza"
       ],
-      "controversy": "Parenté différente dans le manuscrit et dans WCR ; la fiche présente la proposition documentaire."
+      "controversy": "Parenté différente dans le manuscrit et dans WCR ; la fiche présente la proposition documentaire.",
+      "history": [
+        {
+          "text": "Hybride évalué dans les années 1990 et au début des années 2000 avec Centroamericano et Milenio par le consortium de sélection régional. Il ne figurait pas dans la première sélection destinée à une diffusion commerciale.",
+          "source": "w_esperanza"
+        }
+      ],
+      "agronomy": []
     },
     {
       "id": "et41",
@@ -1423,7 +1972,14 @@
       "sources": [
         "w_casiopea"
       ],
-      "controversy": "Parenté différente dans le manuscrit et dans WCR ; la fiche présente la proposition documentaire."
+      "controversy": "Parenté différente dans le manuscrit et dans WCR ; la fiche présente la proposition documentaire.",
+      "history": [
+        {
+          "text": "Hybride F1 créé par le consortium CIRAD, PROMECAFE et CATIE ; sa parenté et son mode de multiplication le distinguent d’une lignée fixée.",
+          "source": "w_casiopea"
+        }
+      ],
+      "agronomy": []
     },
     {
       "id": "e531",
@@ -1452,7 +2008,20 @@
       "sources": [
         "w_h3"
       ],
-      "controversy": "Parenté différente dans le manuscrit et dans WCR ; la fiche présente la proposition documentaire."
+      "controversy": "Parenté différente dans le manuscrit et dans WCR ; la fiche présente la proposition documentaire.",
+      "history": [
+        {
+          "text": "Issu de la première vague de F1 du programme régional. Une sensibilité à la rouille a conduit à l’écarter de la sélection finale après 2000.",
+          "source": "w_h3"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Rouille",
+          "value": "Sensibilité observée durant la sélection",
+          "source": "w_h3"
+        }
+      ]
     },
     {
       "id": "parent-male-sterile-starmaya",
@@ -1590,6 +2159,24 @@
       ],
       "related": [
         "ruiru-11"
+      ],
+      "history": [
+        {
+          "text": "Le programme du Coffee Research Institute à Ruiru a recombiné plusieurs origines, dont SL28, SL34, Rume Sudan, N39, K7, SL4 et l’Hybride de Timor. Le cultivar composite est distinct de Ruiru 11 même si les programmes partagent du matériel.",
+          "source": "w_batian"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Rouille",
+          "value": "Résistance rapportée",
+          "source": "w_batian"
+        },
+        {
+          "label": "CBD",
+          "value": "Résistance rapportée",
+          "source": "w_batian"
+        }
       ]
     },
     {
@@ -1778,7 +2365,14 @@
       "sources": [
         "w_ipr-103"
       ],
-      "controversy": "Le manuscrit propose Obata × Catuaí ; WCR décrit Icatu nain × Catuaí IAC 99."
+      "controversy": "Le manuscrit propose Obata × Catuaí ; WCR décrit Icatu nain × Catuaí IAC 99.",
+      "history": [
+        {
+          "text": "L’Icatu nain utilisé comme parent résulte d’un programme de rétrocroisements avec des matériels Arabica. Le croisement avec Catuaí rouge IAC 99 appartient donc à une voie d’introgression distincte du Timor.",
+          "source": "w_ipr-103"
+        }
+      ],
+      "agronomy": []
     },
     {
       "id": "kartika-1",
@@ -2634,6 +3228,17 @@
           "label": "Vent",
           "value": "Défoliation possible",
           "source": "w_brs-2299"
+        },
+        {
+          "label": "Conduite",
+          "value": "Bon rendement rapporté en plein soleil",
+          "source": "w_brs-2299"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le génotypage a mis en évidence une hybridation entre matériels Conilon et Robusta. Le clone a ensuite été enregistré individuellement, en dehors du cultivar polyclonal Ouro Preto.",
+          "source": "w_brs-2299"
         }
       ]
     },
@@ -2686,6 +3291,12 @@
         {
           "label": "Compatibilité pollinique",
           "value": "Groupe II ; associer des clones des groupes I et III",
+          "source": "w_brs-2314"
+        }
+      ],
+      "history": [
+        {
+          "text": "L’Embrapa a réalisé en 2004 le croisement Robusta 640 × Encapa 03. La plante mère a été retenue et multipliée après six récoltes d’évaluation à Ouro Preto do Oeste, dans le Rondônia. Ce clone doit être associé à des partenaires polliniques compatibles.",
           "source": "w_brs-2314"
         }
       ]
@@ -2980,8 +3591,28 @@
           "label": "Trachéomycose (CWD)",
           "value": "Résistance rapportée par le programme de sélection",
           "source": "w_kr-2"
+        },
+        {
+          "label": "Rouille",
+          "value": "Critère de sélection pour la résistance",
+          "source": "w_kr-2"
+        },
+        {
+          "label": "Calibre",
+          "value": "Gros grains recherchés",
+          "source": "w_kr-2"
         }
-      ]
+      ],
+      "history": [
+        {
+          "text": "Le programme NaCORI a sélectionné ce clone au terme d’essais portant sur les maladies, le rendement, le calibre et la qualité.",
+          "source": "w_kr-2"
+        }
+      ],
+      "cupPotential": {
+        "text": "Qualité de tasse prise en compte lors de la sélection, profil aromatique spécifique non documenté ici.",
+        "source": "w_kr-2"
+      }
     },
     {
       "id": "naro-kituza-robusta-3",
@@ -3022,8 +3653,28 @@
           "label": "Trachéomycose (CWD)",
           "value": "Résistance rapportée par le programme de sélection",
           "source": "w_kr-4"
+        },
+        {
+          "label": "Rouille",
+          "value": "Critère de sélection pour la résistance",
+          "source": "w_kr-4"
+        },
+        {
+          "label": "Calibre",
+          "value": "Gros grains recherchés",
+          "source": "w_kr-4"
         }
-      ]
+      ],
+      "history": [
+        {
+          "text": "Le programme NaCORI a sélectionné ce clone au terme d’essais portant sur les maladies, le rendement, le calibre et la qualité.",
+          "source": "w_kr-4"
+        }
+      ],
+      "cupPotential": {
+        "text": "Qualité de tasse prise en compte lors de la sélection, profil aromatique spécifique non documenté ici.",
+        "source": "w_kr-4"
+      }
     },
     {
       "id": "naro-kituza-robusta-5",
@@ -4381,6 +5032,40 @@
       "sources": [
         "procafe_history"
       ]
+    },
+    {
+      "id": "garnica",
+      "name": "Garnica",
+      "species": "arabica",
+      "kind": "Lignée sélectionnée",
+      "group": "Typica / Bourbon",
+      "country": "Mexique",
+      "alias": "",
+      "status": "documenté",
+      "note": "Croisement Mundo Novo × Caturra jaune réalisé par INMECAFÉ en 1960–1961.",
+      "sources": [
+        "w_catuai"
+      ],
+      "history": [
+        {
+          "text": "Programme mexicain contemporain des sélections compactes brésiliennes ; les parents sont décrits dans l’historique de Catuaí du catalogue WCR.",
+          "source": "w_catuai"
+        }
+      ]
+    },
+    {
+      "id": "kona-typica",
+      "name": "Kona Typica",
+      "species": "arabica",
+      "kind": "Matériel historique local",
+      "group": "Typica / Bourbon",
+      "country": "Hawaï (États-Unis)",
+      "alias": "Hawaiian Kona Typica",
+      "status": "index",
+      "note": "Matériel de type Typica cité dans le chapitre 1 de Tasse imparfaite. Le nom Kona désigne aussi une provenance géographique ; identité individuelle et historique à recouper.",
+      "sources": [
+        "book"
+      ]
     }
   ],
   "edges": [
@@ -5244,6 +5929,20 @@
       "type": "parent identifié (pedigree incomplet)",
       "source": "w_ec15",
       "confidence": "documenté"
+    },
+    {
+      "from": "mundo-novo",
+      "to": "garnica",
+      "type": "croisement",
+      "source": "w_catuai",
+      "confidence": "documenté"
+    },
+    {
+      "from": "caturra",
+      "to": "garnica",
+      "type": "croisement (matériel jaune)",
+      "source": "w_catuai",
+      "confidence": "documenté"
     }
   ],
   "audits": [
@@ -5435,10 +6134,10 @@
     ]
   ],
   "counts": {
-    "arabica": 119,
+    "arabica": 121,
     "canephora": 76,
-    "documented": 171,
-    "edges": 123,
+    "documented": 172,
+    "edges": 125,
     "debated": 49
   }
 }
