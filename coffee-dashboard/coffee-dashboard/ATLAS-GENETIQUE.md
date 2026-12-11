@@ -37,3 +37,7 @@ Pedigrees détaillés WCR, Cenicafé et littérature brésilienne. Les liens int
 ## Prototype 04
 
 Mode sombre local à l’atlas, rangement par niveaux des filiations documentées, liens directs au survol ou à la sélection en vue réseau, bouton tous les liens. Déplacement des nœuds et groupes avec recalcul des arêtes, positions conservées durant la session par disposition. Agrandissement et réinitialisation des blocs. Pas de modification des données ou des cartes.
+
+### Ajustement de la manipulation
+
+Seuls les nœuds participant à au moins un lien explicite avec un autre matériel présent dans le graphe sont déplaçables individuellement (parenté, composition, association ou hypothèse signalée). La simple appartenance à un groupe ne suffit pas. Les cadres et nœuds isolés sont fixes dans la disposition ; les glisser déplace la caméra. Le survol et la sélection restent disponibles sur toutes les entrées. Aucun changement de données ou de cartes.

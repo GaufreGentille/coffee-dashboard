@@ -1,4 +1,4 @@
-import { createGraph } from './atlas-graph.js?v=4';
+import { createGraph } from './atlas-graph.js?v=5';
 const $=s=>document.querySelector(s),el=(t,c,txt)=>{const n=document.createElement(t);if(c)n.className=c;if(txt!=null)n.textContent=txt;return n};
 const themeButton=$('#theme-toggle');let dark=false;try{dark=localStorage.getItem('ks-atlas-theme')==='dark'}catch{}function setTheme(){document.documentElement.dataset.atlasTheme=dark?'dark':'light';themeButton.textContent=dark?'Mode clair':'Mode sombre';themeButton.setAttribute('aria-pressed',String(dark))}setTheme();themeButton.addEventListener('click',()=>{dark=!dark;setTheme();try{localStorage.setItem('ks-atlas-theme',dark?'dark':'light')}catch{}});
 const res=await fetch('./data.json');if(!res.ok)throw Error('Atlas indisponible');const data=await res.json(),byId=new Map(data.rows.map(r=>[r.id,r]));

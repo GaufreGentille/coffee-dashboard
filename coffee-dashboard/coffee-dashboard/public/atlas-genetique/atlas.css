@@ -28,3 +28,6 @@
 [data-atlas-theme=dark] .graph-node.selected rect{fill:#f1e8db;stroke:#f1e8db}[data-atlas-theme=dark] .graph-node.selected text{fill:#142537}
 [data-atlas-theme=dark] .graph-node.debated:not(.selected) rect{stroke:#ea8d8e}[data-atlas-theme=dark] .graph-node.cross-species:not(.selected) rect{stroke:#a8c69a}[data-atlas-theme=dark] .graph-node.graph-neighbor:not(.selected) rect{stroke:var(--accent)}
 [data-atlas-theme=dark] .graph-group rect{fill:#35495c;stroke:#6f8191}[data-atlas-theme=dark] .graph-group text{fill:#f1e8db}[data-atlas-theme=dark] .graph-edge.parent-edge{stroke:var(--orange)}[data-atlas-theme=dark] :is(.graph-edge.affiliation,.graph-edge.family-edge){stroke:#b4c1ce}[data-atlas-theme=dark] :is(.graph-edge.disputed,.graph-edge.related-edge){stroke:#ea8d8e}[data-atlas-theme=dark] .graph-section-label{fill:#b4c1ce}[data-atlas-theme=dark] .plate svg{background:#f4ede3;border-radius:4px;padding:5px}
+
+/* Only nodes with an explicit material-to-material link can move independently. */
+.graph-node,.graph-group{cursor:pointer}.graph-node[data-drag-id],.graph-cluster{cursor:grab}.graph-canvas.is-panning,.graph-canvas.is-panning *{cursor:grabbing!important}
