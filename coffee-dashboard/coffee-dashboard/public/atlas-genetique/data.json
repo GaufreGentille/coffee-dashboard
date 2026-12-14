@@ -1988,7 +1988,22 @@
       "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
       "sources": [
         "rdA"
-      ]
+      ],
+      "collectible": {
+        "number": "041",
+        "edition": "Origines",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/041_kent.webp",
+          "position": "70% 48%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "jackson-2-1257",
@@ -2503,7 +2518,22 @@
       "sources": [
         "w_iapar-59",
         "w_t5296"
-      ]
+      ],
+      "collectible": {
+        "number": "048",
+        "edition": "Origines",
+        "finish": "reverse",
+        "art": {
+          "file": "/herbarium/art/048_iapar_59.webp",
+          "position": "35% 48%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "obata-red",
@@ -2708,7 +2738,23 @@
           "source": "w_milenio"
         }
       ],
-      "agronomy": []
+      "agronomy": [],
+      "collectible": {
+        "number": "049",
+        "edition": "Origines",
+        "finish": "gold",
+        "name": "Milenio (H10)",
+        "art": {
+          "file": "/herbarium/art/049_milenio.webp",
+          "position": "50% 48%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "et01",
@@ -2754,6 +2800,22 @@
       "cupPotential": {
         "text": "Très bon potentiel qualitatif rapporté au-dessus de 1 300 m dans le contexte du catalogue.",
         "source": "w_mundo-maya"
+      },
+      "collectible": {
+        "number": "050",
+        "edition": "Origines",
+        "finish": "holo",
+        "name": "Mundo Maya (EC16)",
+        "art": {
+          "file": "/herbarium/art/050_mundo_maya.webp",
+          "position": "50% 44%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       }
     },
     {
@@ -2947,7 +3009,23 @@
       "sources": [
         "w_s795"
       ],
-      "controversy": "Classement ou filiation à corriger dans le manuscrit ; voir les sources de la fiche."
+      "controversy": "Classement ou filiation à corriger dans le manuscrit ; voir les sources de la fiche.",
+      "collectible": {
+        "number": "044",
+        "edition": "Origines",
+        "finish": "reverse",
+        "name": "S795 (Jember)",
+        "art": {
+          "file": "/herbarium/art/044_s795.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "t5175",
@@ -3010,7 +3088,13 @@
         "w_anacafe-14",
         "wScope"
       ],
-      "controversy": "Parenté historique proposée, non établie définitivement."
+      "controversy": "Parenté historique proposée, non établie définitivement.",
+      "collectible": {
+        "number": "043",
+        "edition": "Origines",
+        "finish": "emboss",
+        "note": "Croisement naturel supposé autour de 1980 à Chiquimula, entre un Catimor et Pacamara. WCR ne considère pas le matériel uniforme et stable. Photographie en attente : le fichier transmis est identique au fichier source nommé Catimor du lot 06. Attribution à confirmer."
+      }
     },
     {
       "id": "batian",
@@ -3098,7 +3182,22 @@
       "sources": [
         "w_catigua-mg2"
       ],
-      "controversy": "Le manuscrit indique Caturra comme parent ; la notice WCR donne Catuaí Amarelo IAC 86."
+      "controversy": "Le manuscrit indique Caturra comme parent ; la notice WCR donne Catuaí Amarelo IAC 86.",
+      "collectible": {
+        "number": "054",
+        "edition": "Origines",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/054_catigua_mg2.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "catimor-129",
@@ -3142,7 +3241,22 @@
       "sources": [
         "w_costa-rica-95",
         "w_T8667"
-      ]
+      ],
+      "collectible": {
+        "number": "047",
+        "edition": "Origines",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/047_costa_rica_95.webp",
+          "position": "50% 36%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "ec15-mundomex",
@@ -3635,7 +3749,22 @@
           "value": "Tolérance rapportée",
           "source": "w_sl14"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "051",
+        "edition": "Origines",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/051_sl14.webp",
+          "position": "55% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "sln-5b",
@@ -3679,7 +3808,22 @@
       "note": "Sélection améliorée de Bourbon, aussi nommée Improved Bourbon.",
       "sources": [
         "w_tekisic"
-      ]
+      ],
+      "collectible": {
+        "number": "045",
+        "edition": "Origines",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/045_tekisic.webp",
+          "position": "50% 55%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "venecia",
@@ -3782,7 +3926,22 @@
       "sources": [
         "w_pop3303",
         "book"
-      ]
+      ],
+      "collectible": {
+        "number": "040",
+        "edition": "Origines",
+        "finish": "gold",
+        "art": {
+          "file": "/herbarium/art/040_blue_mountain.webp",
+          "position": "50% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "wush-wush",
@@ -4073,7 +4232,22 @@
       "sources": [
         "w_pacamara"
       ],
-      "controversy": "Filiation présumée, à confirmer sur des accessions identifiées."
+      "controversy": "Filiation présumée, à confirmer sur des accessions identifiées.",
+      "collectible": {
+        "number": "042",
+        "edition": "Origines",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/042_maracaturra.webp",
+          "position": "50% 48%",
+          "layout": "botanical",
+          "credit": "Sweet Maria’s (filigrane de la photographie fournie ; attribution à confirmer)",
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "castillo",
@@ -4164,7 +4338,22 @@
         "procafe_history",
         "rapd_2005"
       ],
-      "controversy": "Le manuscrit suggère un croisement Bourbon × Mundo Novo ; la littérature décrit une sélection de Mundo Novo."
+      "controversy": "Le manuscrit suggère un croisement Bourbon × Mundo Novo ; la littérature décrit une sélection de Mundo Novo.",
+      "collectible": {
+        "number": "046",
+        "edition": "Origines",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/046_acaia.webp",
+          "position": "52% 47%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "yellow-bourbon",
@@ -4260,7 +4449,22 @@
           "value": "9–10 q/ha de café marchand",
           "source": "eth_diversity2017"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "052",
+        "edition": "Origines",
+        "finish": "gold",
+        "art": {
+          "file": "/herbarium/art/052_74110.webp",
+          "position": "65% 48%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "74112",
@@ -4295,7 +4499,22 @@
           "value": "9–10 q/ha de café marchand",
           "source": "eth_diversity2017"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "053",
+        "edition": "Origines",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/053_74112.webp",
+          "position": "58% 47%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "74158",
@@ -5569,7 +5788,22 @@
           "value": "Élevée",
           "source": "w_tr11"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "057",
+        "edition": "Canephora",
+        "finish": "reverse",
+        "art": {
+          "file": "/herbarium/art/057_tr11.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "tr4",
@@ -5600,7 +5834,22 @@
           "value": "5 000–7 000 kg de café vert/ha",
           "source": "w_tr4"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "055",
+        "edition": "Canephora",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/055_tr4.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "tr9",
@@ -5635,6 +5884,21 @@
       "cupPotential": {
         "text": "Très bon potentiel en tasse rapporté dans le catalogue WCR ; pas de descripteurs variétaux spécifiques retenus.",
         "source": "w_tr9"
+      },
+      "collectible": {
+        "number": "056",
+        "edition": "Canephora",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/056_tr9.webp",
+          "position": "48% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       }
     },
     {
@@ -6002,7 +6266,22 @@
           "value": "Résistance modérée",
           "source": "incaper_tech"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "059",
+        "edition": "Canephora",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/059_diamante_es8112.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "marilandia-es-8143",
@@ -6189,7 +6468,22 @@
         "w_brs-2299",
         "w_brs-2357",
         "amazonian_2020"
-      ]
+      ],
+      "collectible": {
+        "number": "058",
+        "edition": "Canephora",
+        "finish": "gold",
+        "art": {
+          "file": "/herbarium/art/058_brs_ouro_preto.webp",
+          "position": "48% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "s-270",

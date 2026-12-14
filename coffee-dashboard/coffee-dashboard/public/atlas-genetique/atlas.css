@@ -67,3 +67,7 @@
 
 /* Carte 034 : conserver le nom complet sur une seule ligne, y compris au zoom. */
 .herbarium-page .tcg-card[data-cultivar="centroamericano"] h3{font-size:min(9.2cqi,46px);white-space:nowrap;overflow-wrap:normal}
+
+/* V21 : titres longs des nouvelles cartes uniquement, recto, verso et zoom. */
+.herbarium-page .tcg-card:is([data-cultivar="mundo-maya"],[data-cultivar="diamante-es8112"],[data-cultivar="brs-ouro-preto"]) h3{font-size:min(9.2cqi,46px);white-space:nowrap;overflow-wrap:normal}
+.herbarium-page .tcg-card:is([data-cultivar="s795"],[data-cultivar="milenio"],[data-cultivar="costa-rica-95"],[data-cultivar="blue-mountain"],[data-cultivar="catigua-mg2"]) h3{font-size:min(11cqi,54px);white-space:nowrap;overflow-wrap:normal}

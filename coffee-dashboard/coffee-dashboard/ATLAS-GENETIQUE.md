@@ -87,3 +87,8 @@ Quatre nouvelles cartes photographiques (026 Villa Sarchi, 027 Ruiru 11, 028 Sta
 ### V19 : lots 07 et 08
 
 Dix fiches de l’atlas complétées avec les métadonnées de collection 030–039. Neuf photos originales optimisées en WebP ; 032 Batian reste symbolique : le fichier fourni présente la même photographie que Catimor (029), à une autre taille et avec un léger recadrage. Attribution des deux à vérifier avant publication ; aucune ancienne carte modifiée. Icatu (038) utilise la photo à fruits rouges, sans présumer une lignée précise ; l'image Icatu jaune reste hors dépôt faute de fiche distincte et d'identification précise. Photo BM139 à confirmer par rapport à BM71. Masques Full Art propres aux deux nouvelles photos ; gabarit et CSS existants conservés. Potentiel qualitatif documenté par WCR lorsque disponible, pas de notes aromatiques inventées ; rareté laissée non évaluée en l'absence d'éléments de diffusion suffisants. Crédits et droits en attente, préversion #13 uniquement.
+
+
+### V21 : lots 09 à 12
+
+Cartes 040–059 sur les entrées existantes de l’atlas, 15 Arabica et 5 Canephora. Dix-neuf WebP originaux, dimension maximale 1000 px ; Anacafé 14 (043) reste en illustration symbolique en raison d'un fichier identique à la photo source Catimor. Batian (032) reste à compléter. Filigrane Sweet Maria’s conservé dans le fichier Maracaturra ; attribution et droits à confirmer. Les quatre Full Art utilisent le mécanisme de masque existant, avec tracés propres et zone verte pour Milenio (cerises immatures sur la photo). Ajustements ciblés des titres longs. Pas de nouveau profil sensoriel ou indice de rareté inventé ; données scientifiques et cartes 001–039 conservées. Préversion #13 uniquement.
