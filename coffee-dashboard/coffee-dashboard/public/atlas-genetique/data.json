@@ -819,6 +819,11 @@
       "label": "Tim Wendelboe / Kultivar · Los Pirineos, Diego Baraona, Pacamara lavé",
       "url": "https://kultivarcoffee.com/products/tim-wendelboe-los-pirineos-pacamara-washed-el-salvador",
       "kind": "Lot commercial identifié"
+    },
+    "bsca_distribution_2025": {
+      "label": "Production and trade of specialty coffee in Brazil · Scientific Reports (2025)",
+      "url": "https://www.nature.com/articles/s41598-025-26620-x",
+      "kind": "Article scientifique"
     }
   },
   "groups": {
@@ -1197,7 +1202,37 @@
           "value": "5 000–6 000 plants/ha, conduite monocaulaire",
           "source": "w_caturra"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "017",
+        "edition": "Origines",
+        "finish": "mat",
+        "rarity": "Commun",
+        "art": {
+          "file": "/herbarium/art/017_caturra.webp",
+          "position": "50% 45%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      },
+      "rarityAssessment": {
+        "level": 1,
+        "label": "Commun",
+        "reason": "Cultivar de référence historiquement très diffusé en Amérique centrale.",
+        "sources": [
+          "w_caturra"
+        ],
+        "confidence": "indicative",
+        "date": "2026-12-14"
+      },
+      "cupPotential": {
+        "text": "Bon potentiel qualitatif à haute altitude selon WCR ; les arômes précis dépendent du lot.",
+        "source": "w_caturra"
+      }
     },
     {
       "id": "villa-sarchi",
@@ -1240,7 +1275,7 @@
       "kind": "Mutation",
       "group": "Typica / Bourbon",
       "country": "Brésil",
-      "alias": "",
+      "alias": "Maragogype",
       "status": "documenté",
       "note": "Sélection d’un mutant spontané de Typica.",
       "sources": [
@@ -1274,7 +1309,37 @@
           "value": "Faible (manuscrit, à contextualiser)",
           "source": "book"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "016",
+        "edition": "Origines",
+        "finish": "gold",
+        "rarity": "Rare",
+        "art": {
+          "file": "/herbarium/art/016_maragogipe.webp",
+          "position": "45% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      },
+      "rarityAssessment": {
+        "level": 3,
+        "label": "Rare",
+        "reason": "Diffusion limitée par rapport aux grandes lignées commerciales ; estimation révisable, sans statistique mondiale.",
+        "sources": [
+          "w_maragogipe"
+        ],
+        "confidence": "indicative",
+        "date": "2026-12-14"
+      },
+      "cupPotential": {
+        "text": "Potentiel de tasse à apprécier selon le terroir et le lot ; les très gros grains ne garantissent pas la qualité sensorielle.",
+        "source": "w_maragogipe"
+      }
     },
     {
       "id": "pacas",
@@ -1626,8 +1691,36 @@
         }
       ],
       "cupPotential": {
-        "text": "Très recherché pour son potentiel qualitatif ; les notes fruitées observées sur certains lots ne sont pas un caractère invariant.",
+        "text": "Potentiel qualitatif exceptionnel en altitude selon WCR ; les arômes fruités dépendent du lot.",
         "source": "w_sl28"
+      },
+      "collectible": {
+        "number": "018",
+        "edition": "Origines",
+        "finish": "holo",
+        "rarity": "Peu commun",
+        "art": {
+          "file": "/herbarium/art/018_sl28.webp",
+          "position": "52% 43%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "place": "Kenya · sélection",
+        "placeSource": "w_sl28"
+      },
+      "rarityAssessment": {
+        "level": 2,
+        "label": "Peu commun",
+        "reason": "WCR le signale comme commun dans plusieurs pays d’Afrique orientale et australe ; diffusion plus régionale à l’échelle mondiale.",
+        "sources": [
+          "w_sl28"
+        ],
+        "confidence": "indicative",
+        "date": "2026-12-14"
       }
     },
     {
@@ -1846,6 +1939,34 @@
       "cupPotential": {
         "text": "Potentiel de tasse élevé ; alternative intéressante au Gesha dans certains environnements.",
         "source": "w_java"
+      },
+      "collectible": {
+        "number": "020",
+        "edition": "Origines",
+        "finish": "emboss",
+        "rarity": "Rare",
+        "art": {
+          "file": "/herbarium/art/020_java.webp",
+          "position": "50% 51%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "place": "Éthiopie · diffusion via Java",
+        "placeSource": "w_java"
+      },
+      "rarityAssessment": {
+        "level": 3,
+        "label": "Rare",
+        "reason": "Diffusion spécialisée dans plusieurs régions, notamment en Amérique centrale ; estimation indicative en l’absence de surfaces harmonisées.",
+        "sources": [
+          "w_java"
+        ],
+        "confidence": "indicative",
+        "date": "2026-12-14"
       }
     },
     {
@@ -3555,9 +3676,41 @@
       "status": "à arbitrer",
       "note": "La Fondation Procafé rapporte deux scénarios : mutation de Bourbon rouge ou croisement spontané avec Amarelo de Botucatu.",
       "sources": [
-        "procafe_history"
+        "procafe_history",
+        "bsca_distribution_2025"
       ],
-      "controversy": "Deux hypothèses historiques ; couleur du fruit seule insuffisante pour décider."
+      "controversy": "Deux hypothèses historiques ; couleur du fruit seule insuffisante pour décider.",
+      "collectible": {
+        "number": "019",
+        "edition": "Origines",
+        "finish": "reverse",
+        "rarity": "Peu commun",
+        "art": {
+          "file": "/herbarium/art/019_yellow_bourbon.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      },
+      "rarityAssessment": {
+        "level": 2,
+        "label": "Peu commun",
+        "reason": "Matériel cultivé et sélectionné au Brésil ; troisième groupe le plus planté dans l’échantillon des exploitations associées à la BSCA (données 2023), sans extrapolation mondiale.",
+        "sources": [
+          "procafe_history",
+          "bsca_distribution_2025"
+        ],
+        "confidence": "indicative",
+        "date": "2026-12-14"
+      },
+      "cupPotential": {
+        "text": "Référence de bonne qualité de boisson selon la Fondation Procafé ; la couleur jaune ne suffit pas à définir le profil aromatique.",
+        "source": "procafe_history"
+      }
     },
     {
       "id": "red-bourbon",
