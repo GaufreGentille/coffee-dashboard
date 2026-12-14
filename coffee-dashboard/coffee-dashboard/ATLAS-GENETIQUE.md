@@ -82,3 +82,8 @@ Cinq photos originales intégrées en WebP. Finition Vintage argentique exclusiv
 ### V18 : lot 06
 
 Quatre nouvelles cartes photographiques (026 Villa Sarchi, 027 Ruiru 11, 028 Starmaya, 029 Catimor), intégrées aux fiches existantes. Pacamara figure déjà au numéro 015 : aucune seconde carte et aucun remplacement de sa photo. Catimor représente la famille de croisements, sans identification d'une lignée particulière. Données de tasse et estimations de disponibilité ajoutées uniquement lorsque les références WCR déjà indexées les étayent ; absence de profil ou de rareté conservée lorsque non documentée. Photographies fournies par Raph, converties en WebP sans génération ; droits, crédit et identification à confirmer. Même composant HTML/CSS/JS, même format et mêmes effets. Préversion #13 uniquement ; aucune fusion.
+
+
+### V19 : lots 07 et 08
+
+Dix fiches de l’atlas complétées avec les métadonnées de collection 030–039. Neuf photos originales optimisées en WebP ; 032 Batian reste symbolique : le fichier fourni présente la même photographie que Catimor (029), à une autre taille et avec un léger recadrage. Attribution des deux à vérifier avant publication ; aucune ancienne carte modifiée. Icatu (038) utilise la photo à fruits rouges, sans présumer une lignée précise ; l'image Icatu jaune reste hors dépôt faute de fiche distincte et d'identification précise. Photo BM139 à confirmer par rapport à BM71. Masques Full Art propres aux deux nouvelles photos ; gabarit et CSS existants conservés. Potentiel qualitatif documenté par WCR lorsque disponible, pas de notes aromatiques inventées ; rareté laissée non évaluée en l'absence d'éléments de diffusion suffisants. Crédits et droits en attente, préversion #13 uniquement.

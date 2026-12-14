@@ -839,6 +839,11 @@
       "label": "Sweet Maria’s Coffee Library · Wush Wush",
       "url": "https://library.sweetmarias.com/glossary/wush-wush/",
       "kind": "Documentation commerciale"
+    },
+    "w_parainema": {
+      "label": "WCR · Parainema",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/parainema",
+      "kind": "Catalogue agronomique"
     }
   },
   "groups": {
@@ -1529,7 +1534,26 @@
           "value": "Compact",
           "source": "w_pache"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "030",
+        "edition": "Origines",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/030_pache.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      },
+      "cupPotential": {
+        "text": "Bon potentiel qualitatif à haute altitude selon WCR. Aucun descripteur universel ne peut être garanti.",
+        "source": "w_pache"
+      }
     },
     {
       "id": "mundo-novo",
@@ -1918,7 +1942,39 @@
           "value": "Moyenne (référence WCR)",
           "source": "w_k7"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "036",
+        "edition": "Origines",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/036_k7.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "place": "Kenya · diffusion en Tanzanie",
+        "placeSource": "w_k7",
+        "rarity": "Peu commun"
+      },
+      "cupPotential": {
+        "text": "Bon potentiel qualitatif à haute altitude selon WCR. Aucun descripteur universel ne peut être garanti.",
+        "source": "w_k7"
+      },
+      "rarityAssessment": {
+        "level": 2,
+        "label": "Peu commun",
+        "reason": "Diffusion principalement au Kenya et en Tanzanie selon WCR ; disponibilité hors zone plus limitée, sans recensement mondial harmonisé.",
+        "sources": [
+          "w_k7"
+        ],
+        "confidence": "indicative",
+        "date": "2026-12-14"
+      }
     },
     {
       "id": "kent",
@@ -2165,7 +2221,27 @@
         "w_bourbon-mayaguez-139",
         "book"
       ],
-      "controversy": "Classement ou filiation à corriger dans le manuscrit ; voir les sources de la fiche."
+      "controversy": "Classement ou filiation à corriger dans le manuscrit ; voir les sources de la fiche.",
+      "collectible": {
+        "number": "039",
+        "edition": "Origines",
+        "finish": "gold",
+        "art": {
+          "file": "/herbarium/art/039_bourbon_mayaguez_139.webp",
+          "position": "50% 55%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "note": "Fond apparenté à Bourbon ; la mention d’une mutation de Typica dans le manuscrit reste à corriger. La photographie est attribuée provisoirement à BM139 ; le nom de fichier ne distingue pas BM139 de BM71."
+      },
+      "cupPotential": {
+        "text": "Très bon potentiel qualitatif à haute altitude selon WCR. Aucun descripteur universel ne peut être garanti.",
+        "source": "w_bourbon-mayaguez-139"
+      }
     },
     {
       "id": "bourbon-mayaguez-71",
@@ -2377,8 +2453,28 @@
       "status": "documenté",
       "note": "Sélection nationale issue de T5296.",
       "sources": [
-        "w_t5296"
-      ]
+        "w_t5296",
+        "w_parainema"
+      ],
+      "collectible": {
+        "number": "031",
+        "edition": "Origines",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/031_parainema.webp",
+          "position": "50% 58%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      },
+      "cupPotential": {
+        "text": "Bon potentiel qualitatif à haute altitude selon WCR. Aucun descripteur universel ne peut être garanti.",
+        "source": "w_parainema"
+      }
     },
     {
       "id": "limani",
@@ -2440,7 +2536,40 @@
           "value": "Résistance rapportée",
           "source": "w_obata-red"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "037",
+        "edition": "Origines",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/037_obata_vermelho.webp",
+          "position": "50% 47%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "place": "Brésil · Costa Rica",
+        "placeSource": "w_obata-red",
+        "name": "Obatã Vermelho",
+        "rarity": "Peu commun"
+      },
+      "cupPotential": {
+        "text": "Bon potentiel qualitatif à haute altitude selon WCR. Aucun descripteur universel ne peut être garanti.",
+        "source": "w_obata-red"
+      },
+      "rarityAssessment": {
+        "level": 2,
+        "label": "Peu commun",
+        "reason": "Cultivar commercial diffusé notamment au Brésil et au Costa Rica selon WCR ; disponibilité hors zones de diffusion moins documentée.",
+        "sources": [
+          "w_obata-red"
+        ],
+        "confidence": "indicative",
+        "date": "2026-12-14"
+      }
     },
     {
       "id": "marsellesa",
@@ -2455,7 +2584,22 @@
       "sources": [
         "w_starmaya",
         "w_t5296"
-      ]
+      ],
+      "collectible": {
+        "number": "033",
+        "edition": "Origines",
+        "finish": "reverse",
+        "art": {
+          "file": "/herbarium/art/033_marsellesa.webp",
+          "position": "50% 52%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "ipr-107",
@@ -2520,7 +2664,29 @@
           "value": "+22 à +47 % dans les évaluations de sélection par rapport aux références régionales",
           "source": "w_centroamericano"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "034",
+        "edition": "Origines",
+        "finish": "gold",
+        "art": {
+          "file": "/herbarium/art/034_centroamericano.webp",
+          "position": "58% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "place": "Amérique centrale · programme de sélection",
+        "placeSource": "w_centroamericano",
+        "name": "Centroamericano (H1)"
+      },
+      "cupPotential": {
+        "text": "Exceptionnel potentiel qualitatif à haute altitude selon WCR. Aucun descripteur universel ne peut être garanti.",
+        "source": "w_centroamericano"
+      }
     },
     {
       "id": "milenio",
@@ -2879,7 +3045,17 @@
           "value": "Résistance rapportée",
           "source": "w_batian"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "032",
+        "edition": "Origines",
+        "finish": "emboss",
+        "note": "Mélange de trois lignées pures obtenues par sélection dans les générations F5 de parents mâles utilisés pour certaines descendances Ruiru 11. Batian n’est pas un enfant direct de Ruiru 11. Photographie en attente : le visuel transmis est identique à celui attribué provisoirement à Catimor (029)."
+      },
+      "cupPotential": {
+        "text": "Très bon potentiel qualitatif à haute altitude selon WCR. Aucun descripteur universel ne peut être garanti.",
+        "source": "w_batian"
+      }
     },
     {
       "id": "bpl10-java",
@@ -3911,7 +4087,22 @@
       "note": "Mélange de descendances sélectionnées de Caturra × Hybride de Timor, décrit par Cenicafé en 2005 ; programme combinant adaptation et résistance à la rouille.",
       "sources": [
         "cen_castillo"
-      ]
+      ],
+      "collectible": {
+        "number": "035",
+        "edition": "Origines",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/035_castillo.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "colombia",
@@ -3941,7 +4132,23 @@
       "sources": [
         "procafe_history",
         "rapd_2005"
-      ]
+      ],
+      "collectible": {
+        "number": "038",
+        "edition": "Origines",
+        "finish": "reverse",
+        "art": {
+          "file": "/herbarium/art/038_icatu_vermelho.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "note": "Programme IAC à partir d’un croisement artificiel Canephora tétraploïdisé × Bourbon rouge, suivi de rétrocroisements avec Arabica. Plusieurs cultivars distincts en sont issus. La photo fournie représente une forme à fruits rouges ; le cultivar précis reste à identifier."
+      }
     },
     {
       "id": "acaia",
