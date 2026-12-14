@@ -824,6 +824,21 @@
       "label": "Production and trade of specialty coffee in Brazil · Scientific Reports (2025)",
       "url": "https://www.nature.com/articles/s41598-025-26620-x",
       "kind": "Article scientifique"
+    },
+    "lot_wush_el_zafiro": {
+      "label": "Proud Mary · El Zafiro, Wush Wush, naturel anaérobie",
+      "url": "https://proudmarycoffee.com/collections/proud-mary-coffee-archive/products/limited-colombia-el-zafiro-wush-wush-anaerobic-natural",
+      "kind": "Lot commercial identifié"
+    },
+    "lot_rume_benitez": {
+      "label": "JBC Coffee Roasters · Wilton Benitez Sudan Rume",
+      "url": "https://jbccoffeeroasters.com/product/wilton-benitez-sudan-rume/",
+      "kind": "Lot commercial identifié"
+    },
+    "wush_locality": {
+      "label": "Sweet Maria’s Coffee Library · Wush Wush",
+      "url": "https://library.sweetmarias.com/glossary/wush-wush/",
+      "kind": "Documentation commerciale"
     }
   },
   "groups": {
@@ -1518,7 +1533,37 @@
           "value": "Vertes ou bronze",
           "source": "w_mundo-novo"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "022",
+        "edition": "Origines",
+        "finish": "mat",
+        "rarity": "Commun",
+        "art": {
+          "file": "/herbarium/art/022_mundo_novo.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      },
+      "rarityAssessment": {
+        "level": 1,
+        "label": "Commun",
+        "reason": "Cultivar historique largement cultivé au Brésil.",
+        "sources": [
+          "w_mundo-novo"
+        ],
+        "confidence": "indicative",
+        "date": "2026-12-14"
+      },
+      "cupPotential": {
+        "text": "Le potentiel qualitatif dépend des conditions de culture et du lot ; voir la fiche WCR.",
+        "source": "w_mundo-novo"
+      }
     },
     {
       "id": "catuai",
@@ -1552,7 +1597,39 @@
           "value": "Élevée par surface dans les conditions adaptées",
           "source": "w_catuai"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "023",
+        "edition": "Origines",
+        "finish": "emboss",
+        "rarity": "Commun",
+        "art": {
+          "file": "/herbarium/art/023_catuai_vermelho.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "name": "Catuaí Vermelho",
+        "note": "Carte consacrée à la forme à fruits rouges (Vermelho), distincte des formes à fruits jaunes (Amarelo). Numéro de sélection IAC non déterminé."
+      },
+      "rarityAssessment": {
+        "level": 1,
+        "label": "Commun",
+        "reason": "Catuaí largement diffusé au Brésil et en Amérique centrale ; fréquence propre aux sélections rouges non quantifiée.",
+        "sources": [
+          "w_catuai"
+        ],
+        "confidence": "indicative",
+        "date": "2026-12-14"
+      },
+      "cupPotential": {
+        "text": "Qualité de tasse généralement bonne selon WCR pour le groupe Catuaí ; aucune signature aromatique spécifique à la couleur rouge n’est établie.",
+        "source": "w_catuai"
+      }
     },
     {
       "id": "pacamara",
@@ -1754,6 +1831,34 @@
       "cupPotential": {
         "text": "Potentiel qualitatif exceptionnel rapporté par WCR.",
         "source": "w_sl34"
+      },
+      "collectible": {
+        "number": "021",
+        "edition": "Origines",
+        "finish": "holo",
+        "rarity": "Peu commun",
+        "art": {
+          "file": "/herbarium/art/021_sl34.webp",
+          "position": "50% 46%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "place": "Kenya · sélection",
+        "placeSource": "w_sl34"
+      },
+      "rarityAssessment": {
+        "level": 2,
+        "label": "Peu commun",
+        "reason": "Sélection historique cultivée en Afrique orientale ; diffusion mondiale non quantifiée.",
+        "sources": [
+          "w_sl34"
+        ],
+        "confidence": "indicative",
+        "date": "2026-12-14"
       }
     },
     {
@@ -1820,13 +1925,60 @@
       "kind": "Ressource génétique",
       "group": "South Sudan",
       "country": "",
-      "alias": "",
+      "alias": "Sudan Rume",
       "status": "documenté",
       "note": "Matériel du groupe sud-soudanais selon RD2. L’origine géographique indiquée sur certaines fiches WCR diverge.",
       "sources": [
-        "rdA"
+        "rdA",
+        "lot_rume_benitez"
       ],
-      "controversy": "Désignations géographiques différentes selon les sources ; groupe South Sudan retenu dans le cadre RD2."
+      "controversy": "Désignations géographiques différentes selon les sources ; groupe South Sudan retenu dans le cadre RD2.",
+      "collectible": {
+        "number": "025",
+        "edition": "Origines",
+        "finish": "gold",
+        "rarity": "Très rare",
+        "art": {
+          "file": "/herbarium/art/025_sudan_rume.webp",
+          "position": "50% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "name": "Sudan Rume",
+        "place": "Groupe South Sudan (RD2)"
+      },
+      "rarityAssessment": {
+        "level": 4,
+        "label": "Très rare",
+        "reason": "Matériel de sélection à faible diffusion commerciale, proposé en microlots spécialisés.",
+        "sources": [
+          "lot_rume_benitez",
+          "rdA"
+        ],
+        "confidence": "indicative",
+        "date": "2026-12-14"
+      },
+      "sensory": {
+        "families": [
+          "Florale",
+          "Fruitée",
+          "Gourmande"
+        ],
+        "descriptors": [
+          "Framboise",
+          "Thé à la pêche",
+          "Jasmin",
+          "Melon",
+          "Vanille"
+        ],
+        "context": "Lot colombien Wilton Benitez dégusté par JBC ; notes liées au lot et à sa transformation.",
+        "source": "lot_rume_benitez",
+        "type": "Lot déclaré"
+      }
     },
     {
       "id": "geisha-panama",
@@ -3368,11 +3520,56 @@
       "country": "",
       "alias": "",
       "status": "index",
-      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "note": "Nom associé à Wush Wush, dans le sud-ouest éthiopien, et à des lots commercialisés sous cette appellation en Colombie. L’identité génétique des matériels vendus sous ce nom reste à préciser.",
       "sources": [
         "book",
-        "pxl"
-      ]
+        "pxl",
+        "lot_wush_el_zafiro",
+        "wush_locality"
+      ],
+      "collectible": {
+        "number": "024",
+        "edition": "Obscure",
+        "finish": "prism",
+        "rarity": "Rare",
+        "art": {
+          "file": "/herbarium/art/024_wush_wush.webp",
+          "position": "50% 40%",
+          "layout": "obscure",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "place": "Éthiopie · appellation"
+      },
+      "rarityAssessment": {
+        "level": 3,
+        "label": "Rare",
+        "reason": "Appellation rencontrée dans des lots spécialisés, notamment en Colombie ; diffusion génétique exacte non établie.",
+        "sources": [
+          "lot_wush_el_zafiro"
+        ],
+        "confidence": "indicative",
+        "date": "2026-12-14"
+      },
+      "controversy": "L’appellation commerciale ne permet pas de conclure à une accession unique ni de l’assimiler à la sélection éthiopienne 7514.",
+      "sensory": {
+        "families": [
+          "Fruitée",
+          "Gourmande"
+        ],
+        "descriptors": [
+          "Framboise",
+          "Mûre",
+          "Mangue",
+          "Chocolat au lait"
+        ],
+        "context": "Lot El Zafiro (Colombie), naturel anaérobie, dégusté par Proud Mary ; non généralisable à tous les Wush Wush.",
+        "source": "lot_wush_el_zafiro",
+        "type": "Lot déclaré"
+      }
     },
     {
       "id": "pink-bourbon",
