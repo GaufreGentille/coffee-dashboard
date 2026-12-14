@@ -1281,7 +1281,37 @@
           "value": "Altitude élevée, tolérance au vent fort",
           "source": "w_villa-sarchi"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "026",
+        "edition": "Origines",
+        "finish": "mat",
+        "rarity": "Peu commun",
+        "art": {
+          "file": "/herbarium/art/026_villa_sarchi.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      },
+      "cupPotential": {
+        "text": "Bon potentiel qualitatif à haute altitude selon WCR. Aucun profil aromatique universel n’est établi.",
+        "source": "w_villa-sarchi"
+      },
+      "rarityAssessment": {
+        "level": 2,
+        "label": "Peu commun",
+        "reason": "Diffusion principalement costaricienne ; présence également au Honduras, culture peu répandue hors du Costa Rica selon WCR.",
+        "sources": [
+          "w_villa-sarchi"
+        ],
+        "confidence": "indicative",
+        "date": "2026-12-14"
+      }
     },
     {
       "id": "maragogipe",
@@ -2258,7 +2288,23 @@
       "sources": [
         "rdA",
         "rdT"
-      ]
+      ],
+      "collectible": {
+        "number": "029",
+        "edition": "Origines",
+        "finish": "reverse",
+        "note": "Famille de croisements Caturra × Hybride de Timor. Les lignées qui en résultent sont distinctes ; cette carte illustre la famille, sans identifier un cultivar précis.",
+        "art": {
+          "file": "/herbarium/art/029_catimor.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "sarchimor",
@@ -2685,7 +2731,28 @@
       "sources": [
         "w_starmaya",
         "rdA"
-      ]
+      ],
+      "collectible": {
+        "number": "028",
+        "edition": "Origines",
+        "finish": "prism",
+        "place": "Nicaragua · sélection et essais",
+        "placeSource": "w_starmaya",
+        "art": {
+          "file": "/herbarium/art/028_starmaya.webp",
+          "position": "48% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      },
+      "cupPotential": {
+        "text": "Très bon potentiel qualitatif à haute altitude et acidité marquée signalée par WCR ; ce constat ne garantit pas des descripteurs pour chaque lot.",
+        "source": "w_starmaya"
+      }
     },
     {
       "id": "s288",
@@ -3321,7 +3388,37 @@
       ],
       "related": [
         "batian"
-      ]
+      ],
+      "collectible": {
+        "number": "027",
+        "edition": "Origines",
+        "finish": "holo",
+        "rarity": "Peu commun",
+        "art": {
+          "file": "/herbarium/art/027_ruiru_11.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      },
+      "cupPotential": {
+        "text": "Bon potentiel qualitatif à haute altitude selon WCR ; le profil dépend notamment du lot et des conditions de culture.",
+        "source": "w_ruiru-11"
+      },
+      "rarityAssessment": {
+        "level": 2,
+        "label": "Peu commun",
+        "reason": "Diffusion agricole au Kenya ; la production de semences F1 par pollinisation manuelle limite leur disponibilité selon WCR.",
+        "sources": [
+          "w_ruiru-11"
+        ],
+        "confidence": "indicative",
+        "date": "2026-12-14"
+      }
     },
     {
       "id": "s4808",

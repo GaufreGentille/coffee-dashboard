@@ -77,3 +77,8 @@ Cinq photos associées selon leurs noms d’origine, sans interversion stylistiq
 ### V15 : lot 03
 
 Cinq photos originales intégrées en WebP. Finition Vintage argentique exclusive à Vitória, non proposée dans le sélecteur global et conservée lors des essais de finitions. Pacamara Full Art : masque des cerises et tracé du rameau sur photographie originale, à contrôler visuellement. Les quatre autres finitions suivent la V14. Pacamara : estimation de rareté et exemples de lots sourcés. Aucun changement de main. Droits/crédits et attribution précise de la photo Vitória sans nom explicite restent à confirmer.
+
+
+### V18 : lot 06
+
+Quatre nouvelles cartes photographiques (026 Villa Sarchi, 027 Ruiru 11, 028 Starmaya, 029 Catimor), intégrées aux fiches existantes. Pacamara figure déjà au numéro 015 : aucune seconde carte et aucun remplacement de sa photo. Catimor représente la famille de croisements, sans identification d'une lignée particulière. Données de tasse et estimations de disponibilité ajoutées uniquement lorsque les références WCR déjà indexées les étayent ; absence de profil ou de rareté conservée lorsque non documentée. Photographies fournies par Raph, converties en WebP sans génération ; droits, crédit et identification à confirmer. Même composant HTML/CSS/JS, même format et mêmes effets. Préversion #13 uniquement ; aucune fusion.
