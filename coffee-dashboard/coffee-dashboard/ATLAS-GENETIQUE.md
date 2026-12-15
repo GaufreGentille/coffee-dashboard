@@ -102,3 +102,10 @@ Cartes 060–079, données des fiches de l'atlas conservées. Nouvelle photo dis
 ### V23 : compléments photographiques
 
 Anacafé 14 (043), Evaluna (067) et Jequitibá ES8122 (076) : trois nouvelles photographies fournies par Raph, optimisées en WebP, sans doublon détecté par comparaison perceptuelle avec les fichiers sources disponibles. Identités et droits à confirmer avant publication. 79 cartes photographiques. Casiopea (065) passe provisoirement du Full Art Gold à la finition mate au format botanique ; photo existante conservée. Recherche d'un visuel de Casiopea en fruits : pistes GreenLab Biotechnology et Aquiares Estate, aucune autorisation de réutilisation explicite établie. Aucun changement de gabarit ni des autres cartes ; préversion #13 uniquement.
+
+
+### V24 : repasse documentaire de l’atlas
+
+{"before":{"rows":216,"history":32,"agronomy":90,"agronomyFields":238,"cup":41,"reading":0,"emptyCountry":69},"after":{"rows":216,"history":86,"agronomy":155,"agronomyFields":499,"cup":70,"reading":150,"emptyCountry":38},"changed":213}
+
+Enrichissement à partir des notices WCR, des sources déjà indexées, de Cenicafé, de la littérature éthiopienne, d’Incaper et de l’histoire agricole hawaïenne. Les valeurs d’essais ne sont pas des garanties. Colombia et Limu-1 documentés ; liens généalogiques inchangés (Colombia : ajout éventuel des arêtes à valider séparément). Les repères documentaires distinguent la lecture du graphe des données propres aux accessions. Les fiches les moins documentées conservent leurs lacunes ; aucune note sensorielle ni rareté inventée. Métadonnées des 79 cartes intactes ; données scientifiques partagées actualisées. Pas de changement de gabarit ni de publication sur main.

@@ -844,6 +844,56 @@
       "label": "WCR · Parainema",
       "url": "https://varieties.worldcoffeeresearch.org/varieties/parainema",
       "kind": "Catalogue agronomique"
+    },
+    "w_jackson-2-1257": {
+      "label": "WCR · Jackson 2/1257",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/jackson-2-1257",
+      "kind": "Fiche de sélection"
+    },
+    "w_marsellesa": {
+      "label": "WCR · Marsellesa",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/marsellesa",
+      "kind": "Fiche de sélection"
+    },
+    "w_kent_2018": {
+      "label": "WCR · Extension du catalogue et empreintes génétiques (2018)",
+      "url": "https://worldcoffeeresearch.org/news/2018/varieties-catalog-goes-global",
+      "kind": "Synthèse génétique"
+    },
+    "cen_colombia": {
+      "label": "Castillo et Moreno · La Variedad Colombia (1988)",
+      "url": "https://publicaciones.cenicafe.org/index.php/libros_manuales/article/view/3227",
+      "kind": "Notice scientifique"
+    },
+    "cen_colombia_mix": {
+      "label": "Cenicafé · Variation de la composition de Colombia",
+      "url": "https://publicaciones.cenicafe.org/index.php/avances_tecnicos/article/view/1784",
+      "kind": "Notice scientifique"
+    },
+    "cen_resistance": {
+      "label": "Cenicafé · Stratégies de résistance à la rouille",
+      "url": "https://publicaciones.cenicafe.org/index.php/libros_manuales/article/view/3231",
+      "kind": "Notice scientifique"
+    },
+    "kona_history": {
+      "label": "University of Hawai‘i Press · From Boki’s Beans to Kona Coffee",
+      "url": "https://manifold.uhpress.hawaii.edu/read/migrant-ecologies/section/328441c1-5956-4b2c-a831-511ca5df03c7",
+      "kind": "Histoire agricole"
+    },
+    "limu_trial": {
+      "label": "Exploitation of Ethiopian Coffee Land-race Potentials (2024)",
+      "url": "https://sciencepg.com/article/10.11648/j.sr.20241204.11",
+      "kind": "Notice scientifique"
+    },
+    "incaper_2015_three": {
+      "label": "Incaper · Diamante, Jequitibá et Centenária (2015)",
+      "url": "https://biblioteca.incaper.es.gov.br/busca?b=ad&biblioteca=BRT&busca=autoria%3A%22FONSECA%2C+A.+F.+A.+da.%22&id=23198&paginaAtual=15&paginacao=t&qFacets=autoria%3A%22FONSECA%2C+A.+F.+A.+da.%22&sort=",
+      "kind": "Notice scientifique"
+    },
+    "eth_landrace2024": {
+      "label": "Arabica Coffee: Genetic Diversity, Conservation Challenges, and Breeding Approaches (2024)",
+      "url": "https://sciencepg.com/article/10.11648/j.ijfsb.20240904.14",
+      "kind": "Revue"
     }
   },
   "groups": {
@@ -899,7 +949,7 @@
       "name": "Typica",
       "kind": "Cultivar historique",
       "group": "Typica / Bourbon",
-      "country": "",
+      "country": "Yémen · diffusion via l’Inde et Java",
       "alias": "",
       "status": "documenté",
       "note": "Lignée issue de la diffusion ancienne depuis le Yémen.",
@@ -1051,7 +1101,7 @@
       "name": "Bourbon",
       "kind": "Cultivar historique",
       "group": "Typica / Bourbon",
-      "country": "",
+      "country": "La Réunion · diffusion historique depuis le Yémen",
       "alias": "",
       "status": "documenté",
       "note": "Lignée historique domestiquée, diffusée notamment par La Réunion.",
@@ -1285,6 +1335,11 @@
           "label": "Adaptation",
           "value": "Altitude élevée, tolérance au vent fort",
           "source": "w_villa-sarchi"
+        },
+        {
+          "label": "Vent",
+          "value": "Tolérance",
+          "source": "w_villa-sarchi"
         }
       ],
       "collectible": {
@@ -1358,6 +1413,11 @@
           "label": "Productivité potentielle",
           "value": "Faible (manuscrit, à contextualiser)",
           "source": "book"
+        },
+        {
+          "label": "Rouille",
+          "value": "Forte sensibilité",
+          "source": "w_maragogipe"
         }
       ],
       "collectible": {
@@ -1506,6 +1566,10 @@
         "source": "lot_pacas",
         "examples": [],
         "type": "lots déclarés"
+      },
+      "cupPotential": {
+        "text": "Qualité de référence courante en Amérique centrale. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_pacas"
       }
     },
     {
@@ -1532,6 +1596,16 @@
         {
           "label": "Port",
           "value": "Compact",
+          "source": "w_pache"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Moyenne",
+          "source": "w_pache"
+        },
+        {
+          "label": "Maladies principales",
+          "value": "Forte sensibilité",
           "source": "w_pache"
         }
       ],
@@ -1585,6 +1659,21 @@
         {
           "label": "Jeunes feuilles",
           "value": "Vertes ou bronze",
+          "source": "w_mundo-novo"
+        },
+        {
+          "label": "Vigueur",
+          "value": "Forte",
+          "source": "w_mundo-novo"
+        },
+        {
+          "label": "Maladies principales",
+          "value": "Sensibilité",
+          "source": "w_mundo-novo"
+        },
+        {
+          "label": "Diffusion",
+          "value": "Amérique du Sud",
           "source": "w_mundo-novo"
         }
       ],
@@ -1650,6 +1739,11 @@
           "label": "Productivité",
           "value": "Élevée par surface dans les conditions adaptées",
           "source": "w_catuai"
+        },
+        {
+          "label": "Rouille",
+          "value": "Sensible",
+          "source": "w_catuai"
         }
       ],
       "collectible": {
@@ -1711,6 +1805,11 @@
         {
           "label": "Grains",
           "value": "Gros",
+          "source": "w_pacamara"
+        },
+        {
+          "label": "Rouille",
+          "value": "Forte sensibilité",
           "source": "w_pacamara"
         }
       ],
@@ -1780,7 +1879,7 @@
       "name": "SL28",
       "kind": "Sélection",
       "group": "Typica / Bourbon",
-      "country": "",
+      "country": "Kenya · sélection",
       "alias": "",
       "status": "documenté",
       "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
@@ -1818,6 +1917,11 @@
         {
           "label": "Productivité potentielle",
           "value": "Faible (référence WCR)",
+          "source": "w_sl28"
+        },
+        {
+          "label": "Maladies principales",
+          "value": "Sensibilité",
           "source": "w_sl28"
         }
       ],
@@ -1860,7 +1964,7 @@
       "name": "SL34",
       "kind": "Sélection",
       "group": "Ethiopian Legacy",
-      "country": "",
+      "country": "Kenya · sélection",
       "alias": "",
       "status": "documenté",
       "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
@@ -1879,6 +1983,11 @@
         {
           "label": "CBD",
           "value": "Très sensible",
+          "source": "w_sl34"
+        },
+        {
+          "label": "Diffusion",
+          "value": "Kenya",
           "source": "w_sl34"
         }
       ],
@@ -1921,7 +2030,7 @@
       "name": "K7",
       "kind": "Sélection",
       "group": "Ethiopian Legacy",
-      "country": "",
+      "country": "Kenya · sélection",
       "alias": "",
       "status": "documenté",
       "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
@@ -1940,6 +2049,16 @@
         {
           "label": "Productivité potentielle",
           "value": "Moyenne (référence WCR)",
+          "source": "w_k7"
+        },
+        {
+          "label": "CBD",
+          "value": "Tolérance rapportée",
+          "source": "w_k7"
+        },
+        {
+          "label": "Diffusion",
+          "value": "Kenya, Tanzanie",
           "source": "w_k7"
         }
       ],
@@ -1982,12 +2101,13 @@
       "name": "Kent",
       "kind": "Sélection",
       "group": "Typica / Bourbon",
-      "country": "",
+      "country": "Inde",
       "alias": "",
       "status": "documenté",
       "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
       "sources": [
-        "rdA"
+        "rdA",
+        "w_kent_2018"
       ],
       "collectible": {
         "number": "041",
@@ -2003,7 +2123,13 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "history": [
+        {
+          "text": "Ancien matériel indien, longtemps présenté comme un dérivé de Typica. WCR rapporte en 2018 que les empreintes génétiques de Kent et Coorg les rattachent plutôt au groupe Bourbon. Cette attribution ne permet pas de désigner un parent direct.",
+          "source": "w_kent_2018"
+        }
+      ]
     },
     {
       "id": "jackson-2-1257",
@@ -2011,12 +2137,13 @@
       "name": "Jackson 2/1257",
       "kind": "Sélection",
       "group": "Typica / Bourbon",
-      "country": "",
+      "country": "Rwanda et Burundi · diffusion",
       "alias": "Jackson",
       "status": "documenté",
       "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
       "sources": [
-        "rdA"
+        "rdA",
+        "w_jackson-2-1257"
       ],
       "collectible": {
         "number": "062",
@@ -2032,7 +2159,30 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "agronomy": [
+        {
+          "label": "Vigueur",
+          "value": "Forte",
+          "source": "w_jackson-2-1257"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_jackson-2-1257"
+        },
+        {
+          "label": "Diffusion",
+          "value": "Rwanda et Burundi",
+          "source": "w_jackson-2-1257"
+        }
+      ],
+      "history": [
+        {
+          "text": "Sélection de Jackson, l’un des anciens matériels indiens que WCR relie à l’histoire de la diffusion des graines depuis le Yémen. Le matériel 2/1257 est aujourd’hui surtout rencontré au Rwanda et au Burundi.",
+          "source": "w_jackson-2-1257"
+        }
+      ]
     },
     {
       "id": "rume-sudan",
@@ -2046,7 +2196,9 @@
       "note": "Matériel du groupe sud-soudanais selon RD2. L’origine géographique indiquée sur certaines fiches WCR diverge.",
       "sources": [
         "rdA",
-        "lot_rume_benitez"
+        "lot_rume_benitez",
+        "w_centroamericano",
+        "w_milenio"
       ],
       "controversy": "Désignations géographiques différentes selon les sources ; groupe South Sudan retenu dans le cadre RD2.",
       "collectible": {
@@ -2094,7 +2246,17 @@
         "context": "Lot colombien Wilton Benitez dégusté par JBC ; notes liées au lot et à sa transformation.",
         "source": "lot_rume_benitez",
         "type": "Lot déclaré"
-      }
+      },
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Centroamericano (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_centroamericano"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Milenio (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_milenio"
+        }
+      ]
     },
     {
       "id": "geisha-panama",
@@ -2102,7 +2264,7 @@
       "name": "Geisha (Panama)",
       "kind": "Sélection de landrace",
       "group": "Core Ethiopia",
-      "country": "",
+      "country": "Éthiopie · sélection et diffusion au Panama",
       "alias": "Gesha",
       "status": "documenté",
       "note": "La dénomination Geisha seule ne garantit pas l’identité du matériel panaméen.",
@@ -2159,6 +2321,11 @@
           "label": "Altitude",
           "value": "Conditions élevées favorables à l’expression qualitative",
           "source": "w_gesha_panama"
+        },
+        {
+          "label": "Diffusion",
+          "value": "Panama et Malawi",
+          "source": "w_gesha_panama"
         }
       ],
       "rarityAssessment": {
@@ -2171,6 +2338,10 @@
         ],
         "confidence": "indicative",
         "date": "2026-12-11"
+      },
+      "cupPotential": {
+        "text": "Potentiel exceptionnel en altitude pour le matériel panaméen identifié. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_gesha_panama"
       }
     },
     {
@@ -2179,7 +2350,7 @@
       "name": "Java",
       "kind": "Sélection de landrace",
       "group": "Core Ethiopia",
-      "country": "",
+      "country": "Éthiopie · diffusion via Java",
       "alias": "",
       "status": "documenté",
       "note": "Les origines éthiopiennes ont été confirmées, contrairement à l’ancienne hypothèse Typica.",
@@ -2201,6 +2372,16 @@
         {
           "label": "Rouille et CBD",
           "value": "Meilleure tolérance relative que Gesha Panama selon WCR",
+          "source": "w_java"
+        },
+        {
+          "label": "Nutrition",
+          "value": "Peu exigeante",
+          "source": "w_java"
+        },
+        {
+          "label": "Maladies principales",
+          "value": "Tolérance rapportée",
           "source": "w_java"
         }
       ],
@@ -2243,7 +2424,7 @@
       "name": "Bourbon Mayaguez 139",
       "kind": "Sélection",
       "group": "Typica / Bourbon",
-      "country": "",
+      "country": "Rwanda et Burundi · diffusion",
       "alias": "BM139",
       "status": "documenté",
       "note": "Fond apparenté à Bourbon ; la mention d’une mutation de Typica dans le manuscrit reste à corriger.",
@@ -2271,7 +2452,35 @@
       "cupPotential": {
         "text": "Très bon potentiel qualitatif à haute altitude selon WCR. Aucun descripteur universel ne peut être garanti.",
         "source": "w_bourbon-mayaguez-139"
-      }
+      },
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Haut",
+          "source": "w_bourbon-mayaguez-139"
+        },
+        {
+          "label": "Vigueur",
+          "value": "Forte",
+          "source": "w_bourbon-mayaguez-139"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_bourbon-mayaguez-139"
+        },
+        {
+          "label": "Diffusion",
+          "value": "Rwanda et Burundi",
+          "source": "w_bourbon-mayaguez-139"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère port est renseigné pour ce matériel : Haut. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_bourbon-mayaguez-139"
+        }
+      ]
     },
     {
       "id": "bourbon-mayaguez-71",
@@ -2279,7 +2488,7 @@
       "name": "Bourbon Mayaguez 71",
       "kind": "Sélection",
       "group": "Typica / Bourbon",
-      "country": "",
+      "country": "Rwanda et Burundi · diffusion",
       "alias": "BM71",
       "status": "documenté",
       "note": "Matériel apparenté à Bourbon.",
@@ -2301,6 +2510,16 @@
         {
           "label": "Maladies principales",
           "value": "Sensible",
+          "source": "w_bourbon-mayaguez-71"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Altitudes intermédiaires",
+          "source": "w_bourbon-mayaguez-71"
+        },
+        {
+          "label": "Diffusion",
+          "value": "Rwanda et Burundi",
           "source": "w_bourbon-mayaguez-71"
         }
       ],
@@ -2330,7 +2549,7 @@
       "name": "Hybride de Timor",
       "kind": "Famille d’hybrides interspécifiques",
       "group": "Introgression",
-      "country": "",
+      "country": "Timor · origine historique",
       "alias": "",
       "status": "documenté",
       "note": "Croisements naturels historiques Arabica × Canephora. Les accessions distinctes sont à conserver.",
@@ -2353,7 +2572,13 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "history": [
+        {
+          "text": "L’hybridation naturelle entre C. arabica et C. canephora sur l’île de Timor a fourni plusieurs accessions de sélection. Leur intérêt historique tient au transfert de caractères de résistance, notamment à la rouille, dans des programmes de sélection Arabica. Le code de l’accession parentale compte autant que le nom de famille.",
+          "source": "rdA"
+        }
+      ]
     },
     {
       "id": "hdt-832-1",
@@ -2366,7 +2591,29 @@
       "status": "documenté",
       "note": "Matériel de sélection cité par RD2 parmi les parents Timor.",
       "sources": [
-        "rdA"
+        "rdA",
+        "w_t5175",
+        "w_T8667",
+        "w_oro-azteca",
+        "w_kartika-1"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : T5175 (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_t5175"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : T8667 (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_T8667"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Oro Azteca (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_oro-azteca"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Kartika 1 (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_kartika-1"
+        }
       ]
     },
     {
@@ -2380,7 +2627,29 @@
       "status": "documenté",
       "note": "Matériel de sélection cité par RD2 parmi les parents Timor.",
       "sources": [
-        "rdA"
+        "rdA",
+        "w_t5296",
+        "w_iapar-59",
+        "w_obata-red",
+        "w_starmaya"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : T5296 (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_t5296"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : IAPAR 59 (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_iapar-59"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Obata (Red) (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_obata-red"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Marsellesa (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_starmaya"
+        }
       ]
     },
     {
@@ -2394,7 +2663,14 @@
       "status": "documenté",
       "note": "Matériel de sélection cité par RD2 parmi les parents Timor.",
       "sources": [
-        "rdA"
+        "rdA",
+        "w_catimor-129"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Catimor 129 (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_catimor-129"
+        }
       ]
     },
     {
@@ -2409,6 +2685,12 @@
       "note": "Matériel de sélection cité par RD2 parmi les parents Timor.",
       "sources": [
         "rdA"
+      ],
+      "reading": [
+        {
+          "text": "La documentation disponible identifie HDT 2570 comme accession parentale. Les sources actuelles ne permettent pas de développer son historique ou de préciser des performances propres au matériel.",
+          "source": "rdA"
+        }
       ]
     },
     {
@@ -2440,7 +2722,13 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "history": [
+        {
+          "text": "Les programmes Catimor partent de croisements entre Caturra et des matériels issus de l’Hybride de Timor. Les descendances ont été sélectionnées à différentes générations et dans plusieurs pays ; elles n’ont donc ni une identité génétique ni une résistance uniforme.",
+          "source": "rdA"
+        }
+      ]
     },
     {
       "id": "sarchimor",
@@ -2470,7 +2758,13 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "history": [
+        {
+          "text": "Les descendances de Villa Sarchi et d’un Hybride de Timor constituent la base des programmes Sarchimor. Les sélections nationales ont donné des cultivars distincts, parmi lesquels IAPAR 59, Obatã et Parainema.",
+          "source": "rdA"
+        }
+      ]
     },
     {
       "id": "cavimor",
@@ -2485,6 +2779,12 @@
       "sources": [
         "rdA",
         "rdT"
+      ],
+      "history": [
+        {
+          "text": "Ce nom désigne un ensemble de sélection introgressé dans la classification de RD2 Vision. Il doit être lu comme une famille de matériels apparentés ; les ascendants précis et les caractères s’établissent au niveau de chaque sélection.",
+          "source": "rdA"
+        }
       ]
     },
     {
@@ -2493,15 +2793,52 @@
       "name": "T5296",
       "kind": "Population de sélection",
       "group": "Sarchimor",
-      "country": "",
+      "country": "CATIE (Costa Rica) · matériel de sélection",
       "alias": "",
       "status": "documenté",
       "note": "Population CATIE issue du programme Sarchimor ; matériel non fixé.",
       "sources": [
         "w_t5296",
-        "wScope"
+        "wScope",
+        "w_centroamericano",
+        "w_milenio",
+        "w_mundo-maya",
+        "w_esperanza"
       ],
-      "controversy": "Parenté ou famille contradictoire entre manuscrit et WCR ; proposition documentée, à arbitrer."
+      "controversy": "Parenté ou famille contradictoire entre manuscrit et WCR ; proposition documentée, à arbitrer.",
+      "agronomy": [
+        {
+          "label": "Adaptation",
+          "value": "Altitudes intermédiaires",
+          "source": "w_t5296"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : HDT 832/2 ; Croisement suivi de sélection : Villa Sarchi. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_t5296"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Cuscatleco (sélection) ; Parainema (sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_t5296"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Centroamericano (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_centroamericano"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Milenio (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_milenio"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Mundo Maya (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_mundo-maya"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Esperanza (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_esperanza"
+        }
+      ]
     },
     {
       "id": "cuscatleco",
@@ -2515,6 +2852,29 @@
       "note": "Sélection nationale issue de T5296.",
       "sources": [
         "w_t5296"
+      ],
+      "agronomy": [
+        {
+          "label": "Adaptation",
+          "value": "Altitudes intermédiaires",
+          "source": "w_t5296"
+        },
+        {
+          "label": "Rouille",
+          "value": "Résistance rapportée",
+          "source": "w_t5296"
+        },
+        {
+          "label": "Nématodes",
+          "value": "Résistance à certaines espèces",
+          "source": "w_t5296"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection : T5296. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_t5296"
+        }
       ]
     },
     {
@@ -2549,7 +2909,30 @@
       "cupPotential": {
         "text": "Bon potentiel qualitatif à haute altitude selon WCR. Aucun descripteur universel ne peut être garanti.",
         "source": "w_parainema"
-      }
+      },
+      "agronomy": [
+        {
+          "label": "Adaptation",
+          "value": "Altitudes intermédiaires",
+          "source": "w_parainema"
+        },
+        {
+          "label": "Rouille",
+          "value": "Résistance rapportée",
+          "source": "w_parainema"
+        },
+        {
+          "label": "Nématodes",
+          "value": "Résistance à certaines espèces",
+          "source": "w_parainema"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection : T5296. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_t5296"
+        }
+      ]
     },
     {
       "id": "limani",
@@ -2563,6 +2946,12 @@
       "note": "Nom du matériel Sarchimor à Porto Rico.",
       "sources": [
         "w_t5296"
+      ],
+      "reading": [
+        {
+          "text": "La documentation disponible identifie Limani comme population de sélection. Le repère géographique de la fiche est Porto Rico. Les sources actuelles ne permettent pas de développer son historique ou de préciser des performances propres au matériel.",
+          "source": "w_t5296"
+        }
       ]
     },
     {
@@ -2571,13 +2960,14 @@
       "name": "IAPAR 59",
       "kind": "Lignée sélectionnée",
       "group": "Sarchimor",
-      "country": "",
+      "country": "Brésil",
       "alias": "",
       "status": "documenté",
       "note": "Issu du croisement Villa Sarchi et HDT 832/2, suivi d’une sélection.",
       "sources": [
         "w_iapar-59",
-        "w_t5296"
+        "w_t5296",
+        "w_ipr-107"
       ],
       "collectible": {
         "number": "048",
@@ -2593,7 +2983,54 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_iapar-59"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Bronze clair",
+          "source": "w_iapar-59"
+        },
+        {
+          "label": "Grains",
+          "value": "Moyens",
+          "source": "w_iapar-59"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_iapar-59"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Altitudes intermédiaires",
+          "source": "w_iapar-59"
+        },
+        {
+          "label": "Rouille",
+          "value": "Résistance rapportée",
+          "source": "w_iapar-59"
+        },
+        {
+          "label": "Nématodes",
+          "value": "Résistance à certaines espèces",
+          "source": "w_iapar-59"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : HDT 832/2 ; Croisement suivi de sélection : Villa Sarchi. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_iapar-59"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : IPR 107 (croisement). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_ipr-107"
+        }
+      ]
     },
     {
       "id": "obata-red",
@@ -2601,7 +3038,7 @@
       "name": "Obata (Red)",
       "kind": "Lignée sélectionnée",
       "group": "Sarchimor",
-      "country": "",
+      "country": "Brésil · diffusion au Costa Rica",
       "alias": "",
       "status": "documenté",
       "note": "Issu du croisement Villa Sarchi et HDT 832/2, suivi d’une sélection.",
@@ -2673,7 +3110,8 @@
       "note": "Issu du croisement Villa Sarchi et HDT 832/2, suivi d’une sélection.",
       "sources": [
         "w_starmaya",
-        "w_t5296"
+        "w_t5296",
+        "w_marsellesa"
       ],
       "collectible": {
         "number": "033",
@@ -2689,7 +3127,43 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_marsellesa"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Vertes",
+          "source": "w_marsellesa"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Altitudes intermédiaires",
+          "source": "w_marsellesa"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_marsellesa"
+        }
+      ],
+      "cupPotential": {
+        "text": "Acidité marquée signalée par WCR. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_marsellesa"
+      },
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : HDT 832/2 ; Croisement suivi de sélection : Villa Sarchi. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_starmaya"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Starmaya (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_starmaya"
+        }
+      ]
     },
     {
       "id": "ipr-107",
@@ -2719,6 +3193,16 @@
         {
           "label": "Rouille",
           "value": "Résistance élevée observée lors de la diffusion et des essais multilocaux",
+          "source": "w_ipr-107"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Altitude élevée",
+          "source": "w_ipr-107"
+        },
+        {
+          "label": "Conduite",
+          "value": "Récolte mécanisée possible",
           "source": "w_ipr-107"
         }
       ]
@@ -2752,6 +3236,16 @@
         {
           "label": "Productivité",
           "value": "+22 à +47 % dans les évaluations de sélection par rapport aux références régionales",
+          "source": "w_centroamericano"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Très élevée",
+          "source": "w_centroamericano"
+        },
+        {
+          "label": "Conduite",
+          "value": "Agroforesterie possible",
           "source": "w_centroamericano"
         }
       ],
@@ -2798,7 +3292,33 @@
           "source": "w_milenio"
         }
       ],
-      "agronomy": [],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_milenio"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Vertes",
+          "source": "w_milenio"
+        },
+        {
+          "label": "Grains",
+          "value": "Gros",
+          "source": "w_milenio"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Très élevée",
+          "source": "w_milenio"
+        },
+        {
+          "label": "Rouille",
+          "value": "Résistance rapportée",
+          "source": "w_milenio"
+        }
+      ],
       "collectible": {
         "number": "049",
         "edition": "Origines",
@@ -2814,6 +3334,10 @@
           "enabled": false,
           "preview": true
         }
+      },
+      "cupPotential": {
+        "text": "Très bon potentiel à haute altitude. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_milenio"
       }
     },
     {
@@ -2822,12 +3346,18 @@
       "name": "ET01",
       "kind": "Accession de collection",
       "group": "",
-      "country": "",
+      "country": "Éthiopie · accession de collection",
       "alias": "",
       "status": "documenté",
       "note": "Parent de Mundo Maya nommé dans la fiche de sélection ; sous-groupe non attribué.",
       "sources": [
         "w_mundo-maya"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Mundo Maya (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_mundo-maya"
+        }
       ]
     },
     {
@@ -2854,6 +3384,11 @@
         {
           "label": "Productivité potentielle",
           "value": "Très élevée en sol sain",
+          "source": "w_mundo-maya"
+        },
+        {
+          "label": "Conduite",
+          "value": "Agroforesterie possible",
           "source": "w_mundo-maya"
         }
       ],
@@ -2884,12 +3419,18 @@
       "name": "ET25",
       "kind": "Accession de collection",
       "group": "",
-      "country": "",
+      "country": "Éthiopie · accession de collection",
       "alias": "",
       "status": "documenté",
       "note": "Parent de Esperanza nommé dans la fiche de sélection ; sous-groupe non attribué.",
       "sources": [
         "w_esperanza"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Esperanza (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_esperanza"
+        }
       ]
     },
     {
@@ -2912,7 +3453,38 @@
           "source": "w_esperanza"
         }
       ],
-      "agronomy": [],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_esperanza"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Vertes",
+          "source": "w_esperanza"
+        },
+        {
+          "label": "Grains",
+          "value": "Gros",
+          "source": "w_esperanza"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Très élevée",
+          "source": "w_esperanza"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Milieux humides",
+          "source": "w_esperanza"
+        },
+        {
+          "label": "Rouille",
+          "value": "Tolérance rapportée",
+          "source": "w_esperanza"
+        }
+      ],
       "collectible": {
         "number": "066",
         "edition": "Origines",
@@ -2928,6 +3500,10 @@
           "enabled": false,
           "preview": true
         }
+      },
+      "cupPotential": {
+        "text": "Très bon potentiel à haute altitude. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_esperanza"
       }
     },
     {
@@ -2936,12 +3512,18 @@
       "name": "ET41",
       "kind": "Accession de collection",
       "group": "",
-      "country": "",
+      "country": "Éthiopie · accession de collection",
       "alias": "",
       "status": "documenté",
       "note": "Parent de Casiopea nommé dans la fiche de sélection ; sous-groupe non attribué.",
       "sources": [
         "w_casiopea"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Casiopea (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_casiopea"
+        }
       ]
     },
     {
@@ -2962,9 +3544,34 @@
         {
           "text": "Hybride F1 créé par le consortium CIRAD, PROMECAFE et CATIE ; sa parenté et son mode de multiplication le distinguent d’une lignée fixée.",
           "source": "w_casiopea"
+        },
+        {
+          "text": "Le croisement associe Caturra à ET41, accession sauvage éthiopienne conservée au CATIE. Il s’inscrit dans le développement des hybrides F1 qui combinent des ressources génétiques distinctes. Les plants doivent correspondre au matériel de multiplication identifié.",
+          "source": "w_casiopea"
         }
       ],
-      "agronomy": [],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_casiopea"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Bronze",
+          "source": "w_casiopea"
+        },
+        {
+          "label": "Grains",
+          "value": "Gros",
+          "source": "w_casiopea"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_casiopea"
+        }
+      ],
       "collectible": {
         "number": "065",
         "edition": "Origines",
@@ -2979,6 +3586,10 @@
           "enabled": false,
           "preview": true
         }
+      },
+      "cupPotential": {
+        "text": "Potentiel exceptionnel en altitude, notamment au-delà de 1 300 m dans le contexte du catalogue. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_casiopea"
       }
     },
     {
@@ -2993,6 +3604,12 @@
       "note": "Parent de H3 nommé dans la fiche de sélection ; sous-groupe non attribué.",
       "sources": [
         "w_h3"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : H3 (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_h3"
+        }
       ]
     },
     {
@@ -3020,8 +3637,17 @@
           "label": "Rouille",
           "value": "Sensibilité observée durant la sélection",
           "source": "w_h3"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_h3"
         }
-      ]
+      ],
+      "cupPotential": {
+        "text": "Très bon potentiel au-delà de 1 300 m dans le contexte du catalogue. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_h3"
+      }
     },
     {
       "id": "parent-male-sterile-starmaya",
@@ -3035,6 +3661,12 @@
       "note": "Matériel sauvage éthiopien ou soudanais selon WCR ; identité précise à consolider.",
       "sources": [
         "w_starmaya"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Starmaya (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_starmaya"
+        }
       ]
     },
     {
@@ -3071,7 +3703,25 @@
       "cupPotential": {
         "text": "Très bon potentiel qualitatif à haute altitude et acidité marquée signalée par WCR ; ce constat ne garantit pas des descripteurs pour chaque lot.",
         "source": "w_starmaya"
-      }
+      },
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_starmaya"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Altitudes intermédiaires",
+          "source": "w_starmaya"
+        }
+      ],
+      "history": [
+        {
+          "text": "Starmaya est un hybride de première génération produit par semences grâce à la stérilité mâle du parent femelle. Cette méthode permet de réaliser le croisement sans dépendre uniquement de la multiplication clonale. Les graines récoltées sur une plante F1 ne reproduisent pas nécessairement les caractères de l’hybride initial.",
+          "source": "w_starmaya"
+        }
+      ]
     },
     {
       "id": "s288",
@@ -3085,6 +3735,12 @@
       "note": "Ascendance C. liberica selon la fiche S795.",
       "sources": [
         "w_s795"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : S795 (croisement). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_s795"
+        }
       ]
     },
     {
@@ -3116,7 +3772,40 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Haut",
+          "source": "w_s795"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Bronze",
+          "source": "w_s795"
+        },
+        {
+          "label": "Grains",
+          "value": "Gros",
+          "source": "w_s795"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_s795"
+        },
+        {
+          "label": "Diffusion",
+          "value": "Inde",
+          "source": "w_s795"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement : S288 ; Croisement : Kent. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_s795"
+        }
+      ]
     },
     {
       "id": "t5175",
@@ -3124,13 +3813,40 @@
       "name": "T5175",
       "kind": "Population de sélection",
       "group": "Catimor",
-      "country": "",
+      "country": "CATIE (Costa Rica) · conservation et sélection",
       "alias": "",
       "status": "documenté",
       "note": "Descendance de Caturra × HDT 832/1 ; matériel F3 reçu par CATIE dans les années 1970, non uniforme.",
       "sources": [
         "w_t5175",
         "wScope"
+      ],
+      "agronomy": [
+        {
+          "label": "Adaptation",
+          "value": "Faibles altitudes",
+          "source": "w_t5175"
+        },
+        {
+          "label": "Nutrition",
+          "value": "Exigeante",
+          "source": "w_t5175"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_t5175"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : HDT 832/1 ; Croisement suivi de sélection : Caturra. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_t5175"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : IHCAFE 90 (sélection) ; Lempira (sélection proposée, hypothèse). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_t5175"
+        }
       ]
     },
     {
@@ -3139,13 +3855,40 @@
       "name": "T8667",
       "kind": "Population de sélection",
       "group": "Catimor",
-      "country": "",
+      "country": "CATIE (Costa Rica) · conservation et sélection",
       "alias": "",
       "status": "documenté",
       "note": "Population de sélection Catimor issue de Caturra × HDT 832/1 ; matériel F5 introduit à CATIE en 1978, croisement H26.",
       "sources": [
         "w_T8667",
         "wScope"
+      ],
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_T8667"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Zones chaudes, sols acides",
+          "source": "w_T8667"
+        },
+        {
+          "label": "Rouille",
+          "value": "Résistance rapportée",
+          "source": "w_T8667"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : HDT 832/1 ; Croisement suivi de sélection : Caturra. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_T8667"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Costa Rica 95 (sélection) ; Catisic (sélection) ; Lempira (sélection proposée, hypothèse). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_T8667"
+        }
       ]
     },
     {
@@ -3163,6 +3906,28 @@
       ],
       "related": [
         "java"
+      ],
+      "agronomy": [
+        {
+          "label": "Adaptation",
+          "value": "Agroforesterie",
+          "source": "w_ab3"
+        },
+        {
+          "label": "Diffusion",
+          "value": "Limitée à Java",
+          "source": "w_ab3"
+        }
+      ],
+      "cupPotential": {
+        "text": "Potentiel qualitatif élevé. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_ab3"
+      },
+      "reading": [
+        {
+          "text": "Le caractère adaptation est renseigné pour ce matériel : Agroforesterie. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_ab3"
+        }
       ]
     },
     {
@@ -3194,7 +3959,39 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_anacafe-14"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Vertes",
+          "source": "w_anacafe-14"
+        },
+        {
+          "label": "Grains",
+          "value": "Très gros",
+          "source": "w_anacafe-14"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Très élevée",
+          "source": "w_anacafe-14"
+        }
+      ],
+      "cupPotential": {
+        "text": "Bon potentiel au-delà de 1 300 m dans le contexte du catalogue. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_anacafe-14"
+      },
+      "history": [
+        {
+          "text": "Le matériel a été repéré au Guatemala dans une population où se côtoyaient des caféiers Catimor et Pacamara. L’hypothèse d’un croisement naturel est retenue par WCR ; l’hétérogénéité du matériel limite les conclusions que l’on peut tirer pour chaque plant.",
+          "source": "w_anacafe-14"
+        }
+      ]
     },
     {
       "id": "batian",
@@ -3227,6 +4024,16 @@
         {
           "label": "CBD",
           "value": "Résistance rapportée",
+          "source": "w_batian"
+        },
+        {
+          "label": "Port",
+          "value": "Haut",
+          "source": "w_batian"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
           "source": "w_batian"
         }
       ],
@@ -3262,6 +4069,29 @@
       "note": "Sélection de Typica en 1903 à Sumatra, améliorée ensuite à Java sous le nom Blawan–Pasoemah. Culture commerciale limitée.",
       "sources": [
         "w_bpl10"
+      ],
+      "agronomy": [
+        {
+          "label": "Vigueur",
+          "value": "Forte",
+          "source": "w_bpl10"
+        },
+        {
+          "label": "Rouille",
+          "value": "Tolérance rapportée",
+          "source": "w_bpl10"
+        },
+        {
+          "label": "Diffusion",
+          "value": "Limitée à Java",
+          "source": "w_bpl10"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection : Typica. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_bpl10"
+        }
       ]
     },
     {
@@ -3276,6 +4106,28 @@
       "note": "Sélection de Typica cultivée notamment dans l’État de Monagas.",
       "sources": [
         "w_caripe"
+      ],
+      "agronomy": [
+        {
+          "label": "Grains",
+          "value": "Gros",
+          "source": "w_caripe"
+        },
+        {
+          "label": "Diffusion",
+          "value": "Monagas (Venezuela)",
+          "source": "w_caripe"
+        }
+      ],
+      "cupPotential": {
+        "text": "Très bon potentiel. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_caripe"
+      },
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection : Typica. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_caripe"
+        }
       ]
     },
     {
@@ -3306,7 +4158,39 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_catigua-mg2"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Bronze",
+          "source": "w_catigua-mg2"
+        },
+        {
+          "label": "Sécheresse",
+          "value": "Tolérance rapportée",
+          "source": "w_catigua-mg2"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Plusieurs milieux de culture",
+          "source": "w_catigua-mg2"
+        }
+      ],
+      "cupPotential": {
+        "text": "Recommandé pour les cafés de spécialité au Brésil. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_catigua-mg2"
+      },
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : HDT UFV 440-10 ; Croisement suivi de sélection : Catuaí Amarelo IAC 86. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_catigua-mg2"
+        }
+      ]
     },
     {
       "id": "catimor-129",
@@ -3320,6 +4204,43 @@
       "note": "Sélection Cenicafé issue de Caturra × HDT 1343 ; utilisée comme parent femelle de certaines descendances Ruiru 11 puis diffusée au Malawi en 2006.",
       "sources": [
         "w_catimor-129"
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_catimor-129"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_catimor-129"
+        },
+        {
+          "label": "Rouille",
+          "value": "Résistance rapportée",
+          "source": "w_catimor-129"
+        },
+        {
+          "label": "CBD",
+          "value": "Résistance rapportée",
+          "source": "w_catimor-129"
+        },
+        {
+          "label": "Diffusion",
+          "value": "Malawi, Zambie, Zimbabwe",
+          "source": "w_catimor-129"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : Caturra ; Croisement suivi de sélection : HDT 1343. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_catimor-129"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Ruiru 11 (parent de certaines combinaisons F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_catimor-129"
+        }
       ]
     },
     {
@@ -3335,6 +4256,24 @@
       "sources": [
         "w_catisic",
         "w_T8667"
+      ],
+      "agronomy": [
+        {
+          "label": "Adaptation",
+          "value": "Zones chaudes, sols acides",
+          "source": "w_catisic"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_catisic"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection : T8667. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_T8667"
+        }
       ]
     },
     {
@@ -3365,7 +4304,40 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_costa-rica-95"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Bronze",
+          "source": "w_costa-rica-95"
+        },
+        {
+          "label": "Grains",
+          "value": "Moyens",
+          "source": "w_costa-rica-95"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_costa-rica-95"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Zones chaudes et sols acides",
+          "source": "w_costa-rica-95"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection : T8667. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_T8667"
+        }
+      ]
     },
     {
       "id": "ec15-mundomex",
@@ -3379,6 +4351,28 @@
       "note": "MundoMex (EC15) ; WCR identifie ET26 comme parent éthiopien. L’autre parent doit être confirmé dans la notice complète.",
       "sources": [
         "w_ec15"
+      ],
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_ec15"
+        },
+        {
+          "label": "Conduite",
+          "value": "Agroforesterie possible",
+          "source": "w_ec15"
+        }
+      ],
+      "cupPotential": {
+        "text": "Très bon potentiel. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_ec15"
+      },
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Parent identifié (pedigree incomplet) : ET26. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_ec15"
+        }
       ]
     },
     {
@@ -3409,7 +4403,39 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_evaluna"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Bronze clair",
+          "source": "w_evaluna"
+        },
+        {
+          "label": "Grains",
+          "value": "Gros",
+          "source": "w_evaluna"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_evaluna"
+        }
+      ],
+      "cupPotential": {
+        "text": "Très bon potentiel à haute altitude. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_evaluna"
+      },
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement F1 : Naryelis ; Croisement F1 : ET06. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_evaluna"
+        }
+      ]
     },
     {
       "id": "fronton",
@@ -3424,7 +4450,35 @@
       "sources": [
         "w_fronton"
       ],
-      "controversy": "Le manuscrit indique Costa Rica ; WCR situe la sélection à Porto Rico."
+      "controversy": "Le manuscrit indique Costa Rica ; WCR situe la sélection à Porto Rico.",
+      "agronomy": [
+        {
+          "label": "Première production",
+          "value": "Précoce",
+          "source": "w_fronton"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_fronton"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Altitudes basses et intermédiaires",
+          "source": "w_fronton"
+        },
+        {
+          "label": "Rouille",
+          "value": "Résistance rapportée",
+          "source": "w_fronton"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : Caturra ; Croisement puis sélection (accession inconnue) : Hybride de Timor. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_fronton"
+        }
+      ]
     },
     {
       "id": "harar-rwanda",
@@ -3449,6 +4503,26 @@
         {
           "label": "Longévité productive",
           "value": "Courte selon WCR",
+          "source": "w_harar-rwanda"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_harar-rwanda"
+        },
+        {
+          "label": "Maladies principales",
+          "value": "Sensibilité",
+          "source": "w_harar-rwanda"
+        }
+      ],
+      "cupPotential": {
+        "text": "Très bon potentiel. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_harar-rwanda"
+      },
+      "reading": [
+        {
+          "text": "Le caractère rouille et cbd est renseigné pour ce matériel : Sensible. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_harar-rwanda"
         }
       ]
@@ -3481,7 +4555,40 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_ihcafe-90"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Bronze foncé",
+          "source": "w_ihcafe-90"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_ihcafe-90"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Faibles altitudes",
+          "source": "w_ihcafe-90"
+        },
+        {
+          "label": "Nutrition",
+          "value": "Exigeante",
+          "source": "w_ihcafe-90"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection : T5175. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_t5175"
+        }
+      ]
     },
     {
       "id": "ipr-103",
@@ -3503,7 +4610,18 @@
           "source": "w_ipr-103"
         }
       ],
-      "agronomy": []
+      "agronomy": [
+        {
+          "label": "Adaptation",
+          "value": "Chaleur, déficit hydrique, faible fertilité",
+          "source": "w_ipr-103"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée dès les premières récoltes",
+          "source": "w_ipr-103"
+        }
+      ]
     },
     {
       "id": "kartika-1",
@@ -3523,6 +4641,22 @@
           "label": "Rouille",
           "value": "Résistance diminuée localement ; performances variables selon les sites",
           "source": "w_kartika-1"
+        },
+        {
+          "label": "Conduite",
+          "value": "Agroforesterie",
+          "source": "w_kartika-1"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Bonne",
+          "source": "w_kartika-1"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : HDT 832/1 ; Croisement suivi de sélection : Caturra. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_kartika-1"
         }
       ]
     },
@@ -3532,12 +4666,40 @@
       "name": "KP423",
       "kind": "Sélection",
       "group": "",
-      "country": "",
+      "country": "Ouganda · diffusion",
       "alias": "",
       "status": "index",
       "note": "Fiche WCR disponible ; parenté individuelle à vérifier avant toute attribution.",
       "sources": [
         "w_kp423"
+      ],
+      "agronomy": [
+        {
+          "label": "Sécheresse",
+          "value": "Tolérance",
+          "source": "w_kp423"
+        },
+        {
+          "label": "Rouille",
+          "value": "Tolérance",
+          "source": "w_kp423"
+        },
+        {
+          "label": "CBD",
+          "value": "Forte sensibilité",
+          "source": "w_kp423"
+        },
+        {
+          "label": "Diffusion",
+          "value": "Ouganda",
+          "source": "w_kp423"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère sécheresse est renseigné pour ce matériel : Tolérance. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_kp423"
+        }
       ]
     },
     {
@@ -3570,7 +4732,44 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_lempira"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Bronze",
+          "source": "w_lempira"
+        },
+        {
+          "label": "Grains",
+          "value": "Moyens",
+          "source": "w_lempira"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_lempira"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Zones chaudes et sols acides",
+          "source": "w_lempira"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection proposée : T5175 (hypothèse). Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_t5175"
+        },
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection proposée : T8667 (hypothèse). Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_T8667"
+        }
+      ]
     },
     {
       "id": "mibirizi",
@@ -3697,6 +4896,43 @@
       "note": "Cultivar vénézuélien décrit pour son adaptation aux sols riches en aluminium ; pedigree à compléter.",
       "sources": [
         "w_monte-claro"
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_monte-claro"
+        },
+        {
+          "label": "Grains",
+          "value": "Gros",
+          "source": "w_monte-claro"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_monte-claro"
+        },
+        {
+          "label": "Rouille",
+          "value": "Tolérance",
+          "source": "w_monte-claro"
+        },
+        {
+          "label": "Nématodes",
+          "value": "Tolérance",
+          "source": "w_monte-claro"
+        }
+      ],
+      "cupPotential": {
+        "text": "Très bon potentiel. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_monte-claro"
+      },
+      "reading": [
+        {
+          "text": "Le caractère port est renseigné pour ce matériel : Compact. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_monte-claro"
+        }
       ]
     },
     {
@@ -3712,7 +4948,24 @@
       "sources": [
         "w_nayarita"
       ],
-      "controversy": "Le manuscrit assimile Nayarita à une landrace ; il s’agit d’un hybride F1 selon WCR."
+      "controversy": "Le manuscrit assimile Nayarita à une landrace ; il s’agit d’un hybride F1 selon WCR.",
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée en altitude",
+          "source": "w_nayarita"
+        }
+      ],
+      "cupPotential": {
+        "text": "Très bon potentiel. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_nayarita"
+      },
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement F1 : Naryelis ; Croisement F1 : ET26. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_nayarita"
+        }
+      ]
     },
     {
       "id": "nyasaland",
@@ -3741,7 +4994,44 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Haut",
+          "source": "w_nyasaland"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Bronze clair",
+          "source": "w_nyasaland"
+        },
+        {
+          "label": "Grains",
+          "value": "Moyens",
+          "source": "w_nyasaland"
+        },
+        {
+          "label": "Maladies principales",
+          "value": "Sensibilité",
+          "source": "w_nyasaland"
+        },
+        {
+          "label": "Diffusion",
+          "value": "Petites exploitations ougandaises",
+          "source": "w_nyasaland"
+        }
+      ],
+      "cupPotential": {
+        "text": "Bon potentiel. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_nyasaland"
+      },
+      "history": [
+        {
+          "text": "Le nom rappelle l’ancien Nyassaland, aujourd’hui Malawi. Introduit depuis la Jamaïque en 1878, ce matériel a ensuite gagné l’Ouganda en 1910, où il est aussi appelé Bugisu local. Sa trajectoire témoigne de la circulation des cafés apparentés à Typica entre territoires producteurs.",
+          "source": "w_nyasaland"
+        }
+      ]
     },
     {
       "id": "oro-azteca",
@@ -3766,6 +5056,11 @@
           "label": "Ojo de gallo",
           "value": "Sensible",
           "source": "w_oro-azteca"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_oro-azteca"
         }
       ],
       "collectible": {
@@ -3782,7 +5077,13 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : Caturra ; Croisement suivi de sélection : HDT 832/1. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_oro-azteca"
+        }
+      ]
     },
     {
       "id": "paraiso",
@@ -3813,6 +5114,11 @@
           "label": "Nématodes",
           "value": "Résistance ségrégante",
           "source": "w_paraiso"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Très élevée",
+          "source": "w_paraiso"
         }
       ],
       "collectible": {
@@ -3830,7 +5136,13 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : HDT UFV 445-46 ; Croisement suivi de sélection : Catuaí Amarelo IAC 30. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_paraiso"
+        }
+      ]
     },
     {
       "id": "pop3303-21",
@@ -3845,7 +5157,40 @@
       "sources": [
         "w_pop3303"
       ],
-      "controversy": "Le manuscrit l’attribue aux Catimors vietnamiens. L’histoire BMJ est rapportée, pas un pedigree individuel prouvé."
+      "controversy": "Le manuscrit l’attribue aux Catimors vietnamiens. L’histoire BMJ est rapportée, pas un pedigree individuel prouvé.",
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_pop3303"
+        },
+        {
+          "label": "Sécheresse",
+          "value": "Tolérance",
+          "source": "w_pop3303"
+        },
+        {
+          "label": "Rouille",
+          "value": "Tolérance",
+          "source": "w_pop3303"
+        },
+        {
+          "label": "CBD",
+          "value": "Tolérance",
+          "source": "w_pop3303"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Milieux variés",
+          "source": "w_pop3303"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection historique proposée : Blue Mountain (hypothèse). Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_pop3303"
+        }
+      ]
     },
     {
       "id": "rab-c15",
@@ -3860,7 +5205,35 @@
       "sources": [
         "w_rab-c15"
       ],
-      "controversy": "Le manuscrit indique Sarchimor camerounais ; WCR documente un matériel rwandais dérivé du programme indien Sln.6."
+      "controversy": "Le manuscrit indique Sarchimor camerounais ; WCR documente un matériel rwandais dérivé du programme indien Sln.6.",
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Haut",
+          "source": "w_rab-c15"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_rab-c15"
+        },
+        {
+          "label": "Rouille",
+          "value": "Résistance rapportée",
+          "source": "w_rab-c15"
+        },
+        {
+          "label": "CBD",
+          "value": "Résistance rapportée",
+          "source": "w_rab-c15"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection : Sln.6. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_rab-c15"
+        }
+      ]
     },
     {
       "id": "ruiru-11",
@@ -3908,7 +5281,35 @@
         ],
         "confidence": "indicative",
         "date": "2026-12-14"
-      }
+      },
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_ruiru-11"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_ruiru-11"
+        },
+        {
+          "label": "Rouille",
+          "value": "Tolérance",
+          "source": "w_ruiru-11"
+        },
+        {
+          "label": "CBD",
+          "value": "Résistance rapportée",
+          "source": "w_ruiru-11"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le programme kényan de Ruiru a été orienté vers la résistance au CBD et à la rouille tout en conservant la qualité de tasse. Ruiru 11 rassemble plusieurs combinaisons de croisements F1 ; il faut distinguer leurs parents et le matériel Batian obtenu par sélection dans des générations avancées.",
+          "source": "w_ruiru-11"
+        }
+      ]
     },
     {
       "id": "s4808",
@@ -3923,7 +5324,13 @@
       "sources": [
         "w_s4808"
       ],
-      "controversy": "Le manuscrit la présente comme une sélection Catimor indonésienne."
+      "controversy": "Le manuscrit la présente comme une sélection Catimor indonésienne.",
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : Catuaí ; Croisement puis sélection (accession inconnue) : Hybride de Timor. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_s4808"
+        }
+      ]
     },
     {
       "id": "sl14",
@@ -3948,6 +5355,21 @@
           "label": "Sécheresse et froid",
           "value": "Tolérance rapportée",
           "source": "w_sl14"
+        },
+        {
+          "label": "Sécheresse",
+          "value": "Tolérance",
+          "source": "w_sl14"
+        },
+        {
+          "label": "Froid",
+          "value": "Tolérance",
+          "source": "w_sl14"
+        },
+        {
+          "label": "Diffusion",
+          "value": "Kenya et Ouganda",
+          "source": "w_sl14"
         }
       ],
       "collectible": {
@@ -3964,7 +5386,13 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "reading": [
+        {
+          "text": "Le caractère port est renseigné pour ce matériel : Haut. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_sl14"
+        }
+      ]
     },
     {
       "id": "sln-5b",
@@ -3979,7 +5407,25 @@
       "sources": [
         "w_sln-5b"
       ],
-      "controversy": "Le manuscrit classe Sln.5B comme Sarchimor ; le pedigree CCRI est différent."
+      "controversy": "Le manuscrit classe Sln.5B comme Sarchimor ; le pedigree CCRI est différent.",
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_sln-5b"
+        },
+        {
+          "label": "Rouille",
+          "value": "Forte tolérance rapportée",
+          "source": "w_sln-5b"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : Devamachy ; Croisement suivi de sélection : S.333. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_sln-5b"
+        }
+      ]
     },
     {
       "id": "sln-6",
@@ -3992,9 +5438,37 @@
       "status": "documenté",
       "note": "Kent × clone Canephora S.274, suivi d’un rétrocroisement avec Kent ; diffusion indienne dans les années 1970.",
       "sources": [
-        "w_sln-6"
+        "w_sln-6",
+        "w_rab-c15"
       ],
-      "controversy": "Le manuscrit classe Sln.6 parmi les Sarchimor, contrairement au pedigree décrit par WCR."
+      "controversy": "Le manuscrit classe Sln.6 parmi les Sarchimor, contrairement au pedigree décrit par WCR.",
+      "agronomy": [
+        {
+          "label": "Adaptation",
+          "value": "Tropiques indiens, moyennes et hautes altitudes",
+          "source": "w_sln-6"
+        },
+        {
+          "label": "Rouille",
+          "value": "Bonne résistance",
+          "source": "w_sln-6"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Bonne",
+          "source": "w_sln-6"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Rétrocroisement : Kent × S.274 ; Parent de rétrocroisement : Kent. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_rab-c15"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : RAB C15 (sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_rab-c15"
+        }
+      ]
     },
     {
       "id": "tekisic",
@@ -4023,7 +5497,29 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Haut",
+          "source": "w_tekisic"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Vertes",
+          "source": "w_tekisic"
+        }
+      ],
+      "cupPotential": {
+        "text": "Très bon potentiel aux altitudes les plus élevées. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_tekisic"
+      },
+      "history": [
+        {
+          "text": "Improved Bourbon est une sélection salvadorienne du fonds Bourbon. La sélection conserve l’intérêt qualitatif de cette lignée pour les plantations en altitude.",
+          "source": "w_tekisic"
+        }
+      ]
     },
     {
       "id": "venecia",
@@ -4037,6 +5533,29 @@
       "note": "Matériel sélectionné par ICAFE ; filiation et caractéristiques à vérifier sur la fiche intégrale.",
       "sources": [
         "w_venecia"
+      ],
+      "agronomy": [
+        {
+          "label": "Rouille",
+          "value": "Forte sensibilité",
+          "source": "w_venecia"
+        },
+        {
+          "label": "Maturation",
+          "value": "Tardive",
+          "source": "w_venecia"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Régions pluvieuses, récolte décalée vers la saison sèche",
+          "source": "w_venecia"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère rouille est renseigné pour ce matériel : Forte sensibilité. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_venecia"
+        }
       ]
     },
     {
@@ -4111,7 +5630,13 @@
         "source": "lot_laurina",
         "examples": [],
         "type": "lots déclarés"
-      }
+      },
+      "history": [
+        {
+          "text": "Le Bourbon pointu est un matériel emblématique de l’histoire caféière réunionnaise. Sa mutation modifie la morphologie de l’arbre et des fruits ; la faible teneur en caféine fait partie de ses particularités, sans en faire un café naturellement dépourvu de caféine.",
+          "source": "madoi_laurina"
+        }
+      ]
     },
     {
       "id": "blue-mountain",
@@ -4141,7 +5666,13 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Pop3303/21 (sélection historique proposée, hypothèse). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_pop3303"
+        }
+      ]
     },
     {
       "id": "wush-wush",
@@ -4149,7 +5680,7 @@
       "name": "Wush Wush",
       "kind": "À préciser",
       "group": "",
-      "country": "",
+      "country": "Éthiopie · toponyme ; appellation aussi utilisée en Colombie",
       "alias": "",
       "status": "index",
       "note": "Nom associé à Wush Wush, dans le sud-ouest éthiopien, et à des lots commercialisés sous cette appellation en Colombie. L’identité génétique des matériels vendus sous ce nom reste à préciser.",
@@ -4201,7 +5732,13 @@
         "context": "Lot El Zafiro (Colombie), naturel anaérobie, dégusté par Proud Mary ; non généralisable à tous les Wush Wush.",
         "source": "lot_wush_el_zafiro",
         "type": "Lot déclaré"
-      }
+      },
+      "history": [
+        {
+          "text": "Wush Wush est d’abord un toponyme du sud-ouest éthiopien. Des lots de Colombie utilisent également cette appellation ; une provenance commerciale ou une ressemblance morphologique ne permet pas de démontrer que ces matériels sont génétiquement identiques.",
+          "source": "wush_locality"
+        }
+      ]
     },
     {
       "id": "pink-bourbon",
@@ -4296,7 +5833,13 @@
           }
         ],
         "type": "lots déclarés"
-      }
+      },
+      "reading": [
+        {
+          "text": "La documentation disponible identifie Pink Bourbon comme dénomination commerciale / locale. Le repère géographique de la fiche est Colombie. Les sources actuelles ne permettent pas de développer son historique ou de préciser des performances propres au matériel.",
+          "source": "pxlCol"
+        }
+      ]
     },
     {
       "id": "chiroso",
@@ -4417,7 +5960,13 @@
           }
         ],
         "type": "lots déclarés"
-      }
+      },
+      "reading": [
+        {
+          "text": "La documentation disponible identifie Chiroso comme dénomination locale / ensemble de matériels. Le repère géographique de la fiche est Colombie (Urrao, Antioquia). Les sources actuelles ne permettent pas de développer son historique ou de préciser des performances propres au matériel.",
+          "source": "mont2021"
+        }
+      ]
     },
     {
       "id": "maracaturra",
@@ -4447,7 +5996,13 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement naturel supposé : Caturra (hypothèse) ; Croisement naturel supposé : Maragogipe (hypothèse). Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_pacamara"
+        }
+      ]
     },
     {
       "id": "castillo",
@@ -4476,21 +6031,66 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "history": [
+        {
+          "text": "Présenté en 2005, Castillo appartient à la stratégie multilignée de Cenicafé. Les descendances sont retenues pour leur production, leur port compatible au sein d’un mélange et leurs mécanismes de résistance à la rouille. Les sélections régionales ne doivent pas être confondues avec un clone unique.",
+          "source": "cen_castillo"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "cen_castillo"
+        },
+        {
+          "label": "Rouille",
+          "value": "Résistances complètes et partielles dans les composants",
+          "source": "cen_castillo"
+        }
+      ]
     },
     {
       "id": "colombia",
       "species": "arabica",
       "name": "Colombia",
-      "kind": "À préciser",
+      "kind": "Cultivar composite",
       "group": "",
-      "country": "",
+      "country": "Colombie",
       "alias": "",
-      "status": "index",
-      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "status": "documenté",
+      "note": "Cultivar multilignée de Cenicafé issu de croisements Caturra × Hybride de Timor, dont la composition a été ajustée au cours du temps.",
       "sources": [
         "book",
-        "pxl"
+        "pxl",
+        "cen_resistance",
+        "cen_colombia",
+        "cen_colombia_mix"
+      ],
+      "history": [
+        {
+          "text": "Le programme lancé avant l’arrivée de la rouille en Colombie visait à associer la productivité de Caturra aux résistances de l’Hybride de Timor. Une première diffusion intervient en 1980. Les lignées constituant le mélange sont réévaluées et peuvent évoluer au fil des générations de semences.",
+          "source": "cen_resistance"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée dans les évaluations du programme",
+          "source": "cen_colombia"
+        },
+        {
+          "label": "Rouille",
+          "value": "Résistances diversifiées entre composants ; évolution des races du pathogène",
+          "source": "cen_colombia_mix"
+        }
+      ],
+      "reading": [
+        {
+          "text": "La composition est dynamique : la sélection de nouvelles lignées et le retrait de composants permettent de faire évoluer le cultivar sans l’assimiler à un génotype unique.",
+          "source": "cen_colombia_mix"
+        }
       ]
     },
     {
@@ -4522,7 +6122,13 @@
           "preview": true
         },
         "note": "Programme IAC à partir d’un croisement artificiel Canephora tétraploïdisé × Bourbon rouge, suivi de rétrocroisements avec Arabica. Plusieurs cultivars distincts en sont issus. La photo fournie représente une forme à fruits rouges ; le cultivar précis reste à identifier."
-      }
+      },
+      "history": [
+        {
+          "text": "L’IAC a développé une famille de matériels introgressés par hybridation interspécifique et rétrocroisements. Les croisements ultérieurs entre Icatu et Catuaí ont élargi ce réservoir de sélection ; la couleur de la cerise ne suffit pas à reconnaître une lignée précise.",
+          "source": "procafe_history"
+        }
+      ]
     },
     {
       "id": "acaia",
@@ -4553,7 +6159,20 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "history": [
+        {
+          "text": "Au Brésil, la sélection dans la population Mundo Novo a notamment donné Acaiá IAC 474-19. Le calibre des graines est un caractère recherché ; le nom Acaiá doit être associé à la sélection exacte lorsque celle-ci est connue.",
+          "source": "procafe_history"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Grains",
+          "value": "Gros",
+          "source": "procafe_history"
+        }
+      ]
     },
     {
       "id": "yellow-bourbon",
@@ -4600,7 +6219,20 @@
       "cupPotential": {
         "text": "Référence de bonne qualité de boisson selon la Fondation Procafé ; la couleur jaune ne suffit pas à définir le profil aromatique.",
         "source": "procafe_history"
-      }
+      },
+      "history": [
+        {
+          "text": "L’IAC développe le Bourbon Amarelo au milieu des années 1940. La documentation brésilienne conserve deux origines possibles, une mutation de Bourbon rouge ou un croisement spontané avec Amarelo de Botucatu.",
+          "source": "procafe_history"
+        }
+      ],
+      "agronomy": [
+        {
+          "label": "Couleur du fruit",
+          "value": "Jaune à maturité",
+          "source": "procafe_history"
+        }
+      ]
     },
     {
       "id": "red-bourbon",
@@ -4614,6 +6246,19 @@
       "note": "Dénomination du matériel Bourbon à fruits rouges dans les programmes brésiliens.",
       "sources": [
         "procafe_history"
+      ],
+      "agronomy": [
+        {
+          "label": "Couleur du fruit",
+          "value": "Rouge à maturité",
+          "source": "procafe_history"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Yellow Bourbon (mutation ou croisement supposé, hypothèse). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "procafe_history"
+        }
       ]
     },
     {
@@ -4664,7 +6309,19 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "reading": [
+        {
+          "text": "La diffusion de 74110 est indiquée pour 1978/79. Le rendement historique en station est de 19.1 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, 74110 est recensé pour une diffusion en 1978/79. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
+          "source": "eth_diversity2017"
+        }
+      ]
     },
     {
       "id": "74112",
@@ -4714,7 +6371,19 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "reading": [
+        {
+          "text": "La diffusion de 74112 est indiquée pour 1978/79. Le rendement historique en station est de 18.1 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, 74112 est recensé pour une diffusion en 1978/79. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
+          "source": "eth_diversity2017"
+        }
+      ]
     },
     {
       "id": "74158",
@@ -4764,7 +6433,19 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "reading": [
+        {
+          "text": "La diffusion de 74158 est indiquée pour 1978/79. Le rendement historique en station est de 19.1 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, 74158 est recensé pour une diffusion en 1978/79. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
+          "source": "eth_diversity2017"
+        }
+      ]
     },
     {
       "id": "sende",
@@ -4788,21 +6469,51 @@
           "value": "2010",
           "source": "eth_disease2015"
         }
+      ],
+      "reading": [
+        {
+          "text": "La diffusion de Sende est indiquée pour 2010. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_disease2015"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, Sende est recensé pour une diffusion en 2010. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
+          "source": "eth_disease2015"
+        }
       ]
     },
     {
       "id": "limu-1",
       "species": "arabica",
       "name": "Limu 1",
-      "kind": "À préciser",
+      "kind": "Sélection éthiopienne",
       "group": "",
-      "country": "",
+      "country": "Éthiopie",
       "alias": "",
-      "status": "index",
-      "note": "Extension d’inventaire ; identité précise, origine et sources à vérifier.",
+      "status": "documenté",
+      "note": "Sélection éthiopienne destinée à la région de Limu et aux environnements comparables, évaluée en essais multilocaux.",
       "sources": [
         "book",
-        "pxl"
+        "pxl",
+        "limu_trial"
+      ],
+      "history": [
+        {
+          "text": "Limu-1 est une sélection destinée aux milieux caféiers de Limu et aux environnements comparables du sud-ouest éthiopien. Des essais de vérification ont été conduits sur quatre sites, avec évaluation de la qualité physique et de la tasse. Limu-1 désigne ici un matériel sélectionné, non tous les cafés commercialisés sous l’origine Limu.",
+          "source": "limu_trial"
+        }
+      ],
+      "cupPotential": {
+        "text": "La sélection est étudiée pour la qualité physique et sensorielle dans les milieux de Limu. Le résultat ne permet pas d’attribuer un arôme à toutes les récoltes.",
+        "source": "limu_trial"
+      },
+      "agronomy": [
+        {
+          "label": "Adaptation",
+          "value": "Limu et milieux comparables du sud-ouest éthiopien",
+          "source": "limu_trial"
+        }
       ]
     },
     {
@@ -4837,6 +6548,22 @@
         {
           "label": "Nématode P. coffeae",
           "value": "Sensible",
+          "source": "w_bp-534"
+        },
+        {
+          "label": "Diffusion",
+          "value": "Très cultivé en Indonésie",
+          "source": "w_bp-534"
+        },
+        {
+          "label": "Conduite",
+          "value": "Agroforesterie possible",
+          "source": "w_bp-534"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère altitude de référence est renseigné pour ce matériel : 400–900 m. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_bp-534"
         }
       ]
@@ -4879,6 +6606,11 @@
           "label": "Mucilage",
           "value": "Moyen",
           "source": "w_bp-936"
+        },
+        {
+          "label": "Adaptation complémentaire",
+          "value": "Milieux variés, optimum humide",
+          "source": "w_bp-936"
         }
       ],
       "collectible": {
@@ -4910,7 +6642,13 @@
       "cupPotential": {
         "text": "Le catalogue consulté documente surtout les performances agronomiques ; aucun profil aromatique spécifique fiable retenu à ce stade.",
         "source": "w_bp-936"
-      }
+      },
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : BP 42 ; Croisement suivi de sélection : SA 164-11. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_bp-936"
+        }
+      ]
     },
     {
       "id": "bp-939",
@@ -4929,6 +6667,17 @@
         {
           "label": "Adaptation",
           "value": "Bonne performance en milieu sec",
+          "source": "w_bp-939"
+        },
+        {
+          "label": "Conduite",
+          "value": "Agroforesterie possible",
+          "source": "w_bp-939"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : BP 42 ; Croisement suivi de sélection : SA 1366. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_bp-939"
         }
       ]
@@ -4988,6 +6737,11 @@
           "label": "Densité indicative",
           "value": "2 000–3 000 plants/ha, multicaulaire",
           "source": "w_brs-1216"
+        },
+        {
+          "label": "Conduite complémentaire",
+          "value": "Architecture adaptée à la récolte mécanisée",
+          "source": "w_brs-1216"
         }
       ],
       "collectible": {
@@ -5035,7 +6789,13 @@
         "context": "Descripteurs des évaluations Embrapa/ABDI repris par WCR, obtenus dans le protocole brésilien de dégustation des Canephora fins.",
         "source": "w_brs-1216",
         "type": "Évaluation du sélectionneur"
-      }
+      },
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement puis sélection clonale : Robusta 1675 ; Croisement puis sélection clonale : Encapa 03. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_brs-1216"
+        }
+      ]
     },
     {
       "id": "brs-2299",
@@ -5065,6 +6825,16 @@
         {
           "label": "Conduite",
           "value": "Bon rendement rapporté en plein soleil",
+          "source": "w_brs-2299"
+        },
+        {
+          "label": "Nématodes",
+          "value": "Tolérance à Meloidogyne sp.",
+          "source": "w_brs-2299"
+        },
+        {
+          "label": "Conduite complémentaire",
+          "value": "Récolte mécanisée",
           "source": "w_brs-2299"
         }
       ],
@@ -5182,6 +6952,22 @@
           "label": "Grains",
           "value": "Grosse taille recherchée",
           "source": "w_brs-2336"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Amazonie occidentale",
+          "source": "w_brs-2336"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_brs-2336"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère grains est renseigné pour ce matériel : Grosse taille recherchée. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_brs-2336"
         }
       ]
     },
@@ -5208,6 +6994,17 @@
         {
           "label": "Densité",
           "value": "Plantation rapprochée possible selon WCR",
+          "source": "w_brs-2357"
+        },
+        {
+          "label": "Renouvellement",
+          "value": "Faible hauteur des tiges permettant une récolte supplémentaire avant renouvellement",
+          "source": "w_brs-2357"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : BRS Ouro Preto (composition clonale). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
           "source": "w_brs-2357"
         }
       ]
@@ -5241,6 +7038,17 @@
           "label": "Tiges",
           "value": "Souples sous le poids des fruits",
           "source": "w_brs-3137"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Sols peu fertiles et conditions sèches",
+          "source": "w_brs-3137"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère sécheresse est renseigné pour ce matériel : Performances intéressantes en milieu sec. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_brs-3137"
         }
       ]
     },
@@ -5267,6 +7075,22 @@
         {
           "label": "Productivité",
           "value": "Montée en production progressive",
+          "source": "w_brs-3193"
+        },
+        {
+          "label": "Branches primaires",
+          "value": "Longues",
+          "source": "w_brs-3193"
+        },
+        {
+          "label": "Pic de production",
+          "value": "2e ou 3e récolte commerciale",
+          "source": "w_brs-3193"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère maturation est renseigné pour ce matériel : Uniforme. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_brs-3193"
         }
       ]
@@ -5295,6 +7119,22 @@
           "label": "Grains",
           "value": "Taille intéressante",
           "source": "w_brs-3210"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Bonne",
+          "source": "w_brs-3210"
+        },
+        {
+          "label": "Stabilité",
+          "value": "Bonne en Amazonie occidentale",
+          "source": "w_brs-3210"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère adaptation est renseigné pour ce matériel : Amazonie occidentale. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_brs-3210"
         }
       ]
     },
@@ -5316,6 +7156,27 @@
         {
           "label": "Compatibilité",
           "value": "Groupe III selon WCR ; associer des clones I et II",
+          "source": "w_brs-3213"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Amazonie occidentale",
+          "source": "w_brs-3213"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Bonne",
+          "source": "w_brs-3213"
+        },
+        {
+          "label": "Grains",
+          "value": "Taille intéressante",
+          "source": "w_brs-3213"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère compatibilité est renseigné pour ce matériel : Groupe III selon WCR ; associer des clones I et II. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_brs-3213"
         }
       ]
@@ -5380,6 +7241,11 @@
           "label": "Mucilage",
           "value": "Élevé",
           "source": "w_brs-3220"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Amazonie occidentale",
+          "source": "w_brs-3220"
         }
       ],
       "controversy": "La table des croisements de la publication de sélection mentionne Emcapa03 × IAC 1675 ; la notice WCR doit être rapprochée du document original avant de dessiner une filiation.",
@@ -5394,7 +7260,13 @@
         "context": "Appréciations de dégustation rapportées par WCR à partir des essais du sélectionneur ; aucun profil aromatique spécifique supplémentaire retenu.",
         "source": "w_brs-3220",
         "type": "Évaluation du sélectionneur"
-      }
+      },
+      "reading": [
+        {
+          "text": "Le caractère compatibilité est renseigné pour ce matériel : Groupe III selon WCR. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_brs-3220"
+        }
+      ]
     },
     {
       "id": "inifap-00-24",
@@ -5408,6 +7280,24 @@
       "note": "Port compact ; adapté à la côte du Chiapas. Parenté directe non établie dans cette notice.",
       "sources": [
         "w_inifap-00-24"
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_inifap-00-24"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Côte du Chiapas, conditions sèches",
+          "source": "w_inifap-00-24"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère port est renseigné pour ce matériel : Compact. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_inifap-00-24"
+        }
       ]
     },
     {
@@ -5422,6 +7312,29 @@
       "note": "Port haut, fruits et feuilles développés. Parenté directe non établie dans cette notice.",
       "sources": [
         "w_inifap-00-28"
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Haut",
+          "source": "w_inifap-00-28"
+        },
+        {
+          "label": "Feuilles et fruits",
+          "value": "Grands et nombreux",
+          "source": "w_inifap-00-28"
+        },
+        {
+          "label": "Productivité",
+          "value": "Très élevée dans le contexte côtier du Chiapas",
+          "source": "w_inifap-00-28"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère port est renseigné pour ce matériel : Haut. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_inifap-00-28"
+        }
       ]
     },
     {
@@ -5436,6 +7349,29 @@
       "note": "Gros fruits ; sensibilité aux foreurs de rameaux. Parenté directe non établie dans cette notice.",
       "sources": [
         "w_inifap-95-9"
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Haut",
+          "source": "w_inifap-95-9"
+        },
+        {
+          "label": "Fruits",
+          "value": "Très gros",
+          "source": "w_inifap-95-9"
+        },
+        {
+          "label": "Foreurs de rameaux",
+          "value": "Sensible",
+          "source": "w_inifap-95-9"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère port est renseigné pour ce matériel : Haut. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_inifap-95-9"
+        }
       ]
     },
     {
@@ -5450,6 +7386,29 @@
       "note": "Introduit en 1997 dans le cadre d’une collaboration INIFAP–Nestlé ; sensibilité aux foreurs et à l’anthracnose. Parenté directe non établie dans cette notice.",
       "sources": [
         "w_inifap-97-14"
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Haut",
+          "source": "w_inifap-97-14"
+        },
+        {
+          "label": "Conduite",
+          "value": "Plus de trois tiges productives possibles",
+          "source": "w_inifap-97-14"
+        },
+        {
+          "label": "Anthracnose et foreurs",
+          "value": "Forte sensibilité",
+          "source": "w_inifap-97-14"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère port est renseigné pour ce matériel : Haut. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_inifap-97-14"
+        }
       ]
     },
     {
@@ -5464,6 +7423,29 @@
       "note": "Port haut ; adaptation aux régions côtières du Chiapas et de Veracruz. Parenté directe non établie dans cette notice.",
       "sources": [
         "w_inifap-97-15"
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Haut",
+          "source": "w_inifap-97-15"
+        },
+        {
+          "label": "Conduite",
+          "value": "Plus de trois tiges productives possibles",
+          "source": "w_inifap-97-15"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Côtes du Chiapas et de Veracruz",
+          "source": "w_inifap-97-15"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère port est renseigné pour ce matériel : Haut. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_inifap-97-15"
+        }
       ]
     },
     {
@@ -5483,6 +7465,17 @@
         {
           "label": "Trachéomycose (CWD)",
           "value": "Résistance rapportée par le programme de sélection",
+          "source": "w_kr-1"
+        },
+        {
+          "label": "Rendement d’essai",
+          "value": "2 800 kg de café vert/ha (essais du sélectionneur, non garanti)",
+          "source": "w_kr-1"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le clone KR1 est diffusé en Ouganda par le programme de sélection NARO-Kituza. Sa résistance à la trachéomycose constitue un critère central de sélection ; les résultats de rendement sont propres à ce clone et aux essais.",
           "source": "w_kr-1"
         }
       ]
@@ -5515,11 +7508,20 @@
           "label": "Calibre",
           "value": "Gros grains recherchés",
           "source": "w_kr-2"
+        },
+        {
+          "label": "Rendement d’essai",
+          "value": "2 600 kg de café vert/ha (essais du sélectionneur, non garanti)",
+          "source": "w_kr-2"
         }
       ],
       "history": [
         {
           "text": "Le programme NaCORI a sélectionné ce clone au terme d’essais portant sur les maladies, le rendement, le calibre et la qualité.",
+          "source": "w_kr-2"
+        },
+        {
+          "text": "Le clone KR2 est diffusé en Ouganda par le programme de sélection NARO-Kituza. Sa résistance à la trachéomycose constitue un critère central de sélection ; les résultats de rendement sont propres à ce clone et aux essais.",
           "source": "w_kr-2"
         }
       ],
@@ -5545,6 +7547,17 @@
         {
           "label": "Trachéomycose (CWD)",
           "value": "Résistance rapportée par le programme de sélection",
+          "source": "w_kr-3"
+        },
+        {
+          "label": "Rendement d’essai",
+          "value": "4 900 kg de café vert/ha (essais du sélectionneur, non garanti)",
+          "source": "w_kr-3"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le clone KR3 est diffusé en Ouganda par le programme de sélection NARO-Kituza. Sa résistance à la trachéomycose constitue un critère central de sélection ; les résultats de rendement sont propres à ce clone et aux essais.",
           "source": "w_kr-3"
         }
       ]
@@ -5577,11 +7590,20 @@
           "label": "Calibre",
           "value": "Gros grains recherchés",
           "source": "w_kr-4"
+        },
+        {
+          "label": "Rendement d’essai",
+          "value": "2 300 kg de café vert/ha (essais du sélectionneur, non garanti)",
+          "source": "w_kr-4"
         }
       ],
       "history": [
         {
           "text": "Le programme NaCORI a sélectionné ce clone au terme d’essais portant sur les maladies, le rendement, le calibre et la qualité.",
+          "source": "w_kr-4"
+        },
+        {
+          "text": "Le clone KR4 est diffusé en Ouganda par le programme de sélection NARO-Kituza. Sa résistance à la trachéomycose constitue un critère central de sélection ; les résultats de rendement sont propres à ce clone et aux essais.",
           "source": "w_kr-4"
         }
       ],
@@ -5608,6 +7630,17 @@
           "label": "Trachéomycose (CWD)",
           "value": "Résistance rapportée par le programme de sélection",
           "source": "w_kr-5"
+        },
+        {
+          "label": "Rendement d’essai",
+          "value": "2 860 kg de café vert/ha (essais du sélectionneur, non garanti)",
+          "source": "w_kr-5"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le clone KR5 est diffusé en Ouganda par le programme de sélection NARO-Kituza. Sa résistance à la trachéomycose constitue un critère central de sélection ; les résultats de rendement sont propres à ce clone et aux essais.",
+          "source": "w_kr-5"
         }
       ]
     },
@@ -5628,6 +7661,17 @@
         {
           "label": "Trachéomycose (CWD)",
           "value": "Résistance rapportée par le programme de sélection",
+          "source": "w_kr-6"
+        },
+        {
+          "label": "Rendement d’essai",
+          "value": "2 650 kg de café vert/ha (essais du sélectionneur, non garanti)",
+          "source": "w_kr-6"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le clone KR6 est diffusé en Ouganda par le programme de sélection NARO-Kituza. Sa résistance à la trachéomycose constitue un critère central de sélection ; les résultats de rendement sont propres à ce clone et aux essais.",
           "source": "w_kr-6"
         }
       ]
@@ -5650,6 +7694,17 @@
           "label": "Trachéomycose (CWD)",
           "value": "Résistance rapportée par le programme de sélection",
           "source": "w_kr-7"
+        },
+        {
+          "label": "Rendement d’essai",
+          "value": "3 000 kg de café vert/ha (essais du sélectionneur, non garanti)",
+          "source": "w_kr-7"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le clone KR7 est diffusé en Ouganda par le programme de sélection NARO-Kituza. Sa résistance à la trachéomycose constitue un critère central de sélection ; les résultats de rendement sont propres à ce clone et aux essais.",
+          "source": "w_kr-7"
         }
       ]
     },
@@ -5671,6 +7726,17 @@
           "label": "Trachéomycose (CWD)",
           "value": "Résistance rapportée par le programme de sélection",
           "source": "w_kr-8"
+        },
+        {
+          "label": "Rendement d’essai",
+          "value": "3 100 kg de café vert/ha (essais du sélectionneur, non garanti)",
+          "source": "w_kr-8"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le clone KR8 est diffusé en Ouganda par le programme de sélection NARO-Kituza. Sa résistance à la trachéomycose constitue un critère central de sélection ; les résultats de rendement sont propres à ce clone et aux essais.",
+          "source": "w_kr-8"
         }
       ]
     },
@@ -5691,6 +7757,17 @@
         {
           "label": "Trachéomycose (CWD)",
           "value": "Résistance rapportée par le programme de sélection",
+          "source": "w_kr-9"
+        },
+        {
+          "label": "Rendement d’essai",
+          "value": "3 900 kg de café vert/ha (essais du sélectionneur, non garanti)",
+          "source": "w_kr-9"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le clone KR9 est diffusé en Ouganda par le programme de sélection NARO-Kituza. Sa résistance à la trachéomycose constitue un critère central de sélection ; les résultats de rendement sont propres à ce clone et aux essais.",
           "source": "w_kr-9"
         }
       ]
@@ -5756,7 +7833,13 @@
       "cupPotential": {
         "text": "La qualité en tasse fait partie des critères de sélection NaCORI. Les essais ougandais montrent une influence du milieu ; aucun bouquet fixe n’est établi ici.",
         "source": "w_kr-10"
-      }
+      },
+      "history": [
+        {
+          "text": "Le clone KR10 est diffusé en Ouganda par le programme de sélection NARO-Kituza. Sa résistance à la trachéomycose constitue un critère central de sélection ; les résultats de rendement sont propres à ce clone et aux essais.",
+          "source": "w_kr-10"
+        }
+      ]
     },
     {
       "id": "roubi-1",
@@ -5771,7 +7854,24 @@
       "sources": [
         "w_roubi-1"
       ],
-      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer."
+      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer.",
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_roubi-1"
+        }
+      ],
+      "cupPotential": {
+        "text": "Potentiel qualitatif élevé selon WCR. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_roubi-1"
+      },
+      "reading": [
+        {
+          "text": "Le caractère productivité potentielle est renseigné pour ce matériel : Élevée. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_roubi-1"
+        }
+      ]
     },
     {
       "id": "roubi-2",
@@ -5779,14 +7879,46 @@
       "name": "Roubi 2",
       "kind": "Sélection clonale",
       "group": "",
-      "country": "",
+      "country": "Mexique et Philippines · diffusion",
       "alias": "",
       "status": "documenté",
       "note": "Clone de la série Roubi ; ascendance non établie dans cette notice.",
       "sources": [
         "w_roubi-2"
       ],
-      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer."
+      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer.",
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Moyenne à élevée",
+          "source": "w_roubi-2"
+        },
+        {
+          "label": "Grains",
+          "value": "Crible supérieur à 17",
+          "source": "w_roubi-2"
+        },
+        {
+          "label": "Diffusion",
+          "value": "Mexique, Philippines",
+          "source": "w_roubi-2"
+        },
+        {
+          "label": "Rouille",
+          "value": "Forte résistance rapportée",
+          "source": "w_roubi-2"
+        }
+      ],
+      "cupPotential": {
+        "text": "Potentiel qualitatif élevé selon WCR. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_roubi-2"
+      },
+      "reading": [
+        {
+          "text": "Le caractère productivité potentielle est renseigné pour ce matériel : Moyenne à élevée. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_roubi-2"
+        }
+      ]
     },
     {
       "id": "roubi-4",
@@ -5806,6 +7938,17 @@
         {
           "label": "Grains",
           "value": "Gros selon le catalogue",
+          "source": "w_roubi-4"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_roubi-4"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère grains est renseigné pour ce matériel : Gros selon le catalogue. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_roubi-4"
         }
       ]
@@ -5829,6 +7972,17 @@
           "label": "Grains",
           "value": "Gros selon le catalogue",
           "source": "w_roubi-5"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_roubi-5"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère grains est renseigné pour ce matériel : Gros selon le catalogue. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_roubi-5"
         }
       ]
     },
@@ -5845,7 +7999,24 @@
       "sources": [
         "w_roubi-6"
       ],
-      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer."
+      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer.",
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_roubi-6"
+        }
+      ],
+      "cupPotential": {
+        "text": "Potentiel qualitatif élevé selon WCR. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_roubi-6"
+      },
+      "reading": [
+        {
+          "text": "Le caractère productivité potentielle est renseigné pour ce matériel : Élevée. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_roubi-6"
+        }
+      ]
     },
     {
       "id": "roubi-7",
@@ -5860,7 +8031,24 @@
       "sources": [
         "w_roubi-7"
       ],
-      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer."
+      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer.",
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_roubi-7"
+        }
+      ],
+      "cupPotential": {
+        "text": "Très bon potentiel selon WCR. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_roubi-7"
+      },
+      "reading": [
+        {
+          "text": "Le caractère productivité potentielle est renseigné pour ce matériel : Élevée. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_roubi-7"
+        }
+      ]
     },
     {
       "id": "roubi-8",
@@ -5875,7 +8063,24 @@
       "sources": [
         "w_roubi-8"
       ],
-      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer."
+      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer.",
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_roubi-8"
+        }
+      ],
+      "cupPotential": {
+        "text": "Potentiel qualitatif élevé selon WCR. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_roubi-8"
+      },
+      "reading": [
+        {
+          "text": "Le caractère productivité potentielle est renseigné pour ce matériel : Élevée. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_roubi-8"
+        }
+      ]
     },
     {
       "id": "roubi-9",
@@ -5890,7 +8095,24 @@
       "sources": [
         "w_roubi-9"
       ],
-      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer."
+      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer.",
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_roubi-9"
+        }
+      ],
+      "cupPotential": {
+        "text": "Potentiel qualitatif élevé selon WCR. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_roubi-9"
+      },
+      "reading": [
+        {
+          "text": "Le caractère productivité potentielle est renseigné pour ce matériel : Élevée. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_roubi-9"
+        }
+      ]
     },
     {
       "id": "roubi-10",
@@ -5905,7 +8127,24 @@
       "sources": [
         "w_roubi-10"
       ],
-      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer."
+      "controversy": "Le manuscrit attribue la série à la Côte d’Ivoire ; le lieu de sélection et l’origine génétique de chaque clone restent à confirmer.",
+      "agronomy": [
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_roubi-10"
+        }
+      ],
+      "cupPotential": {
+        "text": "Potentiel qualitatif élevé selon WCR. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_roubi-10"
+      },
+      "reading": [
+        {
+          "text": "Le caractère productivité potentielle est renseigné pour ce matériel : Élevée. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_roubi-10"
+        }
+      ]
     },
     {
       "id": "sa-237",
@@ -5932,6 +8171,12 @@
           "value": "Sensible",
           "source": "w_sa-237"
         }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère adaptation est renseigné pour ce matériel : Agroforesterie en climat sec. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_sa-237"
+        }
       ]
     },
     {
@@ -5947,6 +8192,24 @@
       "sources": [
         "w_sln-1-r",
         "rdC"
+      ],
+      "agronomy": [
+        {
+          "label": "Vigueur",
+          "value": "Forte",
+          "source": "w_sln-1-r"
+        },
+        {
+          "label": "Port",
+          "value": "Arbre de taille moyenne à grande",
+          "source": "w_sln-1-r"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Composition clonale : S.270 ; Composition clonale : S.274. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_sln-1-r"
+        }
       ]
     },
     {
@@ -5962,6 +8225,29 @@
       "sources": [
         "w_sln-2-r",
         "rdC"
+      ],
+      "agronomy": [
+        {
+          "label": "Vigueur",
+          "value": "Forte",
+          "source": "w_sln-2-r"
+        },
+        {
+          "label": "Port",
+          "value": "Arbre de taille moyenne à grande",
+          "source": "w_sln-2-r"
+        },
+        {
+          "label": "Grains",
+          "value": "Gros",
+          "source": "w_sln-2-r"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Clones parentaux : BR 9 ; Clones parentaux : BR 10 ; Clones parentaux : BR 11. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_sln-2-r"
+        }
       ]
     },
     {
@@ -5977,6 +8263,29 @@
       "sources": [
         "w_sln-3-r",
         "rdC"
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_sln-3-r"
+        },
+        {
+          "label": "Densité",
+          "value": "Plantation rapprochée possible",
+          "source": "w_sln-3-r"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Bonne",
+          "source": "w_sln-3-r"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère port est renseigné pour ce matériel : Compact. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_sln-3-r"
+        }
       ]
     },
     {
@@ -5990,7 +8299,8 @@
       "status": "documenté",
       "note": "Arbre mère issu d’une exploitation du Đắk Lắk, sélection WASI.",
       "sources": [
-        "w_tr11"
+        "w_tr11",
+        "w_trs1"
       ],
       "agronomy": [
         {
@@ -6001,6 +8311,11 @@
         {
           "label": "Productivité",
           "value": "Élevée",
+          "source": "w_tr11"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Très élevée",
           "source": "w_tr11"
         }
       ],
@@ -6018,7 +8333,17 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "cupPotential": {
+        "text": "Potentiel qualitatif élevé selon WCR. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_tr11"
+      },
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : TRS1 (clones parentaux). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_trs1"
+        }
+      ]
     },
     {
       "id": "tr4",
@@ -6031,7 +8356,8 @@
       "status": "documenté",
       "note": "Sélection issue d’un arbre de ferme du Đắk Lắk, évaluée par WASI.",
       "sources": [
-        "w_tr4"
+        "w_tr4",
+        "w_trs1"
       ],
       "agronomy": [
         {
@@ -6064,7 +8390,13 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : TRS1 (clones parentaux). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_trs1"
+        }
+      ]
     },
     {
       "id": "tr9",
@@ -6077,7 +8409,8 @@
       "status": "documenté",
       "note": "Arbre mère repéré au Đắk Lắk ; sélection vietnamienne.",
       "sources": [
-        "w_tr9"
+        "w_tr9",
+        "w_trs1"
       ],
       "agronomy": [
         {
@@ -6093,6 +8426,11 @@
         {
           "label": "Rendement d’essai",
           "value": "5 000–6 000 kg de café vert/ha",
+          "source": "w_tr9"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Très élevée",
           "source": "w_tr9"
         }
       ],
@@ -6114,7 +8452,13 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : TRS1 (clones parentaux). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_trs1"
+        }
+      ]
     },
     {
       "id": "trs1",
@@ -6143,6 +8487,16 @@
         {
           "label": "Rendement d’essai",
           "value": "4 000–5 000 kg de café vert/ha",
+          "source": "w_trs1"
+        },
+        {
+          "label": "Adaptation",
+          "value": "Milieux variés",
+          "source": "w_trs1"
+        },
+        {
+          "label": "Nutrition",
+          "value": "Intrants moyens",
           "source": "w_trs1"
         }
       ],
@@ -6175,7 +8529,13 @@
       "cupPotential": {
         "text": "Le catalogue consulté documente surtout les performances agronomiques ; aucun profil aromatique spécifique fiable retenu à ce stade.",
         "source": "w_trs1"
-      }
+      },
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Clones parentaux : TR4 ; Clones parentaux : TR9 ; Clones parentaux : TR11 ; Clones parentaux : TR12. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_trs1"
+        }
+      ]
     },
     {
       "id": "xanh-lun",
@@ -6205,6 +8565,11 @@
           "label": "Sécheresse",
           "value": "Tolérance relative",
           "source": "w_xanh-lun"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Très élevée",
+          "source": "w_xanh-lun"
         }
       ],
       "collectible": {
@@ -6222,7 +8587,17 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "cupPotential": {
+        "text": "Potentiel qualitatif élevé selon WCR. Cette appréciation ne définit pas un profil aromatique constant.",
+        "source": "w_xanh-lun"
+      },
+      "reading": [
+        {
+          "text": "Le caractère port est renseigné pour ce matériel : Compact. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_xanh-lun"
+        }
+      ]
     },
     {
       "id": "perdenia",
@@ -6236,6 +8611,29 @@
       "note": "Ancienne sélection Robusta, dite Old Robusta. Port étalé et petits grains ; parenté à consolider.",
       "sources": [
         "w_perdenia"
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Étalé, arbre de taille moyenne à grande",
+          "source": "w_perdenia"
+        },
+        {
+          "label": "Grains",
+          "value": "Petits",
+          "source": "w_perdenia"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_perdenia"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère port est renseigné pour ce matériel : Étalé, arbre de taille moyenne à grande. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_perdenia"
+        }
       ]
     },
     {
@@ -6250,6 +8648,12 @@
       "note": "Parent nommé par Embrapa dans le catalogue WCR.",
       "sources": [
         "w_brs-2314"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : BRS 2314 (croisement puis sélection clonale). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_brs-2314"
+        }
       ]
     },
     {
@@ -6265,6 +8669,16 @@
       "sources": [
         "w_brs-2314",
         "w_brs-1216"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : BRS 2314 (croisement puis sélection clonale). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_brs-2314"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : BRS 1216 (croisement puis sélection clonale). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_brs-1216"
+        }
       ]
     },
     {
@@ -6279,6 +8693,12 @@
       "note": "Clone parental cité pour TRS1.",
       "sources": [
         "w_trs1"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : TRS1 (clones parentaux). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_trs1"
+        }
       ]
     },
     {
@@ -6294,7 +8714,25 @@
       "sources": [
         "w_nemaya"
       ],
-      "controversy": "Classement ou filiation à corriger dans le manuscrit ; voir les sources de la fiche."
+      "controversy": "Classement ou filiation à corriger dans le manuscrit ; voir les sources de la fiche.",
+      "agronomy": [
+        {
+          "label": "Usage",
+          "value": "Porte-greffe pour Arabica",
+          "source": "w_nemaya"
+        },
+        {
+          "label": "Nématodes",
+          "value": "Forte résistance rapportée",
+          "source": "w_nemaya"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement : T3561 ; Croisement : T3751. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_nemaya"
+        }
+      ]
     },
     {
       "id": "t3561",
@@ -6308,6 +8746,12 @@
       "note": "Parent nommé dans la fiche Nemaya.",
       "sources": [
         "w_nemaya"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Nemaya (croisement). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_nemaya"
+        }
       ]
     },
     {
@@ -6322,6 +8766,12 @@
       "note": "Parent nommé dans la fiche Nemaya.",
       "sources": [
         "w_nemaya"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Nemaya (croisement). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_nemaya"
+        }
       ]
     },
     {
@@ -6336,6 +8786,12 @@
       "note": "Matériel traditionnel de Guinée cité par RD2.",
       "sources": [
         "rdC"
+      ],
+      "reading": [
+        {
+          "text": "La documentation disponible identifie Gamé comme landrace historique. Les sources actuelles ne permettent pas de développer son historique ou de préciser des performances propres au matériel.",
+          "source": "rdC"
+        }
       ]
     },
     {
@@ -6350,6 +8806,12 @@
       "note": "Matériel traditionnel de Guinée cité par RD2.",
       "sources": [
         "rdC"
+      ],
+      "reading": [
+        {
+          "text": "La documentation disponible identifie Maclaudii comme landrace historique. Les sources actuelles ne permettent pas de développer son historique ou de préciser des performances propres au matériel.",
+          "source": "rdC"
+        }
       ]
     },
     {
@@ -6408,7 +8870,13 @@
       "cupPotential": {
         "text": "Une étude de 2019 sur les clones de Vitória et Robustão Capixaba rapporte une qualité premium en moyenne dans ses conditions d’essai, sans profil unique du cultivar polyclonal.",
         "source": "vitoria_quality"
-      }
+      },
+      "history": [
+        {
+          "text": "Le matériel a été retenu après des évaluations sur huit récoltes sans irrigation. Les treize clones sont associés pour former le cultivar Vitória, dont les performances de terrain doivent être interprétées à l’échelle de l’association clonale.",
+          "source": "incaper_tech"
+        }
+      ]
     },
     {
       "id": "emcapa-8141",
@@ -6437,6 +8905,12 @@
         {
           "label": "Maturation",
           "value": "Échelonnée",
+          "source": "incaper_tech"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère composition est renseigné pour ce matériel : 10 clones. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "incaper_tech"
         }
       ]
@@ -6480,7 +8954,13 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "history": [
+        {
+          "text": "Robusta Tropical est diffusé en 2000. Contrairement aux cultivars commercialisés sous forme de mélanges de clones, il repose sur la multiplication sexuée d’un ensemble de parents choisis. Les plantes obtenues ne constituent donc pas une copie génétique unique.",
+          "source": "incaper_tech"
+        }
+      ]
     },
     {
       "id": "diamante-es8112",
@@ -6494,7 +8974,8 @@
       "note": "Cultivar Conilon à maturité précoce, avec clones compatibles.",
       "sources": [
         "incaper_tech",
-        "incaper_clonal_2019"
+        "incaper_clonal_2019",
+        "incaper_2015_three"
       ],
       "agronomy": [
         {
@@ -6511,6 +8992,11 @@
           "label": "Rouille",
           "value": "Résistance modérée",
           "source": "incaper_tech"
+        },
+        {
+          "label": "Calendrier de maturité",
+          "value": "Mois de mai dans les conditions de référence de l’Espírito Santo",
+          "source": "incaper_2015_three"
         }
       ],
       "collectible": {
@@ -6527,6 +9013,16 @@
           "enabled": false,
           "preview": true
         }
+      },
+      "history": [
+        {
+          "text": "Incaper a regroupé 27 clones sélectionnés au terme d’essais dans plusieurs régions de l’Espírito Santo en trois cultivars, selon leur calendrier de maturation. Diamante ES8112 appartient à la série diffusée en 2013.",
+          "source": "incaper_2015_three"
+        }
+      ],
+      "cupPotential": {
+        "text": "La qualité de boisson figurait parmi les critères de choix des clones du programme. Elle varie entre composants, récoltes et transformations.",
+        "source": "incaper_2015_three"
       }
     },
     {
@@ -6574,7 +9070,13 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "reading": [
+        {
+          "text": "Le caractère composition est renseigné pour ce matériel : 12 clones. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "incaper_tech"
+        }
+      ]
     },
     {
       "id": "caturra-chiroso",
@@ -6595,6 +9097,19 @@
       "controversy": "Identité dépendante du matériel échantillonné.",
       "related": [
         "chiroso"
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Bas pour les matériels décrits",
+          "source": "chiro2024"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère port est renseigné pour ce matériel : Bas pour les matériels décrits. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "chiro2024"
+        }
       ]
     },
     {
@@ -6614,6 +9129,19 @@
       "controversy": "Identité dépendante du matériel échantillonné.",
       "related": [
         "chiroso"
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Haut pour les matériels décrits",
+          "source": "chiro2024"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère port est renseigné pour ce matériel : Haut pour les matériels décrits. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "chiro2024"
+        }
       ]
     },
     {
@@ -6633,6 +9161,19 @@
       "controversy": "Identité dépendante du matériel échantillonné.",
       "related": [
         "chiroso"
+      ],
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Bas dans les échantillons de l’étude",
+          "source": "chiro2024"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère port est renseigné pour ce matériel : Bas dans les échantillons de l’étude. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "chiro2024"
+        }
       ]
     },
     {
@@ -6656,6 +9197,12 @@
           "text": "Les auteurs envisagent un mélange ou une erreur d’étiquetage au cours de la circulation du matériel.",
           "source": "mont2021"
         }
+      ],
+      "reading": [
+        {
+          "text": "La documentation disponible identifie SL06 comme sélection historique. Le repère géographique de la fiche est Kenya. Les sources actuelles ne permettent pas de développer son historique ou de préciser des performances propres au matériel.",
+          "source": "mont2021"
+        }
       ]
     },
     {
@@ -6671,6 +9218,16 @@
       "sources": [
         "w_bp-936",
         "w_bp-939"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : BP 936 (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_bp-936"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : BP 939 (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_bp-939"
+        }
       ]
     },
     {
@@ -6685,6 +9242,12 @@
       "note": "Parent cité dans le pedigree de sélection ICCRI. Caractéristiques propres et ascendance à préciser.",
       "sources": [
         "w_bp-936"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : BP 936 (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_bp-936"
+        }
       ]
     },
     {
@@ -6699,6 +9262,12 @@
       "note": "Parent cité dans le pedigree de sélection ICCRI. Caractéristiques propres et ascendance à préciser.",
       "sources": [
         "w_bp-939"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : BP 939 (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_bp-939"
+        }
       ]
     },
     {
@@ -6713,6 +9282,12 @@
       "note": "Génotype parental du BRS 1216 ; identité fine à documenter.",
       "sources": [
         "w_brs-1216"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : BRS 1216 (croisement puis sélection clonale). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_brs-1216"
+        }
       ]
     },
     {
@@ -6744,7 +9319,13 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "history": [
+        {
+          "text": "Ce cultivar polyclonal appartient au programme de sélection de Canephora en Rondônia. Il associe plusieurs clones sélectionnés et multipliés végétativement, dont les caractères doivent être examinés séparément. La compatibilité pollinique des composants est une donnée essentielle en plantation.",
+          "source": "amazonian_2020"
+        }
+      ]
     },
     {
       "id": "s-270",
@@ -6758,6 +9339,12 @@
       "note": "Génotype constitutif cité par WCR ; filiation individuelle à compléter.",
       "sources": [
         "w_sln-1-r"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Sln.1R (composition clonale). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_sln-1-r"
+        }
       ]
     },
     {
@@ -6771,7 +9358,18 @@
       "status": "documenté",
       "note": "Génotype constitutif cité par WCR ; filiation individuelle à compléter.",
       "sources": [
-        "w_sln-1-r"
+        "w_sln-1-r",
+        "w_rab-c15"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Sln.1R (composition clonale). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_sln-1-r"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Kent × S.274 (croisement interspécifique). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_rab-c15"
+        }
       ]
     },
     {
@@ -6786,6 +9384,12 @@
       "note": "Génotype constitutif cité par WCR ; filiation individuelle à compléter.",
       "sources": [
         "w_sln-2-r"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Sln.2R (clones parentaux). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_sln-2-r"
+        }
       ]
     },
     {
@@ -6800,6 +9404,12 @@
       "note": "Génotype constitutif cité par WCR ; filiation individuelle à compléter.",
       "sources": [
         "w_sln-2-r"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Sln.2R (clones parentaux). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_sln-2-r"
+        }
       ]
     },
     {
@@ -6814,6 +9424,12 @@
       "note": "Génotype constitutif cité par WCR ; filiation individuelle à compléter.",
       "sources": [
         "w_sln-2-r"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Sln.2R (clones parentaux). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_sln-2-r"
+        }
       ]
     },
     {
@@ -6828,7 +9444,8 @@
       "note": "Cultivar à maturation intermédiaire.",
       "sources": [
         "incaper_tech",
-        "incaper_clonal_2019"
+        "incaper_clonal_2019",
+        "incaper_2015_three"
       ],
       "agronomy": [
         {
@@ -6840,6 +9457,11 @@
           "label": "Maturité",
           "value": "Intermédiaire",
           "source": "incaper_tech"
+        },
+        {
+          "label": "Calendrier de maturité",
+          "value": "Mois de juin dans les conditions de référence de l’Espírito Santo",
+          "source": "incaper_2015_three"
         }
       ],
       "collectible": {
@@ -6856,6 +9478,16 @@
           "enabled": false,
           "preview": true
         }
+      },
+      "history": [
+        {
+          "text": "Incaper a regroupé 27 clones sélectionnés au terme d’essais dans plusieurs régions de l’Espírito Santo en trois cultivars, selon leur calendrier de maturation. Jequitibá ES8122 appartient à la série diffusée en 2013.",
+          "source": "incaper_2015_three"
+        }
+      ],
+      "cupPotential": {
+        "text": "La qualité de boisson figurait parmi les critères de choix des clones du programme. Elle varie entre composants, récoltes et transformations.",
+        "source": "incaper_2015_three"
       }
     },
     {
@@ -6870,7 +9502,8 @@
       "note": "Cultivar à maturation tardive.",
       "sources": [
         "incaper_tech",
-        "incaper_clonal_2019"
+        "incaper_clonal_2019",
+        "incaper_2015_three"
       ],
       "agronomy": [
         {
@@ -6882,6 +9515,11 @@
           "label": "Maturité",
           "value": "Tardive",
           "source": "incaper_tech"
+        },
+        {
+          "label": "Calendrier de maturité",
+          "value": "Mois de juillet dans les conditions de référence de l’Espírito Santo",
+          "source": "incaper_2015_three"
         }
       ],
       "collectible": {
@@ -6898,6 +9536,16 @@
           "enabled": false,
           "preview": true
         }
+      },
+      "history": [
+        {
+          "text": "Incaper a regroupé 27 clones sélectionnés au terme d’essais dans plusieurs régions de l’Espírito Santo en trois cultivars, selon leur calendrier de maturation. Centenária ES8132 appartient à la série diffusée en 2013.",
+          "source": "incaper_2015_three"
+        }
+      ],
+      "cupPotential": {
+        "text": "La qualité de boisson figurait parmi les critères de choix des clones du programme. Elle varie entre composants, récoltes et transformations.",
+        "source": "incaper_2015_three"
       }
     },
     {
@@ -6922,6 +9570,12 @@
         {
           "label": "Maturité",
           "value": "Précoce",
+          "source": "incaper_tech"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère composition est renseigné pour ce matériel : 9 clones. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "incaper_tech"
         }
       ]
@@ -6950,6 +9604,12 @@
           "value": "Intermédiaire",
           "source": "incaper_tech"
         }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère composition est renseigné pour ce matériel : 14 clones. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "incaper_tech"
+        }
       ]
     },
     {
@@ -6974,6 +9634,12 @@
         {
           "label": "Maturité",
           "value": "Tardive",
+          "source": "incaper_tech"
+        }
+      ],
+      "reading": [
+        {
+          "text": "Le caractère composition est renseigné pour ce matériel : 9 clones. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "incaper_tech"
         }
       ]
@@ -7007,6 +9673,12 @@
           "value": "Résistance modérée",
           "source": "incaper_tech"
         }
+      ],
+      "history": [
+        {
+          "text": "Cette population de sélection est obtenue par recombinaison libre dans une parcelle isolée. La base parentale associe 56 descendances supérieures et conserve une diversité entre individus, à la différence d’un cultivar monoclonal.",
+          "source": "incaper_tech"
+        }
       ]
     },
     {
@@ -7015,12 +9687,18 @@
       "species": "arabica",
       "kind": "Accession de sélection",
       "group": "",
-      "country": "",
+      "country": "Brésil · programme UFV",
       "alias": "",
       "status": "documenté",
       "note": "Matériel parental nommé dans un pedigree ; caractéristiques individuelles à préciser.",
       "sources": [
         "w_catigua-mg2"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Catiguá MG2 (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_catigua-mg2"
+        }
       ]
     },
     {
@@ -7029,12 +9707,22 @@
       "species": "arabica",
       "kind": "Accession de sélection",
       "group": "",
-      "country": "",
+      "country": "Brésil · programme IAC",
       "alias": "",
       "status": "documenté",
       "note": "Matériel parental nommé dans un pedigree ; caractéristiques individuelles à préciser.",
       "sources": [
         "w_catigua-mg2"
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Appartenance à la famille de sélection : Catuaí (schématique). Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_catigua-mg2"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Catiguá MG2 (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_catigua-mg2"
+        }
       ]
     },
     {
@@ -7043,12 +9731,18 @@
       "species": "arabica",
       "kind": "Accession de sélection",
       "group": "",
-      "country": "",
+      "country": "Brésil · programme UFV",
       "alias": "",
       "status": "documenté",
       "note": "Matériel parental nommé dans un pedigree ; caractéristiques individuelles à préciser.",
       "sources": [
         "w_paraiso"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Paraiso (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_paraiso"
+        }
       ]
     },
     {
@@ -7057,12 +9751,22 @@
       "species": "arabica",
       "kind": "Accession de sélection",
       "group": "",
-      "country": "",
+      "country": "Brésil · programme IAC",
       "alias": "",
       "status": "documenté",
       "note": "Matériel parental nommé dans un pedigree ; caractéristiques individuelles à préciser.",
       "sources": [
         "w_paraiso"
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Appartenance à la famille de sélection : Catuaí (schématique). Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_paraiso"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Paraiso (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_paraiso"
+        }
       ]
     },
     {
@@ -7078,6 +9782,20 @@
       "sources": [
         "w_sln-6",
         "w_rab-c15"
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement interspécifique : Kent. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_sln-6"
+        },
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement interspécifique : S.274. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_rab-c15"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Sln.6 (rétrocroisement). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_rab-c15"
+        }
       ]
     },
     {
@@ -7092,6 +9810,12 @@
       "note": "Matériel issu d’une hybridation naturelle entre Arabica et Canephora selon WCR.",
       "sources": [
         "w_sln-5b"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Sln.5B (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_sln-5b"
+        }
       ]
     },
     {
@@ -7106,6 +9830,12 @@
       "note": "Lignée Arabica portant une introgression Liberica selon WCR.",
       "sources": [
         "w_sln-5b"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Sln.5B (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_sln-5b"
+        }
       ]
     },
     {
@@ -7121,6 +9851,16 @@
       "sources": [
         "w_evaluna",
         "w_nayarita"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Evaluna (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_evaluna"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Nayarita (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_nayarita"
+        }
       ]
     },
     {
@@ -7129,12 +9869,18 @@
       "species": "arabica",
       "kind": "Accession parentale",
       "group": "",
-      "country": "",
+      "country": "Éthiopie · collection CATIE",
       "alias": "",
       "status": "documenté",
       "note": "Accession éthiopienne CATIE, parent d’Evaluna.",
       "sources": [
         "w_evaluna"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Evaluna (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_evaluna"
+        }
       ]
     },
     {
@@ -7143,12 +9889,23 @@
       "species": "arabica",
       "kind": "Accession parentale",
       "group": "",
-      "country": "",
+      "country": "Éthiopie · collection CATIE",
       "alias": "",
       "status": "documenté",
       "note": "Accession éthiopienne de collection, parent de Nayarita.",
       "sources": [
-        "w_nayarita"
+        "w_nayarita",
+        "w_ec15"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Nayarita (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_nayarita"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : EC15 MundoMex (parent identifié (pedigree incomplet)). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_ec15"
+        }
       ]
     },
     {
@@ -7163,6 +9920,16 @@
       "note": "Matériel dérivé du programme Icatu, parent d’IPR 103 selon WCR.",
       "sources": [
         "w_ipr-103"
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Dérivé de famille : Icatu (schématique). Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_ipr-103"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : IPR 103 (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_ipr-103"
+        }
       ]
     },
     {
@@ -7177,6 +9944,16 @@
       "note": "Accession Catuaí rouge parent d’IPR 103.",
       "sources": [
         "w_ipr-103"
+      ],
+      "reading": [
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Appartenance à la famille de sélection : Catuaí (schématique). Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_ipr-103"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : IPR 103 (croisement puis sélection). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_ipr-103"
+        }
       ]
     },
     {
@@ -7191,6 +9968,12 @@
       "note": "Matériel jaune dérivé de Typica dans le récit de Procafé.",
       "sources": [
         "procafe_history"
+      ],
+      "reading": [
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Yellow Bourbon (croisement supposé (scénario alternatif), hypothèse). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "procafe_history"
+        }
       ]
     },
     {
@@ -7209,6 +9992,10 @@
       "history": [
         {
           "text": "Programme mexicain contemporain des sélections compactes brésiliennes ; les parents sont décrits dans l’historique de Catuaí du catalogue WCR.",
+          "source": "w_catuai"
+        },
+        {
+          "text": "Le programme mexicain a utilisé le croisement Mundo Novo × Caturra jaune en 1960–1961. Il exploite ainsi deux ressources déjà centrales dans l’amélioration des cafés brésiliens, mais le matériel Garnica relève d’une sélection distincte.",
           "source": "w_catuai"
         }
       ],
@@ -7239,7 +10026,8 @@
       "status": "index",
       "note": "Matériel de type Typica cité dans le chapitre 1 de Tasse imparfaite. Le nom Kona désigne aussi une provenance géographique ; identité individuelle et historique à recouper.",
       "sources": [
-        "book"
+        "book",
+        "kona_history"
       ],
       "collectible": {
         "number": "072",
@@ -7255,7 +10043,13 @@
           "enabled": false,
           "preview": true
         }
-      }
+      },
+      "history": [
+        {
+          "text": "Le café est introduit dans le district de Kona en 1828. En 1892, Herman Widemann apporte un matériel guatémaltèque, diffusé pour ses avantages agricoles et désigné Kona Typica vers 1900. L’appellation géographique Kona ne permet pas, à elle seule, de connaître le cultivar.",
+          "source": "kona_history"
+        }
+      ]
     },
     {
       "id": "741",
@@ -7286,6 +10080,18 @@
         {
           "label": "Rendement en exploitation (essai historique)",
           "value": "6–7 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "reading": [
+        {
+          "text": "La diffusion de 741 est indiquée pour 1977/78. Le rendement historique en station est de 12.2 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, 741 est recensé pour une diffusion en 1977/78. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_diversity2017"
         }
       ]
@@ -7321,6 +10127,18 @@
           "value": "8–9 q/ha de café marchand",
           "source": "eth_diversity2017"
         }
+      ],
+      "reading": [
+        {
+          "text": "La diffusion de 744 est indiquée pour 1979/80. Le rendement historique en station est de 16.6 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, 744 est recensé pour une diffusion en 1979/80. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
+          "source": "eth_diversity2017"
+        }
       ]
     },
     {
@@ -7352,6 +10170,18 @@
         {
           "label": "Rendement en exploitation (essai historique)",
           "value": "8–9 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "reading": [
+        {
+          "text": "La diffusion de 7440 est indiquée pour 1979/80. Le rendement historique en station est de 16.2 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, 7440 est recensé pour une diffusion en 1979/80. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_diversity2017"
         }
       ]
@@ -7389,7 +10219,19 @@
         }
       ],
       "controversy": "Divergence d’une campagne de diffusion entre deux publications consultées.",
-      "unknown": "Date exacte de diffusion à confirmer auprès du registre EIAR."
+      "unknown": "Date exacte de diffusion à confirmer auprès du registre EIAR.",
+      "reading": [
+        {
+          "text": "La diffusion de 7454 est indiquée pour 1980/81. Le rendement historique en station est de 18.3 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, 7454 est recensé pour une diffusion en 1980/81. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
+          "source": "eth_diversity2017"
+        }
+      ]
     },
     {
       "id": "7487",
@@ -7420,6 +10262,18 @@
         {
           "label": "Rendement en exploitation (essai historique)",
           "value": "9–10 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "reading": [
+        {
+          "text": "La diffusion de 7487 est indiquée pour 1980/81. Le rendement historique en station est de 23.8 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, 7487 est recensé pour une diffusion en 1980/81. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_diversity2017"
         }
       ]
@@ -7453,6 +10307,18 @@
         {
           "label": "Rendement en exploitation (essai historique)",
           "value": "9–10 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "reading": [
+        {
+          "text": "La diffusion de 74140 est indiquée pour 1978/79. Le rendement historique en station est de 19.7 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, 74140 est recensé pour une diffusion en 1978/79. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_diversity2017"
         }
       ]
@@ -7490,7 +10356,19 @@
         }
       ],
       "controversy": "Divergence d’une campagne de diffusion entre deux publications consultées.",
-      "unknown": "Date exacte de diffusion à confirmer auprès du registre EIAR."
+      "unknown": "Date exacte de diffusion à confirmer auprès du registre EIAR.",
+      "reading": [
+        {
+          "text": "La diffusion de 74148 est indiquée pour 1979/80. Le rendement historique en station est de 18 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, 74148 est recensé pour une diffusion en 1979/80. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
+          "source": "eth_diversity2017"
+        }
+      ]
     },
     {
       "id": "74165",
@@ -7521,6 +10399,18 @@
         {
           "label": "Rendement en exploitation (essai historique)",
           "value": "8–9 q/ha de café marchand",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "reading": [
+        {
+          "text": "La diffusion de 74165 est indiquée pour 1978/79. Le rendement historique en station est de 17.3 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, 74165 est recensé pour une diffusion en 1978/79. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_diversity2017"
         }
       ]
@@ -7556,6 +10446,18 @@
           "value": "7–8 q/ha de café marchand",
           "source": "eth_diversity2017"
         }
+      ],
+      "reading": [
+        {
+          "text": "La diffusion de 754 est indiquée pour 1980/81. Le rendement historique en station est de 14.8 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, 754 est recensé pour une diffusion en 1980/81. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
+          "source": "eth_diversity2017"
+        }
       ]
     },
     {
@@ -7589,6 +10491,18 @@
           "value": "8–9 q/ha de café marchand",
           "source": "eth_diversity2017"
         }
+      ],
+      "reading": [
+        {
+          "text": "La diffusion de 75227 est indiquée pour 1980/81. Le rendement historique en station est de 17.9 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_diversity2017"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, 75227 est recensé pour une diffusion en 1980/81. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
+          "source": "eth_diversity2017"
+        }
       ]
     },
     {
@@ -7604,6 +10518,16 @@
       "sources": [
         "eth_breeding2021",
         "eth_disease2015"
+      ],
+      "reading": [
+        {
+          "text": "Le matériel Dessu appartient au programme éthiopien de sélection. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_breeding2021"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Ababuna (croisement) ; Melko CH2 (croisement). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "eth_breeding2021"
+        }
       ]
     },
     {
@@ -7618,6 +10542,16 @@
       "note": "Parent du Melko CH2 cité par la revue de 2021 ; identité et caractéristiques individuelles à préciser.",
       "sources": [
         "eth_breeding2021"
+      ],
+      "reading": [
+        {
+          "text": "Le matériel 7395 appartient au programme éthiopien de sélection. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_breeding2021"
+        },
+        {
+          "text": "Utilisation ou rattachement documenté dans l’atlas : Melko CH2 (croisement). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "eth_breeding2021"
+        }
       ]
     },
     {
@@ -7634,7 +10568,17 @@
         "eth_breeding2021",
         "eth_disease2015"
       ],
-      "controversy": "Année de diffusion : 1997 ou 1998 selon les publications."
+      "controversy": "Année de diffusion : 1997 ou 1998 selon les publications.",
+      "reading": [
+        {
+          "text": "Le matériel Ababuna appartient au programme éthiopien de sélection. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_breeding2021"
+        },
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement : 741 ; Croisement : Dessu. Les relations proposées ne valent pas preuve génétique.",
+          "source": "eth_breeding2021"
+        }
+      ]
     },
     {
       "id": "melko-ch2",
@@ -7650,7 +10594,17 @@
         "eth_breeding2021",
         "eth_disease2015"
       ],
-      "controversy": "Année de diffusion : 1997 ou 1998 selon les publications."
+      "controversy": "Année de diffusion : 1997 ou 1998 selon les publications.",
+      "reading": [
+        {
+          "text": "Le matériel Melko CH2 appartient au programme éthiopien de sélection. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_breeding2021"
+        },
+        {
+          "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement : 7395 ; Croisement : Dessu. Les relations proposées ne valent pas preuve génétique.",
+          "source": "eth_breeding2021"
+        }
+      ]
     },
     {
       "id": "gawe",
@@ -7670,6 +10624,18 @@
         {
           "label": "Année de diffusion",
           "value": "2002",
+          "source": "eth_disease2015"
+        }
+      ],
+      "reading": [
+        {
+          "text": "La diffusion de Gawe est indiquée pour 2002. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_disease2015"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, Gawe est recensé pour une diffusion en 2002. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_disease2015"
         }
       ]
@@ -7694,6 +10660,18 @@
           "value": "2006",
           "source": "eth_disease2015"
         }
+      ],
+      "reading": [
+        {
+          "text": "La diffusion de Yachi est indiquée pour 2006. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_disease2015"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, Yachi est recensé pour une diffusion en 2006. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
+          "source": "eth_disease2015"
+        }
       ]
     },
     {
@@ -7714,6 +10692,18 @@
         {
           "label": "Année de diffusion",
           "value": "2006",
+          "source": "eth_disease2015"
+        }
+      ],
+      "reading": [
+        {
+          "text": "La diffusion de Wush-wush (7514) est indiquée pour 2006. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_disease2015"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, Wush-wush (7514) est recensé pour une diffusion en 2006. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_disease2015"
         }
       ]
@@ -7738,6 +10728,18 @@
           "value": "2006",
           "source": "eth_disease2015"
         }
+      ],
+      "reading": [
+        {
+          "text": "La diffusion de Merdacheriko est indiquée pour 2006. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_disease2015"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, Merdacheriko est recensé pour une diffusion en 2006. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
+          "source": "eth_disease2015"
+        }
       ]
     },
     {
@@ -7758,6 +10760,18 @@
         {
           "label": "Année de diffusion",
           "value": "2006",
+          "source": "eth_disease2015"
+        }
+      ],
+      "reading": [
+        {
+          "text": "La diffusion de Buno Washi est indiquée pour 2006. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
+          "source": "eth_disease2015"
+        }
+      ],
+      "history": [
+        {
+          "text": "Dans le programme éthiopien, Buno Washi est recensé pour une diffusion en 2006. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_disease2015"
         }
       ]
@@ -8859,7 +11873,7 @@
   "counts": {
     "arabica": 140,
     "canephora": 76,
-    "documented": 195,
+    "documented": 197,
     "edges": 129,
     "debated": 53
   },
