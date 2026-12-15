@@ -4514,7 +4514,22 @@
           "text": "Utilisation ou rattachement documenté dans l’atlas : Ruiru 11 (parent de certaines combinaisons F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
           "source": "w_catimor-129"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "110",
+        "edition": "Origines",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/110_catimor_129.jpg",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "catisic",
@@ -4662,7 +4677,22 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Parent identifié (pedigree incomplet) : ET26. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_ec15"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "111",
+        "edition": "Origines",
+        "finish": "prism",
+        "art": {
+          "file": "/herbarium/art/111_ec15_mundomex.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "evaluna",
@@ -4773,7 +4803,22 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : Caturra ; Croisement puis sélection (accession inconnue) : Hybride de Timor. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_fronton"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "112",
+        "edition": "Origines",
+        "finish": "vintage",
+        "art": {
+          "file": "/herbarium/art/112_fronton.jpg",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "harar-rwanda",
@@ -5305,7 +5350,22 @@
           "text": "Le caractère port est renseigné pour ce matériel : Compact. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_monte-claro"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "113",
+        "edition": "Origines",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/113_monte_claro.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "nayarita",
@@ -5612,7 +5672,22 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection historique proposée : Blue Mountain (hypothèse). Les relations proposées ne valent pas preuve génétique.",
           "source": "w_pop3303"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "114",
+        "edition": "Origines",
+        "finish": "gold",
+        "art": {
+          "file": "/herbarium/art/114_pop3303_21.webp",
+          "position": "50% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "rab-c15",
@@ -7017,7 +7092,22 @@
           "text": "Dans le programme éthiopien, Sende est recensé pour une diffusion en 2010. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_disease2015"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "104",
+        "edition": "Origines",
+        "finish": "vintage",
+        "art": {
+          "file": "/herbarium/art/104_sende.jpg",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "limu-1",
@@ -7050,7 +7140,22 @@
           "value": "Limu et milieux comparables du sud-ouest éthiopien",
           "source": "limu_trial"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "102",
+        "edition": "Origines",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/102_limu_1.jpg",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "bp-534",
@@ -7606,7 +7711,22 @@
           "text": "Utilisation ou rattachement documenté dans l’atlas : BRS Ouro Preto (composition clonale). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
           "source": "w_brs-2357"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "115",
+        "edition": "Canephora",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/115_brs_2357.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "brs-3137",
@@ -7649,7 +7769,22 @@
           "text": "Le caractère sécheresse est renseigné pour ce matériel : Performances intéressantes en milieu sec. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_brs-3137"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "116",
+        "edition": "Canephora",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/116_brs_3137.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "brs-3193",
@@ -8486,7 +8621,22 @@
           "text": "Le caractère productivité potentielle est renseigné pour ce matériel : Élevée. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_roubi-1"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "117",
+        "edition": "Canephora",
+        "finish": "reverse",
+        "art": {
+          "file": "/herbarium/art/117_roubi_1.jpg",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "roubi-2",
@@ -8533,7 +8683,22 @@
           "text": "Le caractère productivité potentielle est renseigné pour ce matériel : Moyenne à élevée. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_roubi-2"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "118",
+        "edition": "Canephora",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/118_roubi_2.jpg",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "roubi-4",
@@ -10330,7 +10495,22 @@
           "text": "Cette population de sélection est obtenue par recombinaison libre dans une parcelle isolée. La base parentale associe 56 descendances supérieures et conserve une diversité entre individus, à la différence d’un cultivar monoclonal.",
           "source": "incaper_tech"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "119",
+        "edition": "Canephora",
+        "finish": "gold",
+        "art": {
+          "file": "/herbarium/art/119_conquista_es8152.jpg",
+          "position": "50% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "hdt-ufv-440-10",
@@ -10855,6 +11035,21 @@
       "cupPotential": {
         "text": "Le matériel a été inclus dans une comparaison de qualité physique et de tasse sur deux sites d’Amhara. L’étude ne permet pas de lui attribuer une signature aromatique universelle.",
         "source": "eth_cup2020"
+      },
+      "collectible": {
+        "number": "109",
+        "edition": "Origines",
+        "finish": "reverse",
+        "art": {
+          "file": "/herbarium/art/109_7440.jpg",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       }
     },
     {
@@ -11260,6 +11455,21 @@
       "cupPotential": {
         "text": "Le matériel a été inclus dans une comparaison de qualité physique et de tasse sur deux sites d’Amhara. L’étude ne permet pas de lui attribuer une signature aromatique universelle.",
         "source": "eth_cup2020"
+      },
+      "collectible": {
+        "number": "100",
+        "edition": "Origines",
+        "finish": "gold",
+        "art": {
+          "file": "/herbarium/art/100_ababuna.jpg",
+          "position": "50% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       }
     },
     {
@@ -11292,7 +11502,22 @@
           "text": "Le programme éthiopien a créé Melko CH2 à partir des matériels 7395 et Dessu. Sa diffusion est contemporaine de celle d’Ababuna, mais il s’agit d’une combinaison parentale distincte.",
           "source": "eth_breeding2021"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "101",
+        "edition": "Origines",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/101_melko_ch2.jpg",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "gawe",
@@ -11326,7 +11551,22 @@
           "text": "Dans le programme éthiopien, Gawe est recensé pour une diffusion en 2002. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_disease2015"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "103",
+        "edition": "Origines",
+        "finish": "reverse",
+        "art": {
+          "file": "/herbarium/art/103_gawe.jpg",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "yachi",
@@ -11365,6 +11605,21 @@
       "cupPotential": {
         "text": "Le matériel a été inclus dans une comparaison de qualité physique et de tasse sur deux sites d’Amhara. L’étude ne permet pas de lui attribuer une signature aromatique universelle.",
         "source": "eth_cup2020"
+      },
+      "collectible": {
+        "number": "105",
+        "edition": "Origines",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/105_yachi.jpg",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       }
     },
     {
@@ -11404,6 +11659,21 @@
       "cupPotential": {
         "text": "Le matériel a été inclus dans une comparaison de qualité physique et de tasse sur deux sites d’Amhara. L’étude ne permet pas de lui attribuer une signature aromatique universelle.",
         "source": "eth_cup2020"
+      },
+      "collectible": {
+        "number": "106",
+        "edition": "Origines",
+        "finish": "gold",
+        "art": {
+          "file": "/herbarium/art/106_wush_wush_7514.jpg",
+          "position": "50% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       }
     },
     {
@@ -11443,6 +11713,21 @@
       "cupPotential": {
         "text": "Le matériel a été inclus dans une comparaison de qualité physique et de tasse sur deux sites d’Amhara. L’étude ne permet pas de lui attribuer une signature aromatique universelle.",
         "source": "eth_cup2020"
+      },
+      "collectible": {
+        "number": "107",
+        "edition": "Origines",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/107_merdacheriko.jpg",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       }
     },
     {
@@ -11482,6 +11767,21 @@
       "cupPotential": {
         "text": "Le matériel a été inclus dans une comparaison de qualité physique et de tasse sur deux sites d’Amhara. L’étude ne permet pas de lui attribuer une signature aromatique universelle.",
         "source": "eth_cup2020"
+      },
+      "collectible": {
+        "number": "108",
+        "edition": "Origines",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/108_bunowashi.jpg",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       }
     }
   ],
