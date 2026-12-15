@@ -83,7 +83,7 @@
 .herbarium-page .tcg-card[data-finish=emboss] h3{text-shadow:calc(-1 * var(--emboss-dx)) calc(-1 * var(--emboss-dy)) 1px #fff9,var(--emboss-dx) var(--emboss-dy) 1px #58483599}
 .herbarium-page .tcg-card[data-finish=emboss] .tcg-art{border:1px solid #8e7d65;box-shadow:0 2px 3px #53402d60,0 -1px 1px #fff9}
 .herbarium-page .tcg-card[data-finish=emboss] .tcg-art svg{filter:drop-shadow(1px 1px 1px #423b2a66) drop-shadow(-1px -1px 0 #fff8)}
-.herbarium-page .tcg-card[data-finish=emboss] .tcg-emboss-relief{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;z-index:1;opacity:.85}
+.herbarium-page .tcg-card[data-finish=emboss] .tcg-emboss-relief{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;z-index:1;opacity:.72}
 .herbarium-page .tcg-card[data-finish=emboss].tcg-full-art .tcg-face>.tcg-emboss-relief{position:absolute;z-index:-2}
 .herbarium-page .tcg-card[data-finish=emboss] .tcg-shine{display:none!important}
 .herbarium-page .tcg-card[data-finish=emboss] .tcg-foot{border-top:1px solid #a7988177;padding-top:2px;text-shadow:0 -1px #fff9}
