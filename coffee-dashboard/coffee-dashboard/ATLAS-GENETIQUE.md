@@ -109,3 +109,10 @@ Anacafé 14 (043), Evaluna (067) et Jequitibá ES8122 (076) : trois nouvelles ph
 {"before":{"rows":216,"history":32,"agronomy":90,"agronomyFields":238,"cup":41,"reading":0,"emptyCountry":69},"after":{"rows":216,"history":86,"agronomy":155,"agronomyFields":499,"cup":70,"reading":150,"emptyCountry":38},"changed":213}
 
 Enrichissement à partir des notices WCR, des sources déjà indexées, de Cenicafé, de la littérature éthiopienne, d’Incaper et de l’histoire agricole hawaïenne. Les valeurs d’essais ne sont pas des garanties. Colombia et Limu-1 documentés ; liens généalogiques inchangés (Colombia : ajout éventuel des arêtes à valider séparément). Les repères documentaires distinguent la lecture du graphe des données propres aux accessions. Les fiches les moins documentées conservent leurs lacunes ; aucune note sensorielle ni rareté inventée. Métadonnées des 79 cartes intactes ; données scientifiques partagées actualisées. Pas de changement de gabarit ni de publication sur main.
+
+
+### V25 : approfondissement et contrôle ciblé
+
+{"history":117,"agronomy":157,"agronomyFields":514,"cup":90,"withContext":216,"cardHistory":79,"cardCount":79}
+
+Tous les matériels photographiques ont un historique développé. Les champs détaillés WCR de rendement et de potentiel de tasse priment sur les résumés lorsque ceux-ci divergent ; IAPAR 59 et Paraíso : divergence de productivité explicitée. Compléments sur Rume Sudan, Limani, S4808, KP423, sélections éthiopiennes et notices Herbarium. Les observations sensorielles de lots ou d’essais ne sont pas assimilées à des arômes génétiques. Aucun changement de métadonnées des cartes ni du graphe.

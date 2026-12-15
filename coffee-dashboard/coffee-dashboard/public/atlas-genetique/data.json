@@ -894,6 +894,51 @@
       "label": "Arabica Coffee: Genetic Diversity, Conservation Challenges, and Breeding Approaches (2024)",
       "url": "https://sciencepg.com/article/10.11648/j.ijfsb.20240904.14",
       "kind": "Revue"
+    },
+    "w_cuscatleco": {
+      "label": "WCR · Cuscatleco",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/cuscatleco",
+      "kind": "Fiche de sélection"
+    },
+    "w_limani": {
+      "label": "WCR · Limani",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/limani",
+      "kind": "Fiche de sélection"
+    },
+    "rume2021": {
+      "label": "Krishnan et al. (2021) · Validating South Sudan as a Center of Origin for Coffea arabica",
+      "url": "https://doi.org/10.3389/fsufs.2021.761611",
+      "kind": "Notice scientifique"
+    },
+    "jacra_coffee": {
+      "label": "JACRA · Known Industry Concerns",
+      "url": "https://jacra.org/divisions/coffee/known-industry-concerns/",
+      "kind": "Autorité agricole"
+    },
+    "eth_cup2022": {
+      "label": "Wondimkun et al. (2022) · Influence of genotype and processing on bioactive compounds of Ethiopian specialty Arabica coffee",
+      "url": "https://doi.org/10.1080/10942912.2022.2147540",
+      "kind": "Notice scientifique"
+    },
+    "eth_drying2022": {
+      "label": "Coffee Drying and Processing Method Influence Quality of Arabica Coffee Varieties (2022)",
+      "url": "https://doi.org/10.1155/2022/9184374",
+      "kind": "Notice scientifique"
+    },
+    "eth_cup2020": {
+      "label": "Physical and Cup Quality Attributes of Arabica Coffee Varieties Grown in Highlands of Amhara Region (2020)",
+      "url": "https://doi.org/10.1155/2020/6420363",
+      "kind": "Notice scientifique"
+    },
+    "eth_chemical2023": {
+      "label": "SINET · Variation for green bean caffeine, chlorogenic acid, sucrose and trigonelline contents among Ethiopian Arabica coffee accessions",
+      "url": "https://ejol.aau.edu.et/index.php/SINET/article/view/7014",
+      "kind": "Notice scientifique"
+    },
+    "eth_south2024": {
+      "label": "Evaluation of physical and chemical characteristics of bean and cup quality of arabica coffee genotypes grown in Southern Ethiopia (2024)",
+      "url": "https://doi.org/10.1016/j.heliyon.2024.e34378",
+      "kind": "Notice scientifique"
     }
   },
   "groups": {
@@ -2107,7 +2152,8 @@
       "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
       "sources": [
         "rdA",
-        "w_kent_2018"
+        "w_kent_2018",
+        "w_kp423"
       ],
       "collectible": {
         "number": "041",
@@ -2128,6 +2174,12 @@
         {
           "text": "Ancien matériel indien, longtemps présenté comme un dérivé de Typica. WCR rapporte en 2018 que les empreintes génétiques de Kent et Coorg les rattachent plutôt au groupe Bourbon. Cette attribution ne permet pas de désigner un parent direct.",
           "source": "w_kent_2018"
+        }
+      ],
+      "reading": [
+        {
+          "text": "WCR situe la sélection initiale de L. P. Kent en 1911 dans une plantation du Mysore. Les descendances de Kent ont ensuite servi dans des programmes de sélection en Afrique orientale ; la résistance historique à la rouille s’est érodée.",
+          "source": "w_kp423"
         }
       ]
     },
@@ -2175,6 +2227,11 @@
           "label": "Diffusion",
           "value": "Rwanda et Burundi",
           "source": "w_jackson-2-1257"
+        },
+        {
+          "label": "Grains",
+          "value": "Gros",
+          "source": "w_jackson-2-1257"
         }
       ],
       "history": [
@@ -2182,7 +2239,11 @@
           "text": "Sélection de Jackson, l’un des anciens matériels indiens que WCR relie à l’histoire de la diffusion des graines depuis le Yémen. Le matériel 2/1257 est aujourd’hui surtout rencontré au Rwanda et au Burundi.",
           "source": "w_jackson-2-1257"
         }
-      ]
+      ],
+      "cupPotential": {
+        "text": "Bon potentiel qualitatif à haute altitude selon la grille WCR. Il s’agit d’une appréciation du potentiel, non d’une note de dégustation ni d’un profil aromatique.",
+        "source": "w_jackson-2-1257"
+      }
     },
     {
       "id": "rume-sudan",
@@ -2198,7 +2259,8 @@
         "rdA",
         "lot_rume_benitez",
         "w_centroamericano",
-        "w_milenio"
+        "w_milenio",
+        "rume2021"
       ],
       "controversy": "Désignations géographiques différentes selon les sources ; groupe South Sudan retenu dans le cadre RD2.",
       "collectible": {
@@ -2255,6 +2317,16 @@
         {
           "text": "Utilisation ou rattachement documenté dans l’atlas : Milenio (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
           "source": "w_milenio"
+        },
+        {
+          "text": "L’étude de 2021 ne permet pas de considérer toutes les accessions nommées Rume Sudan comme identiques. La provenance historique de Rume, au Soudan du Sud actuel, est distincte de l’étiquette éthiopienne de certaines fiches de sélection.",
+          "source": "rume2021"
+        }
+      ],
+      "history": [
+        {
+          "text": "Les collectes de l’expédition Thomas en 1941 ont alimenté des collections de recherche en Afrique orientale. Deux accessions Rume Sudan sont entrées au CATIE en 1953. L’étude génétique de 2021 souligne que les matériels de collection peuvent différer des populations sauvages d’origine, notamment à la suite de pollinisations croisées en collection.",
+          "source": "rume2021"
         }
       ]
     },
@@ -2478,6 +2550,12 @@
       "reading": [
         {
           "text": "Le caractère port est renseigné pour ce matériel : Haut. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_bourbon-mayaguez-139"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le nom Mayaguez ferait référence à la collection de matériel végétal de l’USDA à Porto Rico, par laquelle cette population aurait transité. BM139 s’est ensuite diffusé en Afrique orientale, notamment au Rwanda et au Burundi. Il doit rester distinct de BM71.",
           "source": "w_bourbon-mayaguez-139"
         }
       ]
@@ -2851,23 +2929,44 @@
       "status": "documenté",
       "note": "Sélection nationale issue de T5296.",
       "sources": [
-        "w_t5296"
+        "w_t5296",
+        "w_cuscatleco"
       ],
       "agronomy": [
         {
           "label": "Adaptation",
           "value": "Altitudes intermédiaires",
-          "source": "w_t5296"
+          "source": "w_cuscatleco"
         },
         {
           "label": "Rouille",
           "value": "Résistance rapportée",
-          "source": "w_t5296"
+          "source": "w_cuscatleco"
         },
         {
           "label": "Nématodes",
           "value": "Résistance à certaines espèces",
-          "source": "w_t5296"
+          "source": "w_cuscatleco"
+        },
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_cuscatleco"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Vertes",
+          "source": "w_cuscatleco"
+        },
+        {
+          "label": "Grains",
+          "value": "Gros",
+          "source": "w_cuscatleco"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Moyenne",
+          "source": "w_cuscatleco"
         }
       ],
       "reading": [
@@ -2932,6 +3031,12 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection : T5296. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_t5296"
         }
+      ],
+      "history": [
+        {
+          "text": "Sélection hondurienne dans le fonds Sarchimor T5296. Le travail de sélection vise notamment l’adaptation des plantations aux conditions locales et les résistances aux maladies ; les caractères de Parainema ne peuvent pas être généralisés à toutes les descendances Sarchimor.",
+          "source": "w_parainema"
+        }
       ]
     },
     {
@@ -2945,12 +3050,39 @@
       "status": "documenté",
       "note": "Nom du matériel Sarchimor à Porto Rico.",
       "sources": [
-        "w_t5296"
+        "w_t5296",
+        "w_limani"
       ],
-      "reading": [
+      "cupPotential": {
+        "text": "Bon potentiel qualitatif à haute altitude selon la grille WCR. Il s’agit d’une appréciation du potentiel, non d’une note de dégustation ni d’un profil aromatique.",
+        "source": "w_limani"
+      },
+      "agronomy": [
         {
-          "text": "La documentation disponible identifie Limani comme population de sélection. Le repère géographique de la fiche est Porto Rico. Les sources actuelles ne permettent pas de développer son historique ou de préciser des performances propres au matériel.",
-          "source": "w_t5296"
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_limani"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Bronze",
+          "source": "w_limani"
+        },
+        {
+          "label": "Grains",
+          "value": "Moyens",
+          "source": "w_limani"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Moyenne",
+          "source": "w_limani"
+        }
+      ],
+      "history": [
+        {
+          "text": "Matériel du fonds Sarchimor diffusé à Porto Rico. Le catalogue WCR permet de distinguer sa morphologie et son potentiel de tasse de ceux des autres sélections Sarchimor, mais sa diffusion et son identité fine restent moins documentées.",
+          "source": "w_limani"
         }
       ]
     },
@@ -3002,7 +3134,7 @@
         },
         {
           "label": "Productivité potentielle",
-          "value": "Élevée",
+          "value": "Moyenne (champ détaillé WCR ; résumé plus favorable)",
           "source": "w_iapar-59"
         },
         {
@@ -3029,6 +3161,20 @@
         {
           "text": "Utilisation ou rattachement documenté dans l’atlas : IPR 107 (croisement). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
           "source": "w_ipr-107"
+        },
+        {
+          "text": "Le texte de présentation WCR annonce un rendement élevé, tandis que son champ comparatif de productivité indique un niveau moyen. La valeur de la grille est affichée ici ; le contexte d’essai doit être recoupé.",
+          "source": "w_iapar-59"
+        }
+      ],
+      "cupPotential": {
+        "text": "Faible potentiel qualitatif à haute altitude selon la grille WCR. Il s’agit d’une appréciation du potentiel, non d’une note de dégustation ni d’un profil aromatique.",
+        "source": "w_iapar-59"
+      },
+      "history": [
+        {
+          "text": "Le programme brésilien a retenu une lignée issue de Villa Sarchi et de HDT 832/2. Cette sélection combine un port compact et des résistances recherchées pour les plantations à altitude intermédiaire ; elle appartient au fonds Sarchimor, indépendamment de ses performances locales.",
+          "source": "w_iapar-59"
         }
       ]
     },
@@ -3162,6 +3308,12 @@
         {
           "text": "Utilisation ou rattachement documenté dans l’atlas : Starmaya (croisement F1). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
           "source": "w_starmaya"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le programme ECOM–CIRAD a sélectionné Marsellesa au Nicaragua pour ses caractères de résistance à la rouille. Ce matériel est également utilisé dans la création de Starmaya, où il participe à un nouveau croisement de première génération.",
+          "source": "w_marsellesa"
         }
       ]
     },
@@ -3805,6 +3957,16 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement : S288 ; Croisement : Kent. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_s795"
         }
+      ],
+      "cupPotential": {
+        "text": "Très bon potentiel qualitatif à haute altitude selon la grille WCR. Il s’agit d’une appréciation du potentiel, non d’une note de dégustation ni d’un profil aromatique.",
+        "source": "w_s795"
+      },
+      "history": [
+        {
+          "text": "Le programme indien a croisé Kent avec S288, lignée portant une introgression de C. liberica. Une sélection massale a ensuite privilégié production, comportement face à la rouille et qualité physique et sensorielle. S795 est également connu comme Selection 3.",
+          "source": "w_s795"
+        }
       ]
     },
     {
@@ -4190,6 +4352,12 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : HDT UFV 440-10 ; Croisement suivi de sélection : Catuaí Amarelo IAC 86. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_catigua-mg2"
         }
+      ],
+      "history": [
+        {
+          "text": "Le croisement réalisé dans le programme EPAMIG associe un matériel Timor conservé à l’UFV à Catuaí Amarelo IAC 86. MG2 est une sélection identifiée au sein d’une famille plus large et fait l’objet d’une recommandation particulière pour la production de cafés de spécialité au Brésil.",
+          "source": "w_catigua-mg2"
+        }
       ]
     },
     {
@@ -4337,6 +4505,16 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection : T8667. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_T8667"
         }
+      ],
+      "cupPotential": {
+        "text": "Faible potentiel qualitatif à haute altitude selon la grille WCR. Il s’agit d’une appréciation du potentiel, non d’une note de dégustation ni d’un profil aromatique.",
+        "source": "w_costa-rica-95"
+      },
+      "history": [
+        {
+          "text": "Sélection costaricienne du fonds Catimor T8667, développée pour l’adaptation et la production. Le suivi des populations de rouille est indispensable : les résistances observées au moment de la sélection ne constituent pas une protection permanente.",
+          "source": "w_costa-rica-95"
+        }
       ]
     },
     {
@@ -4433,6 +4611,12 @@
       "reading": [
         {
           "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement F1 : Naryelis ; Croisement F1 : ET06. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_evaluna"
+        }
+      ],
+      "history": [
+        {
+          "text": "L’hybride EC18 est issu de Naryelis et de l’accession ET06 de la collection CATIE. Il fait partie du programme de sélection d’hybrides F1 en Amérique centrale conduit avec le CIRAD et PROMECAFE. Sa diffusion est rapportée en 2010.",
           "source": "w_evaluna"
         }
       ]
@@ -4588,6 +4772,16 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection : T5175. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_t5175"
         }
+      ],
+      "cupPotential": {
+        "text": "Très faible potentiel qualitatif à haute altitude selon la grille WCR. Il s’agit d’une appréciation du potentiel, non d’une note de dégustation ni d’un profil aromatique.",
+        "source": "w_ihcafe-90"
+      },
+      "history": [
+        {
+          "text": "L’institut hondurien IHCAFE a sélectionné par pedigree du matériel issu de Caturra × HDT 832/1. WCR le décrit comme très proche de T5175 ; cette proximité ne suffit pas à assimiler les deux appellations.",
+          "source": "w_ihcafe-90"
+        }
       ]
     },
     {
@@ -4700,6 +4894,12 @@
           "text": "Le caractère sécheresse est renseigné pour ce matériel : Tolérance. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_kp423"
         }
+      ],
+      "history": [
+        {
+          "text": "Les sélections dans le matériel Kent introduit en Afrique orientale ont donné KP423 à la station de Lyamungu, en Tanzanie. La diffusion remonte aux années 1940, puis le matériel a gagné l’Ouganda, où il conserve une importance agricole.",
+          "source": "w_kp423"
+        }
       ]
     },
     {
@@ -4768,6 +4968,16 @@
         {
           "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection proposée : T8667 (hypothèse). Les relations proposées ne valent pas preuve génétique.",
           "source": "w_T8667"
+        }
+      ],
+      "cupPotential": {
+        "text": "Faible potentiel qualitatif à haute altitude selon la grille WCR. Il s’agit d’une appréciation du potentiel, non d’une note de dégustation ni d’un profil aromatique.",
+        "source": "w_lempira"
+      },
+      "history": [
+        {
+          "text": "Le programme hondurien a développé Lempira au sein des Catimor pour les zones relativement chaudes. L’identité de la population de sélection immédiate fait l’objet d’une divergence documentaire entre T5175 et T8667, conservée dans la fiche.",
+          "source": "w_lempira"
         }
       ]
     },
@@ -5083,6 +5293,16 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : Caturra ; Croisement suivi de sélection : HDT 832/1. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_oro-azteca"
         }
+      ],
+      "cupPotential": {
+        "text": "Bon potentiel qualitatif à haute altitude selon la grille WCR. Il s’agit d’une appréciation du potentiel, non d’une note de dégustation ni d’un profil aromatique.",
+        "source": "w_oro-azteca"
+      },
+      "history": [
+        {
+          "text": "Le programme INIFAP a retenu en 1995 une sélection généalogique de la famille Caturra × HDT 832/1. Cette variété mexicaine répond à des objectifs de productivité et d’adaptation aux sols acides.",
+          "source": "w_oro-azteca"
+        }
       ]
     },
     {
@@ -5117,7 +5337,17 @@
         },
         {
           "label": "Productivité potentielle",
-          "value": "Très élevée",
+          "value": "Moyenne (champ détaillé WCR ; résumé plus favorable)",
+          "source": "w_paraiso"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Vertes",
+          "source": "w_paraiso"
+        },
+        {
+          "label": "Grains",
+          "value": "Gros",
           "source": "w_paraiso"
         }
       ],
@@ -5140,6 +5370,20 @@
       "reading": [
         {
           "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : HDT UFV 445-46 ; Croisement suivi de sélection : Catuaí Amarelo IAC 30. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_paraiso"
+        },
+        {
+          "text": "Le texte de présentation WCR annonce un rendement élevé, tandis que son champ comparatif de productivité indique un niveau moyen. La valeur de la grille est affichée ici ; le contexte d’essai doit être recoupé.",
+          "source": "w_paraiso"
+        }
+      ],
+      "cupPotential": {
+        "text": "Bon potentiel qualitatif à haute altitude selon la grille WCR. Il s’agit d’une appréciation du potentiel, non d’une note de dégustation ni d’un profil aromatique.",
+        "source": "w_paraiso"
+      },
+      "history": [
+        {
+          "text": "EPAMIG et UFV ont réalisé le croisement initial en 1980. Les deux parents individualisés sont Catuaí Amarelo IAC 30 et HDT UFV 445-46. Le matériel H419-1 s’inscrit donc dans une autre combinaison de sélection que les Sarchimor.",
           "source": "w_paraiso"
         }
       ]
@@ -5330,6 +5574,38 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : Catuaí ; Croisement puis sélection (accession inconnue) : Hybride de Timor. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_s4808"
         }
+      ],
+      "cupPotential": {
+        "text": "Bon potentiel qualitatif à haute altitude selon la grille WCR. Il s’agit d’une appréciation du potentiel, non d’une note de dégustation ni d’un profil aromatique.",
+        "source": "w_s4808"
+      },
+      "agronomy": [
+        {
+          "label": "Port",
+          "value": "Compact",
+          "source": "w_s4808"
+        },
+        {
+          "label": "Jeunes feuilles",
+          "value": "Bronze clair",
+          "source": "w_s4808"
+        },
+        {
+          "label": "Grains",
+          "value": "Gros",
+          "source": "w_s4808"
+        },
+        {
+          "label": "Productivité potentielle",
+          "value": "Élevée",
+          "source": "w_s4808"
+        }
+      ],
+      "history": [
+        {
+          "text": "Lignée de sélection du programme indien CCRI issue de Catuaí et d’un matériel Timor. Elle reste en cours d’évaluation selon WCR et ne doit pas être présentée comme une variété déjà disponible commercialement.",
+          "source": "w_s4808"
+        }
       ]
     },
     {
@@ -5390,6 +5666,16 @@
       "reading": [
         {
           "text": "Le caractère port est renseigné pour ce matériel : Haut. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_sl14"
+        }
+      ],
+      "cupPotential": {
+        "text": "Bon potentiel qualitatif à haute altitude selon la grille WCR. Il s’agit d’une appréciation du potentiel, non d’une note de dégustation ni d’un profil aromatique.",
+        "source": "w_sl14"
+      },
+      "history": [
+        {
+          "text": "Le matériel D.R. II a été sélectionné en 1936 au Scott Agricultural Laboratories. Les analyses génétiques citées par WCR rapprochent SL14 de Typica ; l’origine exacte de l’arbre sélectionné n’est pas résolue. La diffusion concerne surtout le Kenya et l’Ouganda.",
           "source": "w_sl14"
         }
       ]
@@ -5650,7 +5936,8 @@
       "note": "Matériel traditionnel apparenté à Typica. Le nom géographique Blue Mountain ne garantit pas une identité clonale unique.",
       "sources": [
         "w_pop3303",
-        "book"
+        "book",
+        "jacra_coffee"
       ],
       "collectible": {
         "number": "040",
@@ -5670,6 +5957,16 @@
       "reading": [
         {
           "text": "Utilisation ou rattachement documenté dans l’atlas : Pop3303/21 (sélection historique proposée, hypothèse). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
+          "source": "w_pop3303"
+        },
+        {
+          "text": "L’autorité jamaïcaine JACRA traite la sensibilité à la rouille des Typica cultivés sur l’île comme un enjeu agricole. Le nom commercial géographique et l’identité botanique restent deux informations différentes.",
+          "source": "jacra_coffee"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le matériel traditionnel de Jamaïque apparenté à Typica a circulé vers d’autres régions productrices. Pop3303/21, sélectionné au Rwanda, est décrit comme provenant d’un matériel réputé Blue Mountain Jamaica. Cette histoire de diffusion ne prouve pas l’identité de toutes les plantes commercialisées sous le nom Blue Mountain.",
           "source": "w_pop3303"
         }
       ]
@@ -5834,9 +6131,9 @@
         ],
         "type": "lots déclarés"
       },
-      "reading": [
+      "history": [
         {
-          "text": "La documentation disponible identifie Pink Bourbon comme dénomination commerciale / locale. Le repère géographique de la fiche est Colombie. Les sources actuelles ne permettent pas de développer son historique ou de préciser des performances propres au matériel.",
+          "text": "Le nom Pink Bourbon s’est diffusé dans le commerce colombien autour de matériels à cerises roses. Les résultats d’analyses génétiques rapportés dans la littérature et les études institutionnelles ne concernent pas nécessairement les mêmes plantes. La couleur du fruit ne peut donc pas servir de preuve de filiation.",
           "source": "pxlCol"
         }
       ]
@@ -5961,9 +6258,9 @@
         ],
         "type": "lots déclarés"
       },
-      "reading": [
+      "history": [
         {
-          "text": "La documentation disponible identifie Chiroso comme dénomination locale / ensemble de matériels. Le repère géographique de la fiche est Colombie (Urrao, Antioquia). Les sources actuelles ne permettent pas de développer son historique ou de préciser des performances propres au matériel.",
+          "text": "L’enquête génétique publiée en 2021 a étudié des matériels cultivés sous des appellations locales, dont Chiroso. Le dossier de l’atlas distingue ces résultats des travaux ultérieurs portant sur d’autres échantillons et sur les génomes chloroplastiques. Les divergences sont conservées dans la chronologie de la fiche.",
           "source": "mont2021"
         }
       ]
@@ -6000,6 +6297,12 @@
       "reading": [
         {
           "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement naturel supposé : Caturra (hypothèse) ; Croisement naturel supposé : Maragogipe (hypothèse). Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_pacamara"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le catalogue WCR rapproche Maracaturra de Pacamara, mais propose un croisement naturel Caturra × Maragogipe survenu au Nicaragua. Il convient de conserver cette hypothèse distincte de la sélection contrôlée Pacas × Maragogipe qui caractérise Pacamara.",
           "source": "w_pacamara"
         }
       ]
@@ -6276,7 +6579,9 @@
         "pxl",
         "eth_disease2015",
         "eth_breeding2021",
-        "eth_diversity2017"
+        "eth_diversity2017",
+        "eth_cup2022",
+        "eth_drying2022"
       ],
       "agronomy": [
         {
@@ -6314,6 +6619,10 @@
         {
           "text": "La diffusion de 74110 est indiquée pour 1978/79. Le rendement historique en station est de 19.1 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
           "source": "eth_diversity2017"
+        },
+        {
+          "text": "Un essai au sud-ouest de l’Éthiopie a comparé des procédés de traitement et de séchage : les différences de corps et d’acidité doivent être interprétées avec ces conditions expérimentales.",
+          "source": "eth_drying2022"
         }
       ],
       "history": [
@@ -6321,7 +6630,11 @@
           "text": "Dans le programme éthiopien, 74110 est recensé pour une diffusion en 1978/79. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_diversity2017"
         }
-      ]
+      ],
+      "cupPotential": {
+        "text": "Les essais sur les cafés éthiopiens de 2022 mettent en évidence l’effet du traitement sur la qualité de boisson de 74110, notamment dans les échantillons lavés. Le résultat ne constitue pas un profil aromatique intrinsèque.",
+        "source": "eth_cup2022"
+      }
     },
     {
       "id": "74112",
@@ -6338,7 +6651,9 @@
         "pxl",
         "eth_disease2015",
         "eth_breeding2021",
-        "eth_diversity2017"
+        "eth_diversity2017",
+        "eth_south2024",
+        "eth_chemical2023"
       ],
       "agronomy": [
         {
@@ -6376,6 +6691,10 @@
         {
           "text": "La diffusion de 74112 est indiquée pour 1978/79. Le rendement historique en station est de 18.1 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
           "source": "eth_diversity2017"
+        },
+        {
+          "text": "La composition biochimique des grains verts de cette accession résistante au CBD a fait l’objet d’une étude comparative. La composition du grain et les arômes en tasse constituent des niveaux d’observation distincts.",
+          "source": "eth_chemical2023"
         }
       ],
       "history": [
@@ -6383,7 +6702,11 @@
           "text": "Dans le programme éthiopien, 74112 est recensé pour une diffusion en 1978/79. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_diversity2017"
         }
-      ]
+      ],
+      "cupPotential": {
+        "text": "La qualité de ce matériel a été étudiée dans un essai portant sur 30 génotypes dans trois sites du sud éthiopien. Les effets du génotype et du milieu doivent être distingués ; aucun descripteur universel n’est retenu ici.",
+        "source": "eth_south2024"
+      }
     },
     {
       "id": "74158",
@@ -6400,7 +6723,8 @@
         "pxl",
         "eth_disease2015",
         "eth_breeding2021",
-        "eth_diversity2017"
+        "eth_diversity2017",
+        "eth_chemical2023"
       ],
       "agronomy": [
         {
@@ -6438,6 +6762,10 @@
         {
           "text": "La diffusion de 74158 est indiquée pour 1978/79. Le rendement historique en station est de 19.1 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
           "source": "eth_diversity2017"
+        },
+        {
+          "text": "La composition biochimique des grains verts de cette accession résistante au CBD a fait l’objet d’une étude comparative. La composition du grain et les arômes en tasse constituent des niveaux d’observation distincts.",
+          "source": "eth_chemical2023"
         }
       ],
       "history": [
@@ -6648,6 +6976,12 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : BP 42 ; Croisement suivi de sélection : SA 164-11. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_bp-936"
         }
+      ],
+      "history": [
+        {
+          "text": "Le programme ICCRI a croisé SA 164-11 et BP 42, puis évalué la descendance. Le plant SA mb 54 a été retenu et diffusé sous le nom BP 936. L’identité est donc liée à cette sélection clonale, non à n’importe quel descendant des mêmes parents.",
+          "source": "w_bp-936"
+        }
       ]
     },
     {
@@ -6793,6 +7127,12 @@
       "reading": [
         {
           "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement puis sélection clonale : Robusta 1675 ; Croisement puis sélection clonale : Encapa 03. Les relations proposées ne valent pas preuve génétique.",
+          "source": "w_brs-1216"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le croisement Robusta 1675 × Encapa 03 a été réalisé en 2004 dans le programme Embrapa. L’évaluation pendant six récoltes à Ouro Preto do Oeste a précédé la sélection du génotype commercial. La compatibilité pollinique guide son association avec d’autres clones.",
           "source": "w_brs-1216"
         }
       ]
@@ -8343,6 +8683,12 @@
           "text": "Utilisation ou rattachement documenté dans l’atlas : TRS1 (clones parentaux). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
           "source": "w_trs1"
         }
+      ],
+      "history": [
+        {
+          "text": "Le WASI a sélectionné cet arbre mère au Đắk Lắk au Vietnam. TR11 appartient aux matériels diffusés pour la culture de Canephora ; son identité est celle de la sélection retenue et sa forte vigueur ne dispense pas de choisir des partenaires polliniques compatibles.",
+          "source": "w_tr11"
+        }
       ]
     },
     {
@@ -8395,6 +8741,12 @@
         {
           "text": "Utilisation ou rattachement documenté dans l’atlas : TRS1 (clones parentaux). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
           "source": "w_trs1"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le programme vietnamien WASI a évalué un arbre repéré dans une exploitation du Đắk Lắk. La sélection TR4 vise notamment la productivité dans des milieux différents. Il faut distinguer le clone diffusé de ses descendances obtenues par pollinisation libre.",
+          "source": "w_tr4"
         }
       ]
     },
@@ -8457,6 +8809,12 @@
         {
           "text": "Utilisation ou rattachement documenté dans l’atlas : TRS1 (clones parentaux). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
           "source": "w_trs1"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le clone TR9 provient d’un arbre mère repéré au Đắk Lắk et évalué par le programme de sélection vietnamien. Le calibre des graines et la production figurent parmi ses caractères remarquables dans les références du sélectionneur.",
+          "source": "w_tr9"
         }
       ]
     },
@@ -8535,6 +8893,12 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Clones parentaux : TR4 ; Clones parentaux : TR9 ; Clones parentaux : TR11 ; Clones parentaux : TR12. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_trs1"
         }
+      ],
+      "history": [
+        {
+          "text": "Les jardins semenciers parentaux du programme ont été établis en 2003. TRS1 est diffusé officiellement en 2015 sous forme de semences obtenues avec quatre clones parentaux ; il constitue une population sexuée et non un clone.",
+          "source": "w_trs1"
+        }
       ]
     },
     {
@@ -8595,6 +8959,12 @@
       "reading": [
         {
           "text": "Le caractère port est renseigné pour ce matériel : Compact. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "w_xanh-lun"
+        }
+      ],
+      "history": [
+        {
+          "text": "La sélection TS5 a pour origine un arbre mère repéré à Bao Lam, dans la province de Lâm Đồng. Son port compact, la maturité tardive et les caractères de production sont décrits pour ce matériel sélectionné et les conditions du catalogue.",
           "source": "w_xanh-lun"
         }
       ]
@@ -9074,6 +9444,12 @@
       "reading": [
         {
           "text": "Le caractère composition est renseigné pour ce matériel : 12 clones. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
+          "source": "incaper_tech"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le programme Incaper a composé Marilândia à partir de douze clones retenus pour leur comportement en situation de déficit hydrique. La sélection concerne un ensemble de génotypes compatibles : les résultats du cultivar ne décrivent pas chaque clone pris isolément.",
           "source": "incaper_tech"
         }
       ]
@@ -10064,7 +10440,9 @@
       "sources": [
         "eth_disease2015",
         "eth_breeding2021",
-        "eth_diversity2017"
+        "eth_diversity2017",
+        "eth_cup2020",
+        "eth_drying2022"
       ],
       "agronomy": [
         {
@@ -10087,6 +10465,10 @@
         {
           "text": "La diffusion de 741 est indiquée pour 1977/78. Le rendement historique en station est de 12.2 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
           "source": "eth_diversity2017"
+        },
+        {
+          "text": "Un essai au sud-ouest de l’Éthiopie a comparé des procédés de traitement et de séchage : les différences de corps et d’acidité doivent être interprétées avec ces conditions expérimentales.",
+          "source": "eth_drying2022"
         }
       ],
       "history": [
@@ -10094,7 +10476,11 @@
           "text": "Dans le programme éthiopien, 741 est recensé pour une diffusion en 1977/78. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_diversity2017"
         }
-      ]
+      ],
+      "cupPotential": {
+        "text": "Le matériel a été inclus dans une comparaison de qualité physique et de tasse sur deux sites d’Amhara. L’étude ne permet pas de lui attribuer une signature aromatique universelle.",
+        "source": "eth_cup2020"
+      }
     },
     {
       "id": "744",
@@ -10154,7 +10540,9 @@
       "sources": [
         "eth_disease2015",
         "eth_breeding2021",
-        "eth_diversity2017"
+        "eth_diversity2017",
+        "eth_cup2020",
+        "eth_drying2022"
       ],
       "agronomy": [
         {
@@ -10177,6 +10565,10 @@
         {
           "text": "La diffusion de 7440 est indiquée pour 1979/80. Le rendement historique en station est de 16.2 q/ha de café marchand ; il s'agit d'une observation expérimentale, non d'une prévision de production. Le nom de sélection doit être distingué du nom régional d'un lot de café ; le lieu de collecte ne constitue pas un pedigree.",
           "source": "eth_diversity2017"
+        },
+        {
+          "text": "Un essai au sud-ouest de l’Éthiopie a comparé des procédés de traitement et de séchage : les différences de corps et d’acidité doivent être interprétées avec ces conditions expérimentales.",
+          "source": "eth_drying2022"
         }
       ],
       "history": [
@@ -10184,7 +10576,11 @@
           "text": "Dans le programme éthiopien, 7440 est recensé pour une diffusion en 1979/80. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_diversity2017"
         }
-      ]
+      ],
+      "cupPotential": {
+        "text": "Le matériel a été inclus dans une comparaison de qualité physique et de tasse sur deux sites d’Amhara. L’étude ne permet pas de lui attribuer une signature aromatique universelle.",
+        "source": "eth_cup2020"
+      }
     },
     {
       "id": "7454",
@@ -10566,7 +10962,8 @@
       "note": "Hybride du JARC/EIAR, issu de 741 × dessu. Année de diffusion 1997 dans la revue de 2021 ; l’essai de 2015 indique 1998.",
       "sources": [
         "eth_breeding2021",
-        "eth_disease2015"
+        "eth_disease2015",
+        "eth_cup2020"
       ],
       "controversy": "Année de diffusion : 1997 ou 1998 selon les publications.",
       "reading": [
@@ -10578,7 +10975,17 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement : 741 ; Croisement : Dessu. Les relations proposées ne valent pas preuve génétique.",
           "source": "eth_breeding2021"
         }
-      ]
+      ],
+      "history": [
+        {
+          "text": "Le programme JARC/EIAR a associé les lignées 741 et Dessu dans ce matériel hybride. La littérature situe sa diffusion à la fin des années 1990 ; les dates de 1997 et 1998 restent distinguées dans les sources.",
+          "source": "eth_breeding2021"
+        }
+      ],
+      "cupPotential": {
+        "text": "Le matériel a été inclus dans une comparaison de qualité physique et de tasse sur deux sites d’Amhara. L’étude ne permet pas de lui attribuer une signature aromatique universelle.",
+        "source": "eth_cup2020"
+      }
     },
     {
       "id": "melko-ch2",
@@ -10602,6 +11009,12 @@
         },
         {
           "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement : 7395 ; Croisement : Dessu. Les relations proposées ne valent pas preuve génétique.",
+          "source": "eth_breeding2021"
+        }
+      ],
+      "history": [
+        {
+          "text": "Le programme éthiopien a créé Melko CH2 à partir des matériels 7395 et Dessu. Sa diffusion est contemporaine de celle d’Ababuna, mais il s’agit d’une combinaison parentale distincte.",
           "source": "eth_breeding2021"
         }
       ]
@@ -10652,7 +11065,8 @@
       "note": "Matériel recensé dans le programme éthiopien, diffusé en 2006. Origine de collecte rapportée : Yachi, Jimma. Parenté précise non déduite.",
       "sources": [
         "eth_disease2015",
-        "eth_diversity2017"
+        "eth_diversity2017",
+        "eth_cup2020"
       ],
       "agronomy": [
         {
@@ -10672,7 +11086,11 @@
           "text": "Dans le programme éthiopien, Yachi est recensé pour une diffusion en 2006. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_disease2015"
         }
-      ]
+      ],
+      "cupPotential": {
+        "text": "Le matériel a été inclus dans une comparaison de qualité physique et de tasse sur deux sites d’Amhara. L’étude ne permet pas de lui attribuer une signature aromatique universelle.",
+        "source": "eth_cup2020"
+      }
     },
     {
       "id": "wush-wush-7514",
@@ -10686,7 +11104,8 @@
       "note": "Matériel recensé dans le programme éthiopien, diffusé en 2006. Origine de collecte rapportée : Wush Wush, Kaffa. Parenté précise non déduite.",
       "sources": [
         "eth_disease2015",
-        "eth_diversity2017"
+        "eth_diversity2017",
+        "eth_cup2020"
       ],
       "agronomy": [
         {
@@ -10706,7 +11125,11 @@
           "text": "Dans le programme éthiopien, Wush-wush (7514) est recensé pour une diffusion en 2006. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_disease2015"
         }
-      ]
+      ],
+      "cupPotential": {
+        "text": "Le matériel a été inclus dans une comparaison de qualité physique et de tasse sur deux sites d’Amhara. L’étude ne permet pas de lui attribuer une signature aromatique universelle.",
+        "source": "eth_cup2020"
+      }
     },
     {
       "id": "merdacheriko",
@@ -10720,7 +11143,8 @@
       "note": "Matériel recensé dans le programme éthiopien, diffusé en 2006. Origine de collecte rapportée : Gera, Jimma. Parenté précise non déduite.",
       "sources": [
         "eth_disease2015",
-        "eth_diversity2017"
+        "eth_diversity2017",
+        "eth_cup2020"
       ],
       "agronomy": [
         {
@@ -10740,7 +11164,11 @@
           "text": "Dans le programme éthiopien, Merdacheriko est recensé pour une diffusion en 2006. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_disease2015"
         }
-      ]
+      ],
+      "cupPotential": {
+        "text": "Le matériel a été inclus dans une comparaison de qualité physique et de tasse sur deux sites d’Amhara. L’étude ne permet pas de lui attribuer une signature aromatique universelle.",
+        "source": "eth_cup2020"
+      }
     },
     {
       "id": "bunowashi",
@@ -10754,7 +11182,8 @@
       "note": "Matériel recensé dans le programme éthiopien, diffusé en 2006. Origine de collecte rapportée : Washi, Kaffa. Parenté précise non déduite.",
       "sources": [
         "eth_disease2015",
-        "eth_diversity2017"
+        "eth_diversity2017",
+        "eth_cup2020"
       ],
       "agronomy": [
         {
@@ -10774,7 +11203,11 @@
           "text": "Dans le programme éthiopien, Buno Washi est recensé pour une diffusion en 2006. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_disease2015"
         }
-      ]
+      ],
+      "cupPotential": {
+        "text": "Le matériel a été inclus dans une comparaison de qualité physique et de tasse sur deux sites d’Amhara. L’étude ne permet pas de lui attribuer une signature aromatique universelle.",
+        "source": "eth_cup2020"
+      }
     }
   ],
   "edges": [
