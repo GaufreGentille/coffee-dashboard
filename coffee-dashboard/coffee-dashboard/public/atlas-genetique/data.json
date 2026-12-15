@@ -2968,11 +2968,11 @@
       "collectible": {
         "number": "065",
         "edition": "Origines",
-        "finish": "gold",
+        "finish": "mat",
         "art": {
           "file": "/herbarium/art/065_casiopea.webp",
           "position": "50% 50%",
-          "layout": "full-art",
+          "layout": "botanical",
           "credit": null,
           "source": null,
           "rights": "pending",
@@ -3184,7 +3184,16 @@
         "number": "043",
         "edition": "Origines",
         "finish": "emboss",
-        "note": "Croisement naturel supposé autour de 1980 à Chiquimula, entre un Catimor et Pacamara. WCR ne considère pas le matériel uniforme et stable. Photographie en attente : le fichier transmis est identique au fichier source nommé Catimor du lot 06. Attribution à confirmer."
+        "art": {
+          "file": "/herbarium/art/043_anacafe_14.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       }
     },
     {
@@ -3390,7 +3399,16 @@
         "number": "067",
         "edition": "Origines",
         "finish": "reverse",
-        "note": "Naryelis × accession éthiopienne ET06 (CATIE). Sélection et diffusion en 2010 dans le cadre du programme CIRAD–PROMECAFE–CATIE. Photo en attente : photographie fournie identique à celle de Starmaya (028), avec recadrage."
+        "art": {
+          "file": "/herbarium/art/067_evaluna.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       }
     },
     {
@@ -6828,7 +6846,16 @@
         "number": "076",
         "edition": "Canephora",
         "finish": "emboss",
-        "note": "Cultivar à maturation intermédiaire. Photo en attente : fichier fourni identique à Diamante ES8112 (059)."
+        "art": {
+          "file": "/herbarium/art/076_jequitiba_es8122.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       }
     },
     {

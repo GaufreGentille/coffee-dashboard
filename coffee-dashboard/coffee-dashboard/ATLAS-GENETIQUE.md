@@ -97,3 +97,8 @@ Cartes 040–059 sur les entrées existantes de l’atlas, 15 Arabica et 5 Canep
 ### V22 : lots 13 à 16
 
 Cartes 060–079, données des fiches de l'atlas conservées. Nouvelle photo distincte pour Batian (032), sans changement de finition. Dix-neuf WebP originaux optimisés à 1000 px maximum. Anacafé 14 (043) reste en attente : le nouveau fichier reproduit la photo Catimor (029). Evaluna (067) et Jequitibá ES8122 (076) restent symboliques : leurs fichiers reproduisent respectivement Starmaya (028) et Diamante ES8112 (059). Comparaison des fichiers et des points caractéristiques visuels, y compris recadrages. Attributions à confirmer. Nyasaland reçoit la finition archive proposée, sans changement de Vitória. Quatre nouveaux Full Art avec masques du composant existant et tracés adaptés ; contrôle visuel restant. Aucun visuel généré, aucune nouvelle information scientifique déduite des photos. Droits et crédits en attente. Préversion #13 uniquement.
+
+
+### V23 : compléments photographiques
+
+Anacafé 14 (043), Evaluna (067) et Jequitibá ES8122 (076) : trois nouvelles photographies fournies par Raph, optimisées en WebP, sans doublon détecté par comparaison perceptuelle avec les fichiers sources disponibles. Identités et droits à confirmer avant publication. 79 cartes photographiques. Casiopea (065) passe provisoirement du Full Art Gold à la finition mate au format botanique ; photo existante conservée. Recherche d'un visuel de Casiopea en fruits : pistes GreenLab Biotechnology et Aquiares Estate, aucune autorisation de réutilisation explicite établie. Aucun changement de gabarit ni des autres cartes ; préversion #13 uniquement.
