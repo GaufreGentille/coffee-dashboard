@@ -2017,7 +2017,22 @@
       "note": "Affiliation au groupe établie par RD2 Vision ; aucun parent direct déduit.",
       "sources": [
         "rdA"
-      ]
+      ],
+      "collectible": {
+        "number": "062",
+        "edition": "Origines",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/062_jackson_2_1257.webp",
+          "position": "55% 60%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "rume-sudan",
@@ -2292,6 +2307,21 @@
       "cupPotential": {
         "text": "Bon potentiel qualitatif.",
         "source": "w_bourbon-mayaguez-71"
+      },
+      "collectible": {
+        "number": "063",
+        "edition": "Origines",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/063_bourbon_mayaguez_71.webp",
+          "position": "50% 65%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       }
     },
     {
@@ -2308,7 +2338,22 @@
         "rdA",
         "rdT",
         "pxl"
-      ]
+      ],
+      "collectible": {
+        "number": "060",
+        "edition": "Origines",
+        "finish": "gold",
+        "art": {
+          "file": "/herbarium/art/060_hybride_de_timor.webp",
+          "position": "38% 55%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "hdt-832-1",
@@ -2410,7 +2455,22 @@
       "sources": [
         "rdA",
         "rdT"
-      ]
+      ],
+      "collectible": {
+        "number": "061",
+        "edition": "Origines",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/061_sarchimor.webp",
+          "position": "56% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "cavimor",
@@ -2852,7 +2912,23 @@
           "source": "w_esperanza"
         }
       ],
-      "agronomy": []
+      "agronomy": [],
+      "collectible": {
+        "number": "066",
+        "edition": "Origines",
+        "finish": "holo",
+        "name": "Esperanza (L4 A5)",
+        "art": {
+          "file": "/herbarium/art/066_esperanza.webp",
+          "position": "55% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "et41",
@@ -2888,7 +2964,22 @@
           "source": "w_casiopea"
         }
       ],
-      "agronomy": []
+      "agronomy": [],
+      "collectible": {
+        "number": "065",
+        "edition": "Origines",
+        "finish": "gold",
+        "art": {
+          "file": "/herbarium/art/065_casiopea.webp",
+          "position": "50% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "e531",
@@ -3134,7 +3225,16 @@
         "number": "032",
         "edition": "Origines",
         "finish": "emboss",
-        "note": "Mélange de trois lignées pures obtenues par sélection dans les générations F5 de parents mâles utilisés pour certaines descendances Ruiru 11. Batian n’est pas un enfant direct de Ruiru 11. Photographie en attente : le visuel transmis est identique à celui attribué provisoirement à Catimor (029)."
+        "art": {
+          "file": "/herbarium/art/032_batian.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       },
       "cupPotential": {
         "text": "Très bon potentiel qualitatif à haute altitude selon WCR. Aucun descripteur universel ne peut être garanti.",
@@ -3285,7 +3385,13 @@
       "sources": [
         "w_evaluna"
       ],
-      "controversy": "Le manuscrit attribue à Evaluna un autre pedigree ; les parents WCR sont retenus comme proposition documentée."
+      "controversy": "Le manuscrit attribue à Evaluna un autre pedigree ; les parents WCR sont retenus comme proposition documentée.",
+      "collectible": {
+        "number": "067",
+        "edition": "Origines",
+        "finish": "reverse",
+        "note": "Naryelis × accession éthiopienne ET06 (CATIE). Sélection et diffusion en 2010 dans le cadre du programme CIRAD–PROMECAFE–CATIE. Photo en attente : photographie fournie identique à celle de Starmaya (028), avec recadrage."
+      }
     },
     {
       "id": "fronton",
@@ -3342,7 +3448,22 @@
       "sources": [
         "w_ihcafe-90",
         "w_t5175"
-      ]
+      ],
+      "collectible": {
+        "number": "074",
+        "edition": "Origines",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/074_ihcafe_90.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "ipr-103",
@@ -3416,7 +3537,22 @@
         "w_t5175",
         "w_T8667"
       ],
-      "controversy": "Deux populations de sélection citées par WCR pour Lempira ; le fond Catimor est établi, le matériel immédiat reste à vérifier."
+      "controversy": "Deux populations de sélection citées par WCR pour Lempira ; le fond Catimor est établi, le matériel immédiat reste à vérifier.",
+      "collectible": {
+        "number": "068",
+        "edition": "Origines",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/068_lempira.webp",
+          "position": "47% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "mibirizi",
@@ -3572,7 +3708,22 @@
       "note": "Matériel ancien rattaché à Typica, introduit de Jamaïque au Malawi en 1878, puis en Ouganda en 1910.",
       "sources": [
         "w_nyasaland"
-      ]
+      ],
+      "collectible": {
+        "number": "064",
+        "edition": "Origines",
+        "finish": "vintage",
+        "art": {
+          "file": "/herbarium/art/064_nyasaland.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "oro-azteca",
@@ -3598,7 +3749,22 @@
           "value": "Sensible",
           "source": "w_oro-azteca"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "069",
+        "edition": "Origines",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/069_oro_azteca.webp",
+          "position": "50% 55%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "paraiso",
@@ -3630,7 +3796,23 @@
           "value": "Résistance ségrégante",
           "source": "w_paraiso"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "073",
+        "edition": "Origines",
+        "finish": "reverse",
+        "name": "Paraíso MG H419-1",
+        "art": {
+          "file": "/herbarium/art/073_paraiso.webp",
+          "position": "52% 55%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "pop3303-21",
@@ -4549,7 +4731,22 @@
           "value": "9–10 q/ha de café marchand",
           "source": "eth_diversity2017"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "070",
+        "edition": "Origines",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/070_74158.webp",
+          "position": "50% 48%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "sende",
@@ -5991,7 +6188,23 @@
           "value": "Tolérance relative",
           "source": "w_xanh-lun"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "079",
+        "edition": "Canephora",
+        "finish": "reverse",
+        "name": "Xanh Lun (TS5)",
+        "art": {
+          "file": "/herbarium/art/079_xanh_lun.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "perdenia",
@@ -6234,7 +6447,22 @@
           "value": "Semences",
           "source": "incaper_tech"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "078",
+        "edition": "Canephora",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/078_emcaper_8151.webp",
+          "position": "45% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "diamante-es8112",
@@ -6313,7 +6541,22 @@
           "value": "Uniforme",
           "source": "incaper_tech"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "075",
+        "edition": "Canephora",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/075_marilandia_es_8143.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "caturra-chiroso",
@@ -6580,7 +6823,13 @@
           "value": "Intermédiaire",
           "source": "incaper_tech"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "076",
+        "edition": "Canephora",
+        "finish": "emboss",
+        "note": "Cultivar à maturation intermédiaire. Photo en attente : fichier fourni identique à Diamante ES8112 (059)."
+      }
     },
     {
       "id": "centenaria-es8132",
@@ -6607,7 +6856,22 @@
           "value": "Tardive",
           "source": "incaper_tech"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "077",
+        "edition": "Canephora",
+        "finish": "gold",
+        "art": {
+          "file": "/herbarium/art/077_centenaria_es8132.webp",
+          "position": "50% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "emcapa-8111",
@@ -6920,7 +7184,22 @@
           "text": "Programme mexicain contemporain des sélections compactes brésiliennes ; les parents sont décrits dans l’historique de Catuaí du catalogue WCR.",
           "source": "w_catuai"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "071",
+        "edition": "Origines",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/071_garnica.webp",
+          "position": "55% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "kona-typica",
@@ -6934,7 +7213,22 @@
       "note": "Matériel de type Typica cité dans le chapitre 1 de Tasse imparfaite. Le nom Kona désigne aussi une provenance géographique ; identité individuelle et historique à recouper.",
       "sources": [
         "book"
-      ]
+      ],
+      "collectible": {
+        "number": "072",
+        "edition": "Origines",
+        "finish": "gold",
+        "art": {
+          "file": "/herbarium/art/072_kona_typica.webp",
+          "position": "50% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "741",

@@ -92,3 +92,8 @@ Dix fiches de l’atlas complétées avec les métadonnées de collection 030–
 ### V21 : lots 09 à 12
 
 Cartes 040–059 sur les entrées existantes de l’atlas, 15 Arabica et 5 Canephora. Dix-neuf WebP originaux, dimension maximale 1000 px ; Anacafé 14 (043) reste en illustration symbolique en raison d'un fichier identique à la photo source Catimor. Batian (032) reste à compléter. Filigrane Sweet Maria’s conservé dans le fichier Maracaturra ; attribution et droits à confirmer. Les quatre Full Art utilisent le mécanisme de masque existant, avec tracés propres et zone verte pour Milenio (cerises immatures sur la photo). Ajustements ciblés des titres longs. Pas de nouveau profil sensoriel ou indice de rareté inventé ; données scientifiques et cartes 001–039 conservées. Préversion #13 uniquement.
+
+
+### V22 : lots 13 à 16
+
+Cartes 060–079, données des fiches de l'atlas conservées. Nouvelle photo distincte pour Batian (032), sans changement de finition. Dix-neuf WebP originaux optimisés à 1000 px maximum. Anacafé 14 (043) reste en attente : le nouveau fichier reproduit la photo Catimor (029). Evaluna (067) et Jequitibá ES8122 (076) restent symboliques : leurs fichiers reproduisent respectivement Starmaya (028) et Diamante ES8112 (059). Comparaison des fichiers et des points caractéristiques visuels, y compris recadrages. Attributions à confirmer. Nyasaland reçoit la finition archive proposée, sans changement de Vitória. Quatre nouveaux Full Art avec masques du composant existant et tracés adaptés ; contrôle visuel restant. Aucun visuel généré, aucune nouvelle information scientifique déduite des photos. Droits et crédits en attente. Préversion #13 uniquement.

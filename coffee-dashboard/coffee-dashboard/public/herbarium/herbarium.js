@@ -1,2 +1,2 @@
-import { mountCards } from '/atlas-genetique/atlas-cards.js?v=21';
-const res=await fetch('/atlas-genetique/data.json?v=21');if(!res.ok)throw Error('Herbarium indisponible');mountCards(document.querySelector('#herbarium'),await res.json(),id=>{location.href='/atlas-genetique/?cultivar='+encodeURIComponent(id)+'#detail'});
+import { mountCards } from '/atlas-genetique/atlas-cards.js?v=22';
+const res=await fetch('/atlas-genetique/data.json?v=22');if(!res.ok)throw Error('Herbarium indisponible');mountCards(document.querySelector('#herbarium'),await res.json(),id=>{location.href='/atlas-genetique/?cultivar='+encodeURIComponent(id)+'#detail'});
