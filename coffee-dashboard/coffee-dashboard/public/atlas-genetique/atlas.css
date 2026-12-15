@@ -76,3 +76,16 @@
 .herbarium-page .tcg-card[data-cultivar="nyasaland"][data-finish=vintage]{background:linear-gradient(145deg,#8b8374,#d8d1c2 22%,#a39c90 52%,#e0d9c9 80%,#918575);border-color:#918575;box-shadow:0 6px 15px #39312633,inset 0 0 0 1px #e9e3d6}
 .herbarium-page .tcg-card:is([data-cultivar="bourbon-mayaguez-71"],[data-cultivar="paraiso"],[data-cultivar="marilandia-es-8143"],[data-cultivar="jequitiba-es8122"],[data-cultivar="centenaria-es8132"]) h3{font-size:min(8.7cqi,43px);white-space:nowrap;overflow-wrap:normal}
 .herbarium-page .tcg-card:is([data-cultivar="hybride-de-timor"],[data-cultivar="jackson-2-1257"],[data-cultivar="esperanza"],[data-cultivar="emcaper-8151"],[data-cultivar="xanh-lun"]) h3{font-size:min(10.3cqi,51px);white-space:nowrap;overflow-wrap:normal}
+
+/* V26 · Emboss: biseau optique dynamique, sans foil coloré ni changement de photo. */
+.herbarium-page .tcg-card[data-finish=emboss]{--emboss-dx:1px;--emboss-dy:1px;background:#d9cbb6;border-color:#a79881}
+.herbarium-page .tcg-card[data-finish=emboss] :is(.tcg-face,.tcg-back){box-shadow:inset 2px 2px 2px #fff9,inset -2px -2px 3px #69533d66,inset 0 0 0 4px #c5b29888}
+.herbarium-page .tcg-card[data-finish=emboss] h3{text-shadow:calc(-1 * var(--emboss-dx)) calc(-1 * var(--emboss-dy)) 1px #fff9,var(--emboss-dx) var(--emboss-dy) 1px #58483599}
+.herbarium-page .tcg-card[data-finish=emboss] .tcg-art{border:1px solid #8e7d65;box-shadow:0 2px 3px #53402d60,0 -1px 1px #fff9}
+.herbarium-page .tcg-card[data-finish=emboss] .tcg-art svg{filter:drop-shadow(1px 1px 1px #423b2a66) drop-shadow(-1px -1px 0 #fff8)}
+.herbarium-page .tcg-card[data-finish=emboss] .tcg-emboss-relief{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;z-index:1;opacity:.85}
+.herbarium-page .tcg-card[data-finish=emboss].tcg-full-art .tcg-face>.tcg-emboss-relief{position:absolute;z-index:-2}
+.herbarium-page .tcg-card[data-finish=emboss] .tcg-shine{display:none!important}
+.herbarium-page .tcg-card[data-finish=emboss] .tcg-foot{border-top:1px solid #a7988177;padding-top:2px;text-shadow:0 -1px #fff9}
+.herbarium-page .tcg-card:is([data-cultivar="nayarita"],[data-cultivar="caripe-criollo"],[data-cultivar="harar-rwanda"]) h3{font-size:min(10cqi,50px);overflow-wrap:normal;white-space:nowrap}
+.herbarium-page .tcg-card[data-cultivar="naro-kituza-robusta-1"] h3{font-size:clamp(15px,9cqi,43px);line-height:1.04;overflow-wrap:normal}

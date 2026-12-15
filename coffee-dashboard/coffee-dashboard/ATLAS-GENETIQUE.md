@@ -121,3 +121,8 @@ Tous les matériels photographiques ont un historique développé. Les champs d�
 ### V26 : lots 17 à 20
 
 20 nouvelles entrées 080–099, 17 photos originales optimisées. 99 cartes, 96 photographiques. Catisic : filigrane Dreamstime, photo non publiée ; IPR 103 : photo nommée IPR 103 portant le panneau IPR-107, employée pour 088, fichier nommé IPR 107 non attribué ; BRS 2299 : doublon exact du fichier BRS Ouro Preto, photo non publiée. BP 534 et BP 939 gardent les finitions Holo et Mat convenues malgré les noms de fichier vintage. Les 79 métadonnées précédentes et les données scientifiques ne changent pas. Crédits et droits en attente, PR #13 uniquement.
+
+
+### V26 : relief Emboss et Full Art
+
+Emboss : nouveau module canvas à résolution bornée, hauteur approximée par chrominance/luminance, lumière directionnelle pilotée par le pointeur, relief statique au repos, biseau des cadres et des titres. Les photographies restent inchangées ; aucun rendu IA. 17 cartes Emboss au total, dont 16 avec photo. Le module a été vérifié syntaxiquement et par un test de réponse à l’éclairage sur données synthétiques ; rendu réel à vérifier. Les quatre nouveaux Full Art reprennent le masque de foil existant. Ajustements ciblés des nouveaux titres longs.
