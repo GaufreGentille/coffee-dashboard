@@ -116,3 +116,8 @@ Enrichissement à partir des notices WCR, des sources déjà indexées, de Cenic
 {"history":117,"agronomy":157,"agronomyFields":514,"cup":90,"withContext":216,"cardHistory":79,"cardCount":79}
 
 Tous les matériels photographiques ont un historique développé. Les champs détaillés WCR de rendement et de potentiel de tasse priment sur les résumés lorsque ceux-ci divergent ; IAPAR 59 et Paraíso : divergence de productivité explicitée. Compléments sur Rume Sudan, Limani, S4808, KP423, sélections éthiopiennes et notices Herbarium. Les observations sensorielles de lots ou d’essais ne sont pas assimilées à des arômes génétiques. Aucun changement de métadonnées des cartes ni du graphe.
+
+
+### V26 : lots 17 à 20
+
+20 nouvelles entrées 080–099, 17 photos originales optimisées. 99 cartes, 96 photographiques. Catisic : filigrane Dreamstime, photo non publiée ; IPR 103 : photo nommée IPR 103 portant le panneau IPR-107, employée pour 088, fichier nommé IPR 107 non attribué ; BRS 2299 : doublon exact du fichier BRS Ouro Preto, photo non publiée. BP 534 et BP 939 gardent les finitions Holo et Mat convenues malgré les noms de fichier vintage. Les 79 métadonnées précédentes et les données scientifiques ne changent pas. Crédits et droits en attente, PR #13 uniquement.

@@ -2974,7 +2974,22 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection : T5296. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_t5296"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "081",
+        "edition": "Origines",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/081_cuscatleco.webp",
+          "position": "30% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "parainema",
@@ -3084,7 +3099,22 @@
           "text": "Matériel du fonds Sarchimor diffusé à Porto Rico. Le catalogue WCR permet de distinguer sa morphologie et son potentiel de tasse de ceux des autres sélections Sarchimor, mais sa diffusion et son identité fine restent moins documentées.",
           "source": "w_limani"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "083",
+        "edition": "Origines",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/083_limani.webp",
+          "position": "66% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "iapar-59",
@@ -3357,7 +3387,22 @@
           "value": "Récolte mécanisée possible",
           "source": "w_ipr-107"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "088",
+        "edition": "Origines",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/088_ipr_107.webp",
+          "position": "50% 66%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "centroamericano",
@@ -3799,6 +3844,21 @@
       "cupPotential": {
         "text": "Très bon potentiel au-delà de 1 300 m dans le contexte du catalogue. Cette appréciation ne définit pas un profil aromatique constant.",
         "source": "w_h3"
+      },
+      "collectible": {
+        "number": "085",
+        "edition": "Origines",
+        "finish": "prism",
+        "art": {
+          "file": "/herbarium/art/085_h3.webp",
+          "position": "65% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       }
     },
     {
@@ -4090,7 +4150,22 @@
           "text": "Le caractère adaptation est renseigné pour ce matériel : Agroforesterie. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_ab3"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "090",
+        "edition": "Origines",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/090_ab3_java.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "anacafe-14",
@@ -4254,7 +4329,22 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection : Typica. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_bpl10"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "091",
+        "edition": "Origines",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/091_bpl10_java.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "caripe-criollo",
@@ -4290,7 +4380,22 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection : Typica. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_caripe"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "092",
+        "edition": "Origines",
+        "finish": "gold",
+        "art": {
+          "file": "/herbarium/art/092_caripe_criollo.webp",
+          "position": "50% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "catigua-mg2",
@@ -4442,7 +4547,13 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Sélection : T8667. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_T8667"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "082",
+        "edition": "Origines",
+        "finish": "holo",
+        "note": "Sélection généalogique ISIC/PROMECAFE ; matériel Catimor adapté aux sols acides. Photo en attente : le fichier fourni porte un filigrane Dreamstime ; autorisation de réutilisation à vérifier."
+      }
     },
     {
       "id": "costa-rica-95",
@@ -4709,7 +4820,22 @@
           "text": "Le caractère rouille et cbd est renseigné pour ce matériel : Sensible. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_harar-rwanda"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "093",
+        "edition": "Origines",
+        "finish": "reverse",
+        "art": {
+          "file": "/herbarium/art/093_harar_rwanda.webp",
+          "position": "50% 48%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "ihcafe-90",
@@ -4815,7 +4941,13 @@
           "value": "Élevée dès les premières récoltes",
           "source": "w_ipr-103"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "087",
+        "edition": "Origines",
+        "finish": "mat",
+        "note": "Catuaí Vermelho IAC 99 × Icatu nain. Sélection IAC puis IDR-Paraná. Photo en attente : le fichier nommé IPR 103 présente une pancarte IPR-107. Le second fichier nommé IPR 107 n'identifie pas le cultivar."
+      }
     },
     {
       "id": "kartika-1",
@@ -4852,7 +4984,22 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : HDT 832/1 ; Croisement suivi de sélection : Caturra. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_kartika-1"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "089",
+        "edition": "Origines",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/089_kartika_1.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "kp423",
@@ -4900,7 +5047,22 @@
           "text": "Les sélections dans le matériel Kent introduit en Afrique orientale ont donné KP423 à la station de Lyamungu, en Tanzanie. La diffusion remonte aux années 1940, puis le matériel a gagné l’Ouganda, où il conserve une importance agricole.",
           "source": "w_kp423"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "094",
+        "edition": "Origines",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/094_kp423.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "lempira",
@@ -5175,7 +5337,23 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement F1 : Naryelis ; Croisement F1 : ET26. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_nayarita"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "086",
+        "edition": "Origines",
+        "finish": "gold",
+        "name": "Nayarita (EC19)",
+        "art": {
+          "file": "/herbarium/art/086_nayarita.webp",
+          "position": "50% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "nyasaland",
@@ -5842,7 +6020,22 @@
           "text": "Le caractère rouille est renseigné pour ce matériel : Forte sensibilité. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_venecia"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "084",
+        "edition": "Origines",
+        "finish": "reverse",
+        "art": {
+          "file": "/herbarium/art/084_venecia.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "laurina",
@@ -6394,7 +6587,22 @@
           "text": "La composition est dynamique : la sélection de nouvelles lignées et le retrait de composants permettent de faire évoluer le cultivar sans l’assimiler à un génotype unique.",
           "source": "cen_colombia_mix"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "080",
+        "edition": "Origines",
+        "finish": "gold",
+        "art": {
+          "file": "/herbarium/art/080_colombia.webp",
+          "position": "50% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "icatu",
@@ -6894,7 +7102,22 @@
           "text": "Le caractère altitude de référence est renseigné pour ce matériel : 400–900 m. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_bp-534"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "095",
+        "edition": "Canephora",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/095_bp_534.webp",
+          "position": "50% 65%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "bp-936",
@@ -7014,7 +7237,22 @@
           "text": "Matériel d’origine ou relation signalée dans la documentation : Croisement suivi de sélection : BP 42 ; Croisement suivi de sélection : SA 1366. Les relations proposées ne valent pas preuve génétique.",
           "source": "w_bp-939"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "096",
+        "edition": "Canephora",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/096_bp_939.webp",
+          "position": "50% 65%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "brs-1216",
@@ -7183,7 +7421,13 @@
           "text": "Le génotypage a mis en évidence une hybridation entre matériels Conilon et Robusta. Le clone a ensuite été enregistré individuellement, en dehors du cultivar polyclonal Ouro Preto.",
           "source": "w_brs-2299"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "097",
+        "edition": "Canephora",
+        "finish": "emboss",
+        "note": "Clone sélectionné en 1998 en Rondônia ; évalué sur huit récoltes. Composant de BRS Ouro Preto selon WCR. Photo en attente : le fichier fourni est identique à la photographie de BRS Ouro Preto (058)."
+      }
     },
     {
       "id": "brs-2314",
@@ -7309,7 +7553,22 @@
           "text": "Le caractère grains est renseigné pour ce matériel : Grosse taille recherchée. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_brs-2336"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "098",
+        "edition": "Canephora",
+        "finish": "reverse",
+        "art": {
+          "file": "/herbarium/art/098_brs_2336.webp",
+          "position": "60% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "brs-2357",
@@ -7818,7 +8077,23 @@
           "text": "Le clone KR1 est diffusé en Ouganda par le programme de sélection NARO-Kituza. Sa résistance à la trachéomycose constitue un critère central de sélection ; les résultats de rendement sont propres à ce clone et aux essais.",
           "source": "w_kr-1"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "099",
+        "edition": "Canephora",
+        "finish": "gold",
+        "name": "NARO-Kituza Robusta 1 (KR1)",
+        "art": {
+          "file": "/herbarium/art/099_naro_kituza_robusta_1.webp",
+          "position": "50% 50%",
+          "layout": "full-art",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
+      }
     },
     {
       "id": "naro-kituza-robusta-2",
