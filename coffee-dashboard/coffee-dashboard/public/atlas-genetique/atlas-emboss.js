@@ -25,13 +25,13 @@ export function createEmboss(photo) {
       const a=similarity*(j===0&&k===0?4:1);
       sum+=rawHeight[q]*a;total+=a;
     }
-    smooth[i]=rawHeight[i]*.94+.06*sum/Math.max(total,1);
+    smooth[i]=rawHeight[i]*.92+.08*sum/Math.max(total,1);
   }
   for(let x=0;x<w;x++){smooth[x]=rawHeight[x];smooth[(h-1)*w+x]=rawHeight[(h-1)*w+x];}
   for(let y=0;y<h;y++){smooth[y*w]=rawHeight[y*w];smooth[y*w+w-1]=rawHeight[y*w+w-1];}
   const gx=new Float32Array(n),gy=new Float32Array(n);
   for(let y=1;y<h-1;y++)for(let x=1;x<w-1;x++){
-    const i=y*w+x,dx=(smooth[i+1]-smooth[i-1])*3.1,dy=(smooth[i+w]-smooth[i-w])*3.1;
+    const i=y*w+x,dx=(smooth[i+1]-smooth[i-1])*5.2,dy=(smooth[i+w]-smooth[i-w])*5.2;
     const inv=1/Math.sqrt(1+dx*dx+dy*dy);gx[i]=dx*inv;gy[i]=dy*inv;
   }
   const out=ctx.createImageData(w,h),p=out.data;let lastX=Infinity,lastY=Infinity;
@@ -40,10 +40,10 @@ export function createEmboss(photo) {
     const lx=-.65+x*2.6,ly=-.82+y*2.6;
     for(let i=0;i<n;i++){
       const slope=gx[i]*lx+gy[i]*ly;
-      const shade=Math.max(-1,Math.min(1,slope*1.1));
+      const shade=Math.max(-1,Math.min(1,slope*1.8));
       const v=shade>=0?255:12,j=i*4;p[j]=p[j+1]=p[j+2]=v;
       // Aucun halo en dehors du masque; ombres plus légères que les reflets.
-      p[j+3]=Math.round(255*Math.abs(shade)*Math.pow(weight[i],1.6)*(shade>=0?.24:.16));
+      p[j+3]=Math.round(255*Math.abs(shade)*weight[i]*(shade>=0?.48:.32));
     }
     ctx.putImageData(out,0,0);
   }
