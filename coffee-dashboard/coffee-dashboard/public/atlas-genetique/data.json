@@ -2930,8 +2930,7 @@
           "source": null,
           "rights": "pending",
           "enabled": false,
-          "preview": false,
-          "pendingUpload": true
+          "preview": true
         }
       }
     },
@@ -5781,8 +5780,7 @@
           "source": null,
           "rights": "pending",
           "enabled": false,
-          "preview": false,
-          "pendingUpload": true
+          "preview": true
         }
       }
     },
@@ -5927,8 +5925,7 @@
           "source": null,
           "rights": "pending",
           "enabled": false,
-          "preview": false,
-          "pendingUpload": true
+          "preview": true
         }
       }
     },
@@ -6049,8 +6046,7 @@
           "source": null,
           "rights": "pending",
           "enabled": false,
-          "preview": false,
-          "pendingUpload": true
+          "preview": true
         }
       }
     },
@@ -6109,8 +6105,7 @@
           "source": null,
           "rights": "pending",
           "enabled": false,
-          "preview": false,
-          "pendingUpload": true
+          "preview": true
         }
       }
     },
@@ -9166,8 +9161,7 @@
           "source": null,
           "rights": "pending",
           "enabled": false,
-          "preview": false,
-          "pendingUpload": true
+          "preview": true
         }
       }
     },
@@ -9768,8 +9762,7 @@
           "source": null,
           "rights": "pending",
           "enabled": false,
-          "preview": false,
-          "pendingUpload": true
+          "preview": true
         }
       }
     },
@@ -10637,8 +10630,7 @@
           "source": null,
           "rights": "pending",
           "enabled": false,
-          "preview": false,
-          "pendingUpload": true
+          "preview": true
         }
       }
     },
@@ -10814,8 +10806,7 @@
           "source": null,
           "rights": "pending",
           "enabled": false,
-          "preview": false,
-          "pendingUpload": true
+          "preview": true
         }
       }
     },
@@ -10875,8 +10866,7 @@
           "source": null,
           "rights": "pending",
           "enabled": false,
-          "preview": false,
-          "pendingUpload": true,
+          "preview": true,
           "indicative": true
         }
       }
@@ -10942,8 +10932,7 @@
           "source": null,
           "rights": "pending",
           "enabled": false,
-          "preview": false,
-          "pendingUpload": true
+          "preview": true
         }
       }
     },
@@ -10979,8 +10968,7 @@
           "source": null,
           "rights": "pending",
           "enabled": false,
-          "preview": false,
-          "pendingUpload": true
+          "preview": true
         }
       }
     },
@@ -11090,8 +11078,7 @@
           "source": null,
           "rights": "pending",
           "enabled": false,
-          "preview": false,
-          "pendingUpload": true
+          "preview": true
         }
       }
     },
@@ -11131,8 +11118,7 @@
           "source": null,
           "rights": "pending",
           "enabled": false,
-          "preview": false,
-          "pendingUpload": true
+          "preview": true
         }
       }
     },
@@ -11168,8 +11154,7 @@
           "source": null,
           "rights": "pending",
           "enabled": false,
-          "preview": false,
-          "pendingUpload": true
+          "preview": true
         }
       }
     },
@@ -11958,8 +11943,7 @@
           "source": null,
           "rights": "pending",
           "enabled": false,
-          "preview": false,
-          "pendingUpload": true
+          "preview": true
         }
       }
     },
