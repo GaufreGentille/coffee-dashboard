@@ -4567,7 +4567,17 @@
         "number": "082",
         "edition": "Origines",
         "finish": "holo",
-        "note": "Sélection généalogique ISIC/PROMECAFE ; matériel Catimor adapté aux sols acides. Photo en attente : le fichier fourni porte un filigrane Dreamstime ; autorisation de réutilisation à vérifier."
+        "note": "Sélection généalogique ISIC/PROMECAFE ; matériel Catimor adapté aux sols acides. Le visuel fourni porte un filigrane Dreamstime ; identification et licence à vérifier avant toute publication définitive.",
+        "art": {
+          "file": "/herbarium/art/082_catisic.jpg",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       }
     },
     {
@@ -4991,7 +5001,17 @@
         "number": "087",
         "edition": "Origines",
         "finish": "mat",
-        "note": "Catuaí Vermelho IAC 99 × Icatu nain. Sélection IAC puis IDR-Paraná. Photo en attente : le fichier nommé IPR 103 présente une pancarte IPR-107. Le second fichier nommé IPR 107 n'identifie pas le cultivar."
+        "note": "Catuaí Vermelho IAC 99 × Icatu nain. Sélection IAC puis IDR-Paraná. Nouvelle photographie fournie comme IPR 103 ; identification et droits à confirmer. L’ancienne photographie avec panneau IPR-107 est écartée.",
+        "art": {
+          "file": "/herbarium/art/087_ipr_103.webp",
+          "position": "66% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       }
     },
     {
@@ -7531,7 +7551,17 @@
         "number": "097",
         "edition": "Canephora",
         "finish": "emboss",
-        "note": "Clone sélectionné en 1998 en Rondônia ; évalué sur huit récoltes. Composant de BRS Ouro Preto selon WCR. Photo en attente : le fichier fourni est identique à la photographie de BRS Ouro Preto (058)."
+        "note": "Clone sélectionné en 1998 en Rondônia ; évalué sur huit récoltes. Composant de BRS Ouro Preto selon WCR. Visuel indicatif fourni comme BRS 2299, potentiellement identique à la photographie de BRS Ouro Preto (058) ; attribution au clone et droits à vérifier.",
+        "art": {
+          "file": "/herbarium/art/097_brs_2299.webp",
+          "position": "50% 55%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        }
       }
     },
     {
@@ -7827,7 +7857,23 @@
           "text": "Le caractère maturation est renseigné pour ce matériel : Uniforme. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_brs-3193"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "130",
+        "edition": "Canephora",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/130_brs_3193.webp",
+          "position": "50% 58%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "note": "Sélection de 1998. Testé avec les clones de BRS Ouro Preto mais non retenu dans sa composition. Parents individuels inconnus. Panneau Embrapa BRS 3193 visible ; crédit et droits de la photographie à vérifier."
+      }
     },
     {
       "id": "brs-3210",
@@ -7870,7 +7916,23 @@
           "text": "Le caractère adaptation est renseigné pour ce matériel : Amazonie occidentale. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_brs-3210"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "131",
+        "edition": "Canephora",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/131_brs_3210.webp",
+          "position": "56% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "note": "Sélection de 2001 en Rondônia, issue de pollinisation naturelle entre matériels Conilon et Robusta. Panneau Embrapa BRS 3210 visible ; crédit et droits de la photographie à vérifier."
+      }
     },
     {
       "id": "brs-3213",
@@ -7913,7 +7975,23 @@
           "text": "Le caractère compatibilité est renseigné pour ce matériel : Groupe III selon WCR ; associer des clones I et II. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_brs-3213"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "132",
+        "edition": "Canephora",
+        "finish": "gold",
+        "art": {
+          "file": "/herbarium/art/132_brs_3213.webp",
+          "position": "38% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "note": "Origine rapportée : pollinisation naturelle entre Conilon et Robusta ; parents non individualisés. Panneau Embrapa BRS 3213 visible ; crédit et droits de la photographie à vérifier."
+      }
     },
     {
       "id": "brs-3220",
@@ -8032,7 +8110,23 @@
           "text": "Le caractère port est renseigné pour ce matériel : Compact. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_inifap-00-24"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "133",
+        "edition": "Canephora",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/133_inifap_00_24.jpg",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "note": "Port compact ; adapté à la côte du Chiapas. Parenté directe non établie dans cette notice. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+      }
     },
     {
       "id": "inifap-00-28",
@@ -8069,7 +8163,23 @@
           "text": "Le caractère port est renseigné pour ce matériel : Haut. Ce repère concerne la notice du sélectionneur ou l’essai cité ; il ne permet pas de prédire une performance dans tous les milieux.",
           "source": "w_inifap-00-28"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "134",
+        "edition": "Canephora",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/134_inifap_00_28.avif",
+          "position": "62% 55%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "note": "Port haut, fruits et feuilles développés. Parenté directe non établie dans cette notice. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+      }
     },
     {
       "id": "inifap-95-9",
@@ -10935,6 +11045,22 @@
       "cupPotential": {
         "text": "Le matériel a été inclus dans une comparaison de qualité physique et de tasse sur deux sites d’Amhara. L’étude ne permet pas de lui attribuer une signature aromatique universelle.",
         "source": "eth_cup2020"
+      },
+      "collectible": {
+        "number": "120",
+        "edition": "Origines",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/120_741.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Gera, Jimma. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
       }
     },
     {
@@ -10980,7 +11106,23 @@
           "text": "Dans le programme éthiopien, 744 est recensé pour une diffusion en 1979/80. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_diversity2017"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "121",
+        "edition": "Origines",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/121_744.webp",
+          "position": "56% 45%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Washi, Kaffa. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+      }
     },
     {
       "id": "7440",
@@ -11097,7 +11239,23 @@
           "text": "Dans le programme éthiopien, 7454 est recensé pour une diffusion en 1980/81. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_diversity2017"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "122",
+        "edition": "Origines",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/122_7454.webp",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Washi, Kaffa. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+      }
     },
     {
       "id": "7487",
@@ -11142,7 +11300,23 @@
           "text": "Dans le programme éthiopien, 7487 est recensé pour une diffusion en 1980/81. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_diversity2017"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "123",
+        "edition": "Origines",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/123_7487.jpg",
+          "position": "52% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Washi, Kaffa. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+      }
     },
     {
       "id": "74140",
@@ -11187,7 +11361,23 @@
           "text": "Dans le programme éthiopien, 74140 est recensé pour une diffusion en 1978/79. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_diversity2017"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "124",
+        "edition": "Origines",
+        "finish": "vintage",
+        "art": {
+          "file": "/herbarium/art/124_74140.jpg",
+          "position": "50% 48%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Metu, Illubabor. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+      }
     },
     {
       "id": "74148",
@@ -11234,7 +11424,23 @@
           "text": "Dans le programme éthiopien, 74148 est recensé pour une diffusion en 1979/80. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_diversity2017"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "125",
+        "edition": "Origines",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/125_74148.jpg",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Metu, Illubabor. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+      }
     },
     {
       "id": "74165",
@@ -11279,7 +11485,23 @@
           "text": "Dans le programme éthiopien, 74165 est recensé pour une diffusion en 1978/79. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_diversity2017"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "126",
+        "edition": "Origines",
+        "finish": "holo",
+        "art": {
+          "file": "/herbarium/art/126_74165.jpg",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Metu, Illubabor. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+      }
     },
     {
       "id": "754",
@@ -11324,7 +11546,23 @@
           "text": "Dans le programme éthiopien, 754 est recensé pour une diffusion en 1980/81. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_diversity2017"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "127",
+        "edition": "Origines",
+        "finish": "reverse",
+        "art": {
+          "file": "/herbarium/art/127_754.jpg",
+          "position": "50% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Wush Wush, Kaffa. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+      }
     },
     {
       "id": "75227",
@@ -11369,7 +11607,23 @@
           "text": "Dans le programme éthiopien, 75227 est recensé pour une diffusion en 1980/81. Le matériel est issu du réservoir local de diversité ; son rattachement à un groupe génétique plus fin nécessite des données propres à l’accession.",
           "source": "eth_diversity2017"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "128",
+        "edition": "Origines",
+        "finish": "mat",
+        "art": {
+          "file": "/herbarium/art/128_75227.jpg",
+          "position": "50% 45%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Gera, Jimma. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+      }
     },
     {
       "id": "dessu",
@@ -11394,7 +11648,23 @@
           "text": "Utilisation ou rattachement documenté dans l’atlas : Ababuna (croisement) ; Melko CH2 (croisement). Les caractères des matériels dérivés ne peuvent pas être attribués automatiquement au matériel d’origine.",
           "source": "eth_breeding2021"
         }
-      ]
+      ],
+      "collectible": {
+        "number": "129",
+        "edition": "Origines",
+        "finish": "emboss",
+        "art": {
+          "file": "/herbarium/art/129_dessu.jpg",
+          "position": "52% 50%",
+          "layout": "botanical",
+          "credit": null,
+          "source": null,
+          "rights": "pending",
+          "enabled": false,
+          "preview": true
+        },
+        "note": "Matériel du programme JARC/EIAR utilisé dans les hybrides Ababuna et Melko CH2. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+      }
     },
     {
       "id": "7395",
