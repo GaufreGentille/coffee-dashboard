@@ -60,3 +60,7 @@ Décision de Raph : Commune 74 %, Argentique 10 %, Holo 7 %, Emboss 5 %, Full Ar
 
 ## Atelier 11 · Album personnel
 Moteur de cartes original partagé (`atlas-cards.js`), rendu isolé dans un composant web Shadow DOM pour ne pas modifier la CSS du site React. 12 cartes/page, emplacements manquants sans charger les photos, clic sur carte possédée = agrandissement puis verso et lien scientifique disponibles. Quantités et doubles visibles, recherche insensible aux accents, filtres possession/rareté, tri numéro/nom/rareté/quantité, progression par rareté et sélection saison 01. Les inventaires locaux et l'historique restent inchangés. Aucun changement de loot, de visuel des cartes, de moteur d'ouverture ou de base Supabase. Lien `/?kohidex=collection`.
+
+
+## Atelier 12 · Missions et succès
+Prototype local : quiz café hebdomadaire (3/3), mission atlas hebdomadaire (1/1), rotation de quatre semaines sur lundi Europe/Paris, code de test `KOHIDEX-DEMO` à usage unique et cinq succès avec un booster chacun. Validation locale à partir des réponses et des cartes réellement possédées ; clés de récompense uniques dans le registre des boosters, aucun changement des tirages ou de l'album. Mode membre verrouillé pour ces récompenses ; le client ne constitue pas une preuve serveur. Première contribution modérée, vrais codes Twitch et événements et administration à brancher après validation Supabase. Aucun SQL appliqué.

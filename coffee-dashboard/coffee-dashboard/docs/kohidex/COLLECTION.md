@@ -23,3 +23,7 @@ Remplace les taux provisoires de l'atelier 09 : 74/10/7/5/3/1, aucune garantie s
 
 ## Recette album (atelier 11)
 Ouvrir un booster depuis l'album, vérifier les cinq exemplaires et la progression. Ajouter un booster fictif et vérifier les doubles, filtres et tris. Carte manquante = emplacement non interactif ; carte possédée = vrai rendu, agrandissement et verso consultables. Vérifier la loupe, Échap, retour au focus, lien atlas, pagination (12 par page), recherche accents, mobile. Le renderer partagé est chargé en tant que module public et encapsulé dans un Shadow DOM ; aucune CSS globale d'atlas n'est appliquée à React.
+
+
+## Recette missions (atelier 12)
+En démo, réussir le quiz et la mission atlas, vérifier +1 booster chacun et refus du double crédit après actualisation ; tester une réponse fausse puis correction. Code KOHIDEX-DEMO valide une fois, les autres codes refusés. Réclamer un succès débloqué, recharger, vérifier l'idempotence. Ne pas confondre succès acquis et récompense récupérée. Le serveur devra stocker questions/corrections privées, calendrier côté serveur, tentatives plafonnées, codes hachés/expiration/quotas atomiques, validation de contribution par modération et calcul des succès à partir de l'inventaire. Aucun transfert depuis localStorage. Les RPC réelles restent à développer et tester dans le projet isolé.
