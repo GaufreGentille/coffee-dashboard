@@ -230,6 +230,8 @@ language plpgsql security definer set search_path='' as $$
 declare u uuid := kohidex_private.require_member(); p kohidex_private.packs%rowtype;
  picked text[] := array[]::text[]; chosen text; t smallint; slot integer; result jsonb;
 begin
+ -- Serialize a member's openings to prevent inventory lock-order deadlocks.
+ perform pg_catalog.pg_advisory_xact_lock(pg_catalog.hashtextextended(u::text, 701842));
  -- Serialize retries on the same pack and bind lookup to the authenticated owner.
  select * into p from kohidex_private.packs where id=p_pack and user_id=u for update;
  if not found then raise exception 'Booster introuvable' using errcode='42501'; end if;

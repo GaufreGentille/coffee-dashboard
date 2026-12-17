@@ -4,7 +4,7 @@ import { communityDb } from '../lib/communityClient'
 import './kohidex.css'
 const preview=()=>location.hostname==='deploy-preview-13--kissasoko.netlify.app'||['localhost','127.0.0.1'].includes(location.hostname)
 const enabled=import.meta.env.VITE_KOHIDEX_TEST_ENABLED==='true'
-const demoModule=()=>import(/* @vite-ignore */ '/herbarium/collection-demo.js?v=1')
+const demoModule=()=>import('../lib/kohidexDemo.mjs')
 async function rpc(name,args){const {data,error}=await communityDb.rpc(name,args);if(error)throw error;return data}
 export default function KohidexPage(){
  const {user,loading,openAuth}=useCommunityAuth(),[mode,setMode]=useState('demo'),[rows,setRows]=useState([]),[state,setState]=useState(null),[error,setError]=useState(''),[busy,setBusy]=useState(false),[selected,setSelected]=useState(null),[filter,setFilter]=useState('all'),[search,setSearch]=useState('')
