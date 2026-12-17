@@ -70,3 +70,18 @@
 .kd-celebration.is-exceptional .kd-fx-title{z-index:2;animation-duration:3.2s;letter-spacing:-.025em}
 .kd-celebration.is-exceptional .kd-fx-halo{animation-duration:2.55s;background:radial-gradient(circle,transparent 26%,#fff8e900 33%,#fff8e9a6 46%,#f2a46260 56%,#da5d1620 66%,transparent 75%)}
 @media(prefers-reduced-motion:reduce){.kd-fx-paper-canvas{display:none}}
+
+/* Atelier 09: borderless stage; fixed caption space; elongated wrapper. */
+.booster-stage{border:0;background:transparent;min-height:510px;padding:24px 12px}
+.stage-index{display:none}.stage-floor{opacity:.55}
+.booster-page #reveal-root .booster-tier{box-sizing:border-box;min-height:24px;line-height:15px;margin:9px 0 0;opacity:1;visibility:visible;transition:opacity 180ms ease}
+.booster-page #reveal-root .booster-tier.is-concealed{visibility:hidden;opacity:0}
+.booster-readout{min-height:86px}.booster-readout p{min-height:2.8em;line-height:1.4;margin:8px 0;display:grid;align-content:center}
+.pack{width:218px;height:388px}.pack-body{clip-path:polygon(0% 31.6px,8% 33.496px,15% 30.02px,23% 34.128px,33% 31.6px,43% 34.76px,54% 30.336px,65% 32.864px,77% 30.02px,89% 34.128px,100% 31.6px,100% 100%,0 100%)}
+.pack-print{inset:47px 13px 30px;gap:6px}
+.kohidex-pack-art{width:158px;height:154px;margin:4px 0 0}.kohidex-art-frame{inset:10px 6px 6px 15px}
+.kohidex-pack-art img{width:175px;height:154px;left:-9px;top:-3px}
+.physical-stack{inset:54px 12px auto;height:auto;aspect-ratio:63/88}
+.booster-stage[data-state=summary] .tcg-card{cursor:zoom-in}.booster-page .tcg-dialog .tcg-card{cursor:default}
+.booster-tier[data-tier="5"]{color:#a24512}.booster-page #reveal-root .tcg-item[data-tier="5"] .tcg-stage{filter:drop-shadow(0 0 18px #da5d1644)}
+@media(max-width:760px){.booster-stage{min-height:500px;padding:22px 10px}.booster-readout{min-height:98px}.booster-readout p{min-height:4.2em}}

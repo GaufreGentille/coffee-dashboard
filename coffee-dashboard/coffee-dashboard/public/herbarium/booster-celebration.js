@@ -66,11 +66,11 @@ export function createCelebration(stage){
   clear();if(tier<3||!target)return;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
   const bounds=stage.getBoundingClientRect(),card=target.getBoundingClientRect(),x=card.left+card.width/2-bounds.left,y=card.top+card.height/2-bounds.top;
-  const exceptional=tier===4,scale=Math.min(1,Math.max(.55,bounds.width/620));
+  const exceptional=tier===5,scale=Math.min(1,Math.max(.55,bounds.width/620));
   layer=document.createElement('div');layer.className='kd-celebration '+(exceptional?'is-exceptional':'is-very-rare');layer.setAttribute('aria-hidden','true');
   layer.style.setProperty('--fx-x',x+'px');layer.style.setProperty('--fx-y',y+'px');layer.style.setProperty('--fx-radius',Math.max(120,card.width*.86)+'px');
   const halo=document.createElement('div');halo.className='kd-fx-halo';layer.append(halo);
-  const title=document.createElement('div');title.className='kd-fx-title';title.textContent=exceptional?'Exceptionnelle':'Très rare';layer.append(title);
+  const title=document.createElement('div');title.className='kd-fx-title';title.textContent=exceptional?'Obscure':tier===4?'Full Art':'Emboss';layer.append(title);
   if(!reduced&&exceptional){
    const canvas=document.createElement('canvas');canvas.className='kd-fx-paper-canvas';layer.insertBefore(canvas,title);
    stopCanvas=exceptionalConfetti(canvas,bounds,card,x,y);

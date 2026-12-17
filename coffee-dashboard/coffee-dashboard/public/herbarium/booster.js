@@ -1,6 +1,6 @@
 import {mountCards} from '/atlas-genetique/atlas-cards.js?v=35';
-import {drawPack,tiers,demoTier} from './booster-loot.js?v=1';
-import {createCelebration} from './booster-celebration.js?v=2';
+import {drawPack,tiers,demoTier} from './booster-loot.js?v=2';
+import {createCelebration} from './booster-celebration.js?v=3';
 const q=id=>document.getElementById(id);
 const collectionSession=new URLSearchParams(location.search).get('collection');
 const collectionMode=Boolean(collectionSession&&window.parent!==window);
@@ -13,7 +13,7 @@ function collectionDraw(){
    clearTimeout(timer);window.removeEventListener('message',receive);
    if(event.data.error){reject(Error(event.data.error));return;}
    const pulls=event.data.pulls;
-   if(!Array.isArray(pulls)||pulls.length!==5||new Set(pulls.map(x=>x.id)).size!==5||pulls.some(x=>!Number.isInteger(x.tier)||x.tier<0||x.tier>4||!rows.some(r=>r.id===x.id))){reject(Error('Tirage incompatible avec le catalogue.'));return;}
+   if(!Array.isArray(pulls)||pulls.length!==5||new Set(pulls.map(x=>x.id)).size!==5||pulls.some(x=>!Number.isInteger(x.tier)||x.tier<0||x.tier>5||!rows.some(r=>r.id===x.id))){reject(Error('Tirage incompatible avec le catalogue.'));return;}
    resolve(pulls.map(x=>({row:rows.find(r=>r.id===x.id),tier:x.tier})));
   }
   window.addEventListener('message',receive);window.parent.postMessage({type:'kohidex-open',session:collectionSession,request},location.origin);
@@ -23,7 +23,7 @@ const stage=q('booster-stage'),pack=q('pack'),wrap=q('pack-wrap'),body=q('pack-b
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches, template=root.innerHTML;
 const celebration=createCelebration(stage),revealed=new Set();let forceExceptional=false;
 const testRare=q('test-exceptional');
-function testDraw(){const result=drawPack(rows,{guarantee:true});if(!result.some(p=>p.tier===4)){const candidates=rows.filter(row=>demoTier(row.id)===4&&!result.some(p=>p.row.id===row.id));if(!candidates.length)throw Error('Aucune carte exceptionnelle disponible');result[4]={row:candidates[Math.floor(Math.random()*candidates.length)],tier:4};}return result;}
+function testDraw(){const result=drawPack(rows,{guarantee:true});if(!result.some(p=>p.tier===5)){const candidates=rows.filter(row=>demoTier(row)===5&&!result.some(p=>p.row.id===row.id));if(!candidates.length)throw Error('Aucune carte exceptionnelle disponible');result[4]={row:candidates[Math.floor(Math.random()*candidates.length)],tier:5};}return result;}
 let rows=[],pulls=[],items=[],index=-1,state='sealed',opens=0,owned=new Map(),dialog=null,drag=null,progress=0,animating=false;
 const controls=[speed,guarantee,flex],ease='cubic-bezier(.22,.75,.22,1)';
 const duration=n=>reduced?1:n*Number(speed.value);
@@ -32,8 +32,8 @@ function setState(s){state=s;stage.dataset.state=s;controls.forEach(x=>x.disable
 function update(){q('session-count').textContent=opens+' ouverture(s) · '+owned.size+' carte(s) unique(s)';q('pack-count').textContent=state==='sealed'?'1':'0';q('steps').replaceChildren(...Array.from({length:5},(_,i)=>{const a=document.createElement('i');if(i<=index)a.className='done';return a}));}
 function clean(){if(dialog){dialog.remove();dialog=null;}root.innerHTML=template;items=[];}
 // One continuous SVG surface, with a matching cut on the printed body.
-const W=218,H=316,clamp=n=>Math.max(0,Math.min(1,n));
-const seam=[[0,10],[8,10.6],[15,9.5],[23,10.8],[33,10],[43,11],[54,9.6],[65,10.4],[77,9.5],[89,10.8],[100,10]].map(([x,y])=>[x*W/100,y*H/100]);
+const W=218,SEAL_REFERENCE_H=316,clamp=n=>Math.max(0,Math.min(1,n));
+const seam=[[0,10],[8,10.6],[15,9.5],[23,10.8],[33,10],[43,11],[54,9.6],[65,10.4],[77,9.5],[89,10.8],[100,10]].map(([x,y])=>[x*W/100,y*SEAL_REFERENCE_H/100]);
 const fixedShape=q('seal-fixed-shape'),fixedClip=q('seal-fixed-clip-path'),fixedCrimp=q('seal-fixed-crimp'),curlShape=q('seal-curl-shape'),curlClip=q('seal-curl-clip-path'),curlCrimp=q('seal-curl-crimp'),baseline=q('seal-curl-baseline');
 const fixedCrimpPath=Array.from({length:73},(_,i)=>'M'+(i*3+.5)+' 1v12').join(' ');fixedCrimp.setAttribute('d',fixedCrimpPath);
 let target=0,tearRAF=0,previousFrame=0,velocity=0;
@@ -88,21 +88,21 @@ async function releaseSeal(){
  if(t<1)requestAnimationFrame(frame);else{peel.style.visibility='hidden';resolve();}}requestAnimationFrame(frame);});
 }
 function sealed(){celebration.clear();revealed.clear();forceExceptional=false;testRare.hidden=collectionMode;testRare.disabled=false;clean();pulls=[];index=-1;drag=null;animating=false;setState('sealed');for(const el of [pack,top,peel,body,stack,rear]){el.getAnimations?.().forEach(a=>a.cancel());el.removeAttribute('style');}for(const c of stack.children){c.getAnimations?.().forEach(a=>a.cancel());c.removeAttribute('style');}stopTear();target=0;drawSeal(0);handle.hidden=false;handle.disabled=false;wrap.hidden=false;root.hidden=true;primary.hidden=false;primary.disabled=false;primary.textContent='Ouvrir le booster →';skip.hidden=true;reset.hidden=true;q('pack-hint').textContent='Glissez de gauche à droite pour ouvrir le paquet.';label.textContent='Votre booster est prêt.';update();}
-function renderPulls(){const before=new Set(document.querySelectorAll('.tcg-dialog'));mountCards(root,{rows:pulls.map(p=>p.row)},id=>{location.href='/atlas-genetique/?cultivar='+encodeURIComponent(id)+'#detail'});dialog=[...document.querySelectorAll('.tcg-dialog')].find(x=>!before.has(x));const grid=root.querySelector('.tcg-grid');const byId=new Map([...grid.children].map(item=>[item.querySelector('.tcg-card').dataset.cultivar,item]));items=pulls.map(({row,tier})=>{const item=byId.get(row.id);if(!item)throw Error('Carte absente du rendu');item.dataset.tier=String(tier);const tag=document.createElement('p');tag.className='booster-tier';tag.dataset.tier=String(tier);tag.textContent='Tirage · '+tiers[tier];item.append(tag);item.hidden=true;return item;});grid.replaceChildren(...items);}
+function renderPulls(){const before=new Set(document.querySelectorAll('.tcg-dialog'));mountCards(root,{rows:pulls.map(p=>p.row)},id=>{location.href='/atlas-genetique/?cultivar='+encodeURIComponent(id)+'#detail'});dialog=[...document.querySelectorAll('.tcg-dialog')].find(x=>!before.has(x));const grid=root.querySelector('.tcg-grid');const byId=new Map([...grid.children].map(item=>[item.querySelector('.tcg-card').dataset.cultivar,item]));items=pulls.map(({row,tier})=>{const item=byId.get(row.id);if(!item)throw Error('Carte absente du rendu');item.dataset.tier=String(tier);const tag=document.createElement('p');tag.className='booster-tier';tag.dataset.tier=String(tier);tag.textContent='Tirage · '+tiers[tier];item.append(tag);item.hidden=true;const card=item.querySelector('.tcg-card'),zoom=item.querySelector('.tcg-zoom');card.addEventListener('click',ev=>{if(state!=='summary')return;ev.preventDefault();ev.stopImmediatePropagation();if(dialog?.open||animating)return;item.dataset.zoomActive='true';zoom.click();},{capture:true});return item;});grid.replaceChildren(...items);if(dialog){dialog.querySelector('.tcg-dialog-flip').hidden=true;dialog.addEventListener('close',()=>{if(state==='summary')queueMicrotask(()=>{items.find(i=>i.dataset.zoomActive==='true')?.querySelector('.tcg-card')?.focus();items.forEach(i=>delete i.dataset.zoomActive);});});}}
 function cover(item){const c=document.createElement('div');c.className='card-back booster-card-cover';c.setAttribute('aria-hidden','true');c.innerHTML='<span class="kohidex-back-title">Kohidex<i>.</i></span><small class="kohidex-back-brand">KISSA SŌKO</small>';return c;}
 function makeRig(item){const stage=item.querySelector('.tcg-stage'),rig=document.createElement('div');rig.className='booster-flip-rig';stage.replaceWith(rig);rig.append(stage,cover(item));for(const side of ['left','right']){const edge=document.createElement('i');edge.className='card-edge '+side;edge.setAttribute('aria-hidden','true');rig.append(edge);}rig.style.setProperty('--edge-half',(rig.clientWidth/2)+'px');return {rig,stage};}
 async function show(i){
  if(animating)return;celebration.clear();animating=true;index=i;setState('reveal');primary.disabled=true;skip.disabled=true;
  for(const [j,item] of items.entries()){item.hidden=j!==i;item.style.transform='';}
- const item=items[i],{rig,stage:front}=makeRig(item),card=item.querySelector('.tcg-card');item.querySelector('.booster-tier').hidden=true;card.disabled=true;label.textContent='Carte '+(i+1)+' sur 5';
+ const item=items[i],{rig,stage:front}=makeRig(item),card=item.querySelector('.tcg-card');item.querySelector('.booster-tier').classList.add('is-concealed');item.querySelector('.booster-tier').setAttribute('aria-hidden','true');card.disabled=true;label.textContent='Carte '+(i+1)+' sur 5';
  // One continuous rotation of both faces. At 90° the camera sees the actual thin edge.
  try{
  await motion(item,[{transform:'translate3d(38px,85px,-90px) rotateZ(9deg) scale(.83)',opacity:'0'},{transform:'translate3d(0,-13px,18px) rotateZ(-2deg) scale(1.015)',opacity:'1',offset:.72},{transform:'translate3d(0,0,0) rotateZ(0deg) scale(1)',opacity:'1'}],430);
  await motion(rig,[{transform:'translateZ(0px) rotateY(0deg)',offset:0},{transform:'translateZ(25px) rotateY(40deg)',offset:.28},{transform:'translateZ(40px) rotateY(90deg)',offset:.5},{transform:'translateZ(22px) rotateY(146deg)',offset:.76},{transform:'translateZ(0px) rotateY(180deg)',offset:1}],850,{easing:'cubic-bezier(.42,0,.58,1)'});
- }finally{rig.replaceWith(front);card.disabled=false;item.querySelector('.booster-tier').hidden=false;animating=false;}
+ }finally{rig.replaceWith(front);card.disabled=false;item.querySelector('.booster-tier').classList.remove('is-concealed');item.querySelector('.booster-tier').removeAttribute('aria-hidden');animating=false;}
  const {row,tier}=pulls[i];revealed.add(i);if(tier>=3)celebration.play(front,tier);label.textContent='Carte '+(i+1)+' sur 5 · '+(row.collectible.name||row.name)+' · '+tiers[tier];primary.hidden=false;primary.disabled=false;primary.textContent=i===4?'Voir les cinq cartes →':'Carte suivante →';skip.hidden=i===4;skip.disabled=false;update();
 }
-async function summary(){if(animating)return;celebration.clear();const unseen=pulls.map((p,i)=>({...p,i})).filter(p=>!revealed.has(p.i)&&p.tier>=3).sort((a,b)=>b.tier-a.tier)[0];animating=true;index=4;setState('summary');primary.hidden=true;skip.hidden=true;label.textContent='Votre tirage · Cinq cartes';for(const item of items){item.hidden=false;item.querySelector('.booster-card-cover')?.remove();item.querySelector('.booster-tier').hidden=false;}await Promise.all(items.map((item,i)=>motion(item,[{transform:'translateY(25px) rotateZ('+((i-2)*5)+'deg)',opacity:'0'},{transform:'none',opacity:'1'}],380,{delay:duration(i*75)})));reset.hidden=false;animating=false;update();if(unseen){celebration.play(items[unseen.i].querySelector('.tcg-stage'),unseen.tier);}pulls.forEach((_,i)=>revealed.add(i));}
+async function summary(){if(animating)return;celebration.clear();const unseen=pulls.map((p,i)=>({...p,i})).filter(p=>!revealed.has(p.i)&&p.tier>=3).sort((a,b)=>b.tier-a.tier)[0];animating=true;index=4;setState('summary');primary.hidden=true;skip.hidden=true;label.textContent='Votre tirage · Cinq cartes';for(const item of items){item.hidden=false;item.querySelector('.booster-card-cover')?.remove();const card=item.querySelector('.tcg-card');card.querySelector('.tcg-face').hidden=false;card.querySelector('.tcg-back').hidden=true;card.removeAttribute('aria-pressed');card.setAttribute('aria-label','Agrandir la carte');card.title='Agrandir la carte';item.querySelector('.booster-tier').classList.remove('is-concealed');item.querySelector('.booster-tier').removeAttribute('aria-hidden');}await Promise.all(items.map((item,i)=>motion(item,[{transform:'translateY(25px) rotateZ('+((i-2)*5)+'deg)',opacity:'0'},{transform:'none',opacity:'1'}],380,{delay:duration(i*75)})));reset.hidden=false;animating=false;update();if(unseen){celebration.play(items[unseen.i].querySelector('.tcg-stage'),unseen.tier);}pulls.forEach((_,i)=>revealed.add(i));}
 async function open(){if(state!=='sealed')return;setState('opening');testRare.hidden=true;primary.disabled=true;handle.disabled=true;label.textContent='Ouverture du booster…';try{
  pulls=collectionMode?await collectionDraw():forceExceptional?testDraw():drawPack(rows,{guarantee:guarantee.checked});
  await finishTear();handle.hidden=true;stack.style.visibility='visible';q('pack-hint').textContent='';

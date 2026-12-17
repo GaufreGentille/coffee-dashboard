@@ -11,3 +11,7 @@ Prévisualisation : `/?kohidex=collection`. Mode démonstration local : un boost
 
 ## Sécurité
 Tables dans un schéma privé, RLS sans accès client, wrappers publics invoker, implémentations definer privées à search_path vide et contrôle auth.uid + confirmation + liste test. Pas de service_role côté navigateur, pas de paramètres de tiers/quantités/user_id côté client. Ouverture transactionnelle avec verrou sur le booster, historique immuable, contrainte unique par récompense et carte par paquet, reprise idempotente. Aucun trigger sur auth.users : attribution paresseuse du bienvenue au premier accès, y compris membres existants confirmés.
+
+
+## Révision des niveaux (atelier 09)
+Les niveaux sont désormais déterminés par la finition réelle : commune, argentique, holo (dont reverse et prism hors Obscure), emboss, full art, Obscure (prioritaire sur tout autre champ). Poids provisoires 55/16/15/9/4/1 ; cinquième carte holo ou supérieure, poids renormalisés. Les anciens tirages locaux conservent leurs identifiants et quantités ; leurs libellés de rareté sont recalculés à la relecture. Le SQL 004 n’a pas été appliqué : si une base externe l’a déjà exécuté, prévoir une migration explicite des contraintes et des tiers avant tout usage.

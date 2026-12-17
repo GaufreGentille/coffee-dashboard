@@ -48,3 +48,7 @@ Effets purement visuels dans `public/herbarium/booster-celebration.js` : halo et
 
 ## Atelier 08 · Confettis papier
 Célébration exceptionnelle : deux vagues (explosion ascendante puis pluie), simulation canvas à gravité, traînée, flottement et rotation indépendante. 144 éléments sur grand écran, 101 sur mobile, durée maximale 4,8 s. Palette Kissa Sōko, halo doux, aucun flash stroboscopique. Nettoyage du canvas et du RAF au changement de carte ; mouvement réduit respecté. Aucun changement de tirage ni de flip ; le niveau Très rare conserve sa célébration d'origine.
+
+
+## Atelier 09 · Confort et raretés
+Sachet 218 × 388 px, ratio 1,78 inspiré du booster Pokémon Scarlet & Violet 116 × 65 mm (Currys Business). Pile interne au ratio 63:88 ; déchirure aux coordonnées d'origine. Caption masquée sans reflow, cadre scène et iframe supprimés. Clic récapitulatif : agrandissement du recto, pas de verso scientifique. Raretés : commune < argentique < holo (reverse/prism inclus hors Obscure) < emboss < full art < Obscure. Poids provisoires 55/16/15/9/4/1. Obscure reçoit la grande célébration, emboss/full art l'effet plus léger. Aucune modification du moteur de flip ou des assets de cartes. Base test non déployée.
