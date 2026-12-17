@@ -1,5 +1,5 @@
 import {mountCards} from '/atlas-genetique/atlas-cards.js?v=35';
-import {drawPack,tiers,demoTier} from './booster-loot.js?v=2';
+import {drawPack,tiers,demoTier} from './booster-loot.js?v=3';
 import {createCelebration} from './booster-celebration.js?v=3';
 const q=id=>document.getElementById(id);
 const collectionSession=new URLSearchParams(location.search).get('collection');
@@ -19,13 +19,13 @@ function collectionDraw(){
   window.addEventListener('message',receive);window.parent.postMessage({type:'kohidex-open',session:collectionSession,request},location.origin);
  });
 }
-const stage=q('booster-stage'),pack=q('pack'),wrap=q('pack-wrap'),body=q('pack-body'),top=q('pack-top'),peel=q('pack-peel'),rear=q('pack-rear'),flex=q('opening-flex'),stack=q('stack'),handle=q('tear-handle'),root=q('reveal-root'),primary=q('primary'),skip=q('skip'),reset=q('reset'),label=q('reveal-label'),speed=q('opening-speed'),guarantee=q('guarantee');
+const stage=q('booster-stage'),pack=q('pack'),wrap=q('pack-wrap'),body=q('pack-body'),top=q('pack-top'),peel=q('pack-peel'),rear=q('pack-rear'),flex=q('opening-flex'),stack=q('stack'),handle=q('tear-handle'),root=q('reveal-root'),primary=q('primary'),skip=q('skip'),reset=q('reset'),label=q('reveal-label'),speed=q('opening-speed');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches, template=root.innerHTML;
 const celebration=createCelebration(stage),revealed=new Set();let forceExceptional=false;
 const testRare=q('test-exceptional');
-function testDraw(){const result=drawPack(rows,{guarantee:true});if(!result.some(p=>p.tier===5)){const candidates=rows.filter(row=>demoTier(row)===5&&!result.some(p=>p.row.id===row.id));if(!candidates.length)throw Error('Aucune carte exceptionnelle disponible');result[4]={row:candidates[Math.floor(Math.random()*candidates.length)],tier:5};}return result;}
+function testDraw(){const result=drawPack(rows);if(!result.some(p=>p.tier===5)){const candidates=rows.filter(row=>demoTier(row)===5&&!result.some(p=>p.row.id===row.id));if(!candidates.length)throw Error('Aucune carte exceptionnelle disponible');result[4]={row:candidates[Math.floor(Math.random()*candidates.length)],tier:5};}return result;}
 let rows=[],pulls=[],items=[],index=-1,state='sealed',opens=0,owned=new Map(),dialog=null,drag=null,progress=0,animating=false;
-const controls=[speed,guarantee,flex],ease='cubic-bezier(.22,.75,.22,1)';
+const controls=[speed,flex],ease='cubic-bezier(.22,.75,.22,1)';
 const duration=n=>reduced?1:n*Number(speed.value);
 async function motion(el,keyframes,ms,options={}){if(!el.animate){Object.assign(el.style,keyframes.at(-1));return;}const animation=el.animate(keyframes,{duration:duration(ms),easing:ease,fill:'forwards',...options});try{await animation.finished;Object.assign(el.style,keyframes.at(-1));}finally{animation.cancel();}}
 function setState(s){state=s;stage.dataset.state=s;controls.forEach(x=>x.disabled=['opening','reveal','ready'].includes(s));}
@@ -104,7 +104,7 @@ async function show(i){
 }
 async function summary(){if(animating)return;celebration.clear();const unseen=pulls.map((p,i)=>({...p,i})).filter(p=>!revealed.has(p.i)&&p.tier>=3).sort((a,b)=>b.tier-a.tier)[0];animating=true;index=4;setState('summary');primary.hidden=true;skip.hidden=true;label.textContent='Votre tirage · Cinq cartes';for(const item of items){item.hidden=false;item.querySelector('.booster-card-cover')?.remove();const card=item.querySelector('.tcg-card');card.querySelector('.tcg-face').hidden=false;card.querySelector('.tcg-back').hidden=true;card.removeAttribute('aria-pressed');card.setAttribute('aria-label','Agrandir la carte');card.title='Agrandir la carte';item.querySelector('.booster-tier').classList.remove('is-concealed');item.querySelector('.booster-tier').removeAttribute('aria-hidden');}await Promise.all(items.map((item,i)=>motion(item,[{transform:'translateY(25px) rotateZ('+((i-2)*5)+'deg)',opacity:'0'},{transform:'none',opacity:'1'}],380,{delay:duration(i*75)})));reset.hidden=false;animating=false;update();if(unseen){celebration.play(items[unseen.i].querySelector('.tcg-stage'),unseen.tier);}pulls.forEach((_,i)=>revealed.add(i));}
 async function open(){if(state!=='sealed')return;setState('opening');testRare.hidden=true;primary.disabled=true;handle.disabled=true;label.textContent='Ouverture du booster…';try{
- pulls=collectionMode?await collectionDraw():forceExceptional?testDraw():drawPack(rows,{guarantee:guarantee.checked});
+ pulls=collectionMode?await collectionDraw():forceExceptional?testDraw():drawPack(rows);
  await finishTear();handle.hidden=true;stack.style.visibility='visible';q('pack-hint').textContent='';
  // Start extracting while the detached seal is still travelling; no pauses between phases.
  const release=releaseSeal();await sleep(175);
@@ -124,4 +124,4 @@ handle.addEventListener('pointermove',e=>{if(!drag||drag.id!==e.pointerId||state
 handle.addEventListener('pointerup',e=>{if(!drag||drag.id!==e.pointerId)return;drag=null;if(target>.8)open();});
 handle.addEventListener('pointercancel',()=>{drag=null;});flex.addEventListener('change',()=>{if(state==='sealed')drawSeal(target);});handle.addEventListener('click',e=>{if(e.detail===0)open();});
 skip.addEventListener('click',()=>{if(state==='ready')startReveal(true);else if(state==='reveal')summary();});reset.addEventListener('click',()=>{if(collectionMode)window.parent.postMessage({type:'kohidex-close',session:collectionSession},location.origin);else sealed();});
-try{if(location.hostname!=='deploy-preview-13--kissasoko.netlify.app'&&!['localhost','127.0.0.1'].includes(location.hostname))throw Error('Atelier accessible uniquement sur la prévisualisation.');const response=await fetch('/atlas-genetique/data.json?v=33');if(!response.ok)throw Error('Catalogue indisponible');const data=await response.json();rows=data.rows.filter(r=>r.collectible?.art?.preview);if(rows.length<5)throw Error('Catalogue insuffisant');q('lab').hidden=false;q('lab-error').hidden=true;if(collectionMode){document.body.classList.add('collection-embedded');guarantee.checked=true;guarantee.closest('label').hidden=true;q('collection-warning').textContent='Ouverture liée à votre album de test.';reset.textContent='Retour à ma collection';}sealed();}catch(err){q('lab-error').textContent=err.message;console.error(err);}
+try{if(location.hostname!=='deploy-preview-13--kissasoko.netlify.app'&&!['localhost','127.0.0.1'].includes(location.hostname))throw Error('Atelier accessible uniquement sur la prévisualisation.');const response=await fetch('/atlas-genetique/data.json?v=33');if(!response.ok)throw Error('Catalogue indisponible');const data=await response.json();rows=data.rows.filter(r=>r.collectible?.art?.preview);if(rows.length<5)throw Error('Catalogue insuffisant');q('lab').hidden=false;q('lab-error').hidden=true;if(collectionMode){document.body.classList.add('collection-embedded');q('collection-warning').textContent='Ouverture liée à votre album de test.';reset.textContent='Retour à ma collection';}sealed();}catch(err){q('lab-error').textContent=err.message;console.error(err);}

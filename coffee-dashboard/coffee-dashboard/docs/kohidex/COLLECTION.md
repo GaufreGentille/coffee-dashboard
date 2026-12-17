@@ -15,3 +15,7 @@ Tables dans un schéma privé, RLS sans accès client, wrappers publics invoker,
 
 ## Révision des niveaux (atelier 09)
 Les niveaux sont désormais déterminés par la finition réelle : commune, argentique, holo (dont reverse et prism hors Obscure), emboss, full art, Obscure (prioritaire sur tout autre champ). Poids provisoires 55/16/15/9/4/1 ; cinquième carte holo ou supérieure, poids renormalisés. Les anciens tirages locaux conservent leurs identifiants et quantités ; leurs libellés de rareté sont recalculés à la relecture. Le SQL 004 n’a pas été appliqué : si une base externe l’a déjà exécuté, prévoir une migration explicite des contraintes et des tiers avant tout usage.
+
+
+## Taux standard validés (atelier 10)
+Remplace les taux provisoires de l'atelier 09 : 74/10/7/5/3/1, aucune garantie sur le cinquième emplacement. Cinq cartes distinctes par paquet, doublons autorisés entre paquets. Renormalisation seulement si une catégorie est épuisée. Aucun tirage historique modifié. Le script SQL 004 est toujours non déployé.

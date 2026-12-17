@@ -242,8 +242,8 @@ begin
   for slot in 1..5 loop
    -- Independent weighted tier choice, renormalized over nonempty eligible tiers.
    -- Exponential race selects tiers in proportion to their weight.
-   select w.tier into t from (values (0::smallint,55),(1::smallint,16),(2::smallint,15),(3::smallint,9),(4::smallint,4),(5::smallint,1)) w(tier,weight)
-   where (slot<5 or w.tier>=2) and exists(select 1 from kohidex_private.cards c where c.active and c.season=p.season and c.tier=w.tier and not(c.id=any(picked)))
+   select w.tier into t from (values (0::smallint,74),(1::smallint,10),(2::smallint,7),(3::smallint,5),(4::smallint,3),(5::smallint,1)) w(tier,weight)
+   where exists(select 1 from kohidex_private.cards c where c.active and c.season=p.season and c.tier=w.tier and not(c.id=any(picked)))
    order by -ln(1-pg_catalog.random())/w.weight limit 1;
    if not found then raise exception 'Aucun niveau de tirage éligible'; end if;
    select c.id into chosen from kohidex_private.cards c where c.active and c.season=p.season and c.tier=t and not(c.id=any(picked)) order by pg_catalog.random() limit 1;

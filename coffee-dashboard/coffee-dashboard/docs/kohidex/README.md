@@ -20,7 +20,7 @@ Nom approuvé le 17 décembre 2026 : **Kohidex** (kōhī, café en japonais, et 
 - Catalogue : 150 cartes photographiques actives à ce stade. Dernier lot de 14 photos (160–173 proposés) non intégré ; numérotation et identifications à réconcilier avant activation. Six références difficiles laissées de côté à la demande de Raph. Aucun nouveau lot photographique ajouté par le chantier identité.
 - Format 63 × 88. Full Art V34 : masque cerises et opacité atténuée ; Emboss V30 à préserver. Les droits et crédits des photos restent à vérifier avant publication.
 - Animation validée : retournement continu 180°, passage de profil, déchirure SVG continue (atelier 04, commit 5114aa9bf8d4fe994ec811ec1f4703696d6ff9bf). Pas de lamelles. Ne pas modifier le moteur du retournement ou de déchirure pour un changement visuel. Les assets du dos ne sont que l'habillage.
-- Simulation actuelle : 5 cartes distinctes, poids 55/26/13/5/1, rare ou supérieure garantie optionnelle, rareté de tirage provisoire distincte de la rareté agricole. Les données de session sont fictives.
+- Simulation actuelle : 5 cartes distinctes par booster, doublons entre boosters, taux validés 74/10/7/5/3/1 par niveau croissant. Aucune rareté garantie. Les données de session sont fictives.
 - Suite envisagée : utiliser les comptes Supabase existants, booster de bienvenue après confirmation email et pour les anciens membres, inventaire persistant, moteur de loot serveur transactionnel et idempotent, règles anti-abus, récompenses communautaires/quiz/live, codes événementiels et administration. Aucun déploiement Supabase réalisé à ce stade. Aucun achat ni valeur monétaire.
 
 ## Reprise et fichiers
@@ -52,3 +52,7 @@ Célébration exceptionnelle : deux vagues (explosion ascendante puis pluie), si
 
 ## Atelier 09 · Confort et raretés
 Sachet 218 × 388 px, ratio 1,78 inspiré du booster Pokémon Scarlet & Violet 116 × 65 mm (Currys Business). Pile interne au ratio 63:88 ; déchirure aux coordonnées d'origine. Caption masquée sans reflow, cadre scène et iframe supprimés. Clic récapitulatif : agrandissement du recto, pas de verso scientifique. Raretés : commune < argentique < holo (reverse/prism inclus hors Obscure) < emboss < full art < Obscure. Poids provisoires 55/16/15/9/4/1. Obscure reçoit la grande célébration, emboss/full art l'effet plus léger. Aucune modification du moteur de flip ou des assets de cartes. Base test non déployée.
+
+
+## Atelier 10 · Taux standard validés
+Décision de Raph : Commune 74 %, Argentique 10 %, Holo 7 %, Emboss 5 %, Full Art 3 %, Obscure 1 %. Les cinq emplacements utilisent la même table de loot, sans garantie. Une carte ne peut apparaître qu'une fois dans un paquet ; elle reste éligible dans les paquets suivants, quelle que soit sa rareté. Si une catégorie est épuisée dans un paquet, les poids des catégories restantes sont renormalisés. Bouton de test Obscure maintenu exclusivement dans la simulation autonome. Historique et inventaires existants inchangés. SQL de test mis à jour, non appliqué à Supabase.
