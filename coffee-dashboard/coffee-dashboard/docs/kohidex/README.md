@@ -44,3 +44,7 @@ Album de démonstration persistant localement, distinct des comptes. Accès `/?k
 
 ## Atelier 07 · Révélation rare
 Effets purement visuels dans `public/herbarium/booster-celebration.js` : halo et particules pour niveau 3, confettis renforcés et cartouche pour niveau 4. Déclenchés après le flip validé (ou sur la meilleure rareté non révélée lors du récapitulatif). Nettoyage à la navigation ; mouvement réduit sans confettis. Bouton de test de niveau 4 uniquement dans l’atelier autonome fictif, jamais dans l’album ou le tirage serveur. Aucun changement de probabilités ni des finitions.
+
+
+## Atelier 08 · Confettis papier
+Célébration exceptionnelle : deux vagues (explosion ascendante puis pluie), simulation canvas à gravité, traînée, flottement et rotation indépendante. 144 éléments sur grand écran, 101 sur mobile, durée maximale 4,8 s. Palette Kissa Sōko, halo doux, aucun flash stroboscopique. Nettoyage du canvas et du RAF au changement de carte ; mouvement réduit respecté. Aucun changement de tirage ni de flip ; le niveau Très rare conserve sa célébration d'origine.

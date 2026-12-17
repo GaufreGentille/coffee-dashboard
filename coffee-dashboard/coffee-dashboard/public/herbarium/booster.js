@@ -1,6 +1,6 @@
 import {mountCards} from '/atlas-genetique/atlas-cards.js?v=35';
 import {drawPack,tiers,demoTier} from './booster-loot.js?v=1';
-import {createCelebration} from './booster-celebration.js?v=1';
+import {createCelebration} from './booster-celebration.js?v=2';
 const q=id=>document.getElementById(id);
 const collectionSession=new URLSearchParams(location.search).get('collection');
 const collectionMode=Boolean(collectionSession&&window.parent!==window);

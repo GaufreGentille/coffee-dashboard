@@ -64,3 +64,9 @@
 @keyframes kd-halo{0%{transform:translate(-50%,-50%) scale(.6);opacity:0}20%{opacity:.9}100%{transform:translate(-50%,-50%) scale(1.38);opacity:0}}
 @keyframes kd-title{0%{opacity:0;transform:translate(-50%,-7px)}12%,78%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,0)}}
 @media(prefers-reduced-motion:reduce){.kd-fx-particle{display:none}.kd-fx-title{animation:none!important;opacity:1}.kd-fx-halo{animation:none!important;transform:translate(-50%,-50%);opacity:.35}}
+
+/* Atelier 08 · airborne paper; only the exceptional celebration is extended. */
+.kd-fx-paper-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.kd-celebration.is-exceptional .kd-fx-title{z-index:2;animation-duration:3.2s;letter-spacing:-.025em}
+.kd-celebration.is-exceptional .kd-fx-halo{animation-duration:2.55s;background:radial-gradient(circle,transparent 26%,#fff8e900 33%,#fff8e9a6 46%,#f2a46260 56%,#da5d1620 66%,transparent 75%)}
+@media(prefers-reduced-motion:reduce){.kd-fx-paper-canvas{display:none}}
