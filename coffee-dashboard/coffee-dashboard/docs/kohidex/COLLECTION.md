@@ -19,3 +19,7 @@ Les niveaux sont désormais déterminés par la finition réelle : commune, arge
 
 ## Taux standard validés (atelier 10)
 Remplace les taux provisoires de l'atelier 09 : 74/10/7/5/3/1, aucune garantie sur le cinquième emplacement. Cinq cartes distinctes par paquet, doublons autorisés entre paquets. Renormalisation seulement si une catégorie est épuisée. Aucun tirage historique modifié. Le script SQL 004 est toujours non déployé.
+
+
+## Recette album (atelier 11)
+Ouvrir un booster depuis l'album, vérifier les cinq exemplaires et la progression. Ajouter un booster fictif et vérifier les doubles, filtres et tris. Carte manquante = emplacement non interactif ; carte possédée = vrai rendu, agrandissement et verso consultables. Vérifier la loupe, Échap, retour au focus, lien atlas, pagination (12 par page), recherche accents, mobile. Le renderer partagé est chargé en tant que module public et encapsulé dans un Shadow DOM ; aucune CSS globale d'atlas n'est appliquée à React.

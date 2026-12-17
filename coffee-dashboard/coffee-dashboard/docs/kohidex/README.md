@@ -56,3 +56,7 @@ Sachet 218 × 388 px, ratio 1,78 inspiré du booster Pokémon Scarlet & Violet 1
 
 ## Atelier 10 · Taux standard validés
 Décision de Raph : Commune 74 %, Argentique 10 %, Holo 7 %, Emboss 5 %, Full Art 3 %, Obscure 1 %. Les cinq emplacements utilisent la même table de loot, sans garantie. Une carte ne peut apparaître qu'une fois dans un paquet ; elle reste éligible dans les paquets suivants, quelle que soit sa rareté. Si une catégorie est épuisée dans un paquet, les poids des catégories restantes sont renormalisés. Bouton de test Obscure maintenu exclusivement dans la simulation autonome. Historique et inventaires existants inchangés. SQL de test mis à jour, non appliqué à Supabase.
+
+
+## Atelier 11 · Album personnel
+Moteur de cartes original partagé (`atlas-cards.js`), rendu isolé dans un composant web Shadow DOM pour ne pas modifier la CSS du site React. 12 cartes/page, emplacements manquants sans charger les photos, clic sur carte possédée = agrandissement puis verso et lien scientifique disponibles. Quantités et doubles visibles, recherche insensible aux accents, filtres possession/rareté, tri numéro/nom/rareté/quantité, progression par rareté et sélection saison 01. Les inventaires locaux et l'historique restent inchangés. Aucun changement de loot, de visuel des cartes, de moteur d'ouverture ou de base Supabase. Lien `/?kohidex=collection`.
