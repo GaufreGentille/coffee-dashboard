@@ -17,20 +17,20 @@ function Quiz({mission,claimed,submit,busy}){
 export default function KohidexRewards({mode,state,rows,refresh,disabled}){
  const [now,setNow]=useState(()=>new Date()),[busy,setBusy]=useState(false),[notice,setNotice]=useState(''),[error,setError]=useState(''),[code,setCode]=useState('');
  useEffect(()=>{const timer=setInterval(()=>setNow(new Date()),30000);return()=>clearInterval(timer)},[])
- const week=weekInfo(now).key,missions=useMemo(()=>weeklyMissions(now),[week]),claimed=new Set((state?.packs||[]).map(p=>p.reward)),success=achievements(rows,state?.cards||[]),unlocked=success.filter(a=>a.ready).length;
+ const week=weekInfo(now).key,missions=useMemo(()=>weeklyMissions(now,state?.admin),[week,state?.admin]),claimed=new Set((state?.packs||[]).map(p=>p.reward)),success=achievements(rows,state?.cards||[]),unlocked=success.filter(a=>a.ready).length;
  async function act(fn){
   if(busy||disabled||mode!=='demo')return null;setBusy(true);setError('');setNotice('');
   try{const result=await fn();if(result.granted){setNotice('Un booster a rejoint ton inventaire !');await refresh()}else if(result.reason==='already'){setNotice('Cette récompense a déjà été obtenue.');await refresh()}return result}catch(e){setError(e.message||'Récompense indisponible');return null}finally{setBusy(false)}
  }
  if(mode!=='demo')return <section className="kd-rewards" id="kd-rewards"><h2>Missions & succès<span>.</span></h2><p>Les récompenses membres attendent la validation du serveur de test. Aucune récompense fictive ne peut être transférée.</p></section>
  return <section className="kd-rewards" id="kd-rewards">
- <div className="kd-rewards-head"><div><p className="kd-eyebrow">LE KISSATEN / RÉCOMPENSES</p><h2>Missions & succès<span>.</span></h2><p>Apprendre, découvrir et collectionner. Tout est gratuit.</p></div><span className="kd-demo-label">DÉMONSTRATION LOCALE</span></div>
+ <div className="kd-rewards-head"><div><p className="kd-eyebrow">LE KISSATEN / RÉCOMPENSES</p><h2>Missions & succès<span>.</span></h2></div><span className="kd-demo-label">DÉMONSTRATION LOCALE</span></div>
  {notice&&<p className="kd-reward-notice" role="status">{notice} <a href="#kd-packs">Voir mes boosters ↑</a></p>}{error&&<p className="kd-error" role="alert">{error}</p>}
  <div className="kd-reward-section-title"><h3>Les missions de la semaine</h3><small>Semaine du {new Date(week+'T12:00:00Z').toLocaleDateString('fr-FR',{timeZone:'Europe/Paris'})} · renouvellement lundi</small></div>
- <div className="kd-mission-grid">{missions.map(m=><Quiz key={m.key} mission={m} claimed={claimed.has(m.key)} busy={busy||disabled} submit={(mission,answers)=>act(()=>demoSubmitMission(mission.id,mission.key,answers))}/>)}</div>
+ <div className="kd-mission-grid">{missions.map(m=><Quiz key={m.key+JSON.stringify(m.questions)} mission={m} claimed={claimed.has(m.key)} busy={busy||disabled} submit={(mission,answers)=>act(()=>demoSubmitMission(mission.id,mission.key,answers))}/>)}</div>
  <div className="kd-event"><div><p className="kd-eyebrow">ÉVÉNEMENTS / TWITCH</p><h3>Un code à échanger</h3><p>Essaie <code>{DEMO_CODE}</code>. Ce code fictif offre un booster, une seule fois dans ce navigateur.</p></div><form onSubmit={async e=>{e.preventDefault();const r=await act(()=>demoRedeemCode(code));if(r)setCode('')}}><label htmlFor="kd-code">Code événementiel</label><div><input id="kd-code" value={code} onChange={e=>setCode(e.target.value)} maxLength={64} autoComplete="off" placeholder="Ton code"/><button className="kd-button" disabled={busy||disabled||!code.trim()}>Échanger</button></div></form></div>
  <div className="kd-reward-section-title"><h3>Les succès de collection</h3><small>{unlocked}/{success.length} débloqués</small></div>
  <div className="kd-success-grid">{success.map((a,i)=><article key={a.id} className={'kd-success '+(a.ready?'is-unlocked':'')}><div className="kd-success-index">{String(i+1).padStart(2,'0')}</div><div className="kd-success-content"><h4>{a.title}</h4><p>{a.description}</p><progress value={a.value} max={Math.max(1,a.target)} aria-label={a.title}/><small>{a.value}/{a.target} · 1 booster</small></div><button className="kd-secondary" disabled={busy||disabled||!a.ready||claimed.has(a.key)} onClick={()=>act(()=>demoClaimAchievement(rows,a.id))}>{claimed.has(a.key)?'Obtenu':a.ready?'Récupérer':'À débloquer'}</button></article>)}</div>
- <p className="kd-rewards-foot">À venir en mode membre : première contribution validée par la modération, codes réels et événements spéciaux. Les missions de test tournent sur quatre semaines ; aucune récompense n'est attribuée à un compte.</p>
+ <p className="kd-rewards-foot">À venir en mode membre : première contribution validée par la modération, codes réels et événements spéciaux. Les récompenses de test ne sont attribuées à aucun compte.</p>
  </section>
 }

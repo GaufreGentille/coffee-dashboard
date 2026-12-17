@@ -4,6 +4,7 @@ import { useCommunityAuth } from './CommunityAuth'
 import { communityDb } from '../lib/communityClient'
 import './kohidex.css'
 import KohidexRewards from './KohidexRewards'
+import KohidexAdmin from './KohidexAdmin'
 const preview=()=>location.hostname==='deploy-preview-13--kissasoko.netlify.app'||['localhost','127.0.0.1'].includes(location.hostname)
 const enabled=import.meta.env.VITE_KOHIDEX_TEST_ENABLED==='true'
 const demoModule=()=>import('../lib/kohidexDemo.mjs')
@@ -58,14 +59,14 @@ export default function KohidexPage(){
  const albumEntries=useMemo(()=>Object.fromEntries(pageRows.map(r=>[r.id,{quantity:owned.get(r.id)||0,rarity:tiers[demoTier(r)]}])),[pageRows,owned])
  useEffect(()=>setPage(1),[filter,rarity,search,order,mode])
  if(!preview())return <section className="kd-page"><h1>Kohidex<span>.</span></h1><p>La collection personnelle est en préparation.</p><a href="/herbarium/">Consulter le catalogue</a></section>
- return <section className="kd-page"><header className="kd-heading"><div><p className="kd-eyebrow">KISSA SŌKO / SAISON 01 · VARIÉTÉS</p><h1>Ma collection<span>.</span></h1><p>Le café à collectionner, une carte à la fois.</p></div><a href="/herbarium/">Catalogue complet →</a></header>
+ return <section className="kd-page"><header className="kd-heading"><div><p className="kd-eyebrow">KISSA SŌKO / SAISON 01 · VARIÉTÉS</p><h1>Ma collection<span>.</span></h1></div><a href="/herbarium/">Catalogue complet →</a></header>
  <div className="kd-switch"><button type="button" disabled={!!selected} aria-pressed={mode==='demo'} onClick={()=>setMode('demo')}>Démonstration locale</button><button type="button" disabled={!!selected||!enabled} aria-pressed={mode==='member'} onClick={()=>setMode('member')}>Compte membre (test)</button></div>
  <p className="kd-notice">{mode==='demo'?'Collection fictive sauvegardée uniquement dans ce navigateur. Aucun compte ni récompense réelle.': 'Compte de test autorisé uniquement. Les tirages sont enregistrés sur le serveur.'} {!enabled&&' Le mode membre attend la configuration de la base de test.'}</p>
  {mode==='member'&&!user&&!loading&&<button className="kd-button" onClick={openAuth}>Se connecter / S’inscrire →</button>}
  {error&&<p role="alert" className="kd-error">{error} <button type="button" onClick={refresh}>Réessayer</button></p>}
  {state&&<><div className="kd-stats"><div><strong>{owned.size}/{cards.length}</strong><span>Cartes uniques</span></div><div><strong>{total-owned.size}</strong><span>Doublons</span></div><div><strong>{available.length}</strong><span>Boosters disponibles</span></div><div><strong>{history.length}</strong><span>Ouvertures</span></div></div>
  <progress value={owned.size} max={Math.max(cards.length,1)} aria-label="Progression de la collection"/>
- <nav className="kd-section-nav" aria-label="Kohidex"><a href="#kd-packs">Mes boosters</a><a href="#kd-album">Mon album</a><a href="#kd-rewards">Missions & succès</a></nav>
+ <nav className="kd-section-nav" aria-label="Kohidex"><a href="#kd-packs">Mes boosters</a><a href="#kd-album">Mon album</a><a href="#kd-rewards">Missions & succès</a>{mode==='demo'&&<a href="#kd-admin">Administration (test)</a>}</nav>
  <div className="kd-packs" id="kd-packs"><div><p className="kd-eyebrow">RÉCOMPENSES</p><h2>Mes boosters<span>.</span></h2><p>{available.length?'Un booster vous attend.':'Aucun booster disponible.'}</p></div>{available[0]&&<button className="kd-button" disabled={!!selected} onClick={()=>choose(available[0])}>Ouvrir un booster →</button>}{mode==='demo'&&<button className="kd-secondary" disabled={busy||!!selected} onClick={extra}>Ajouter un booster fictif</button>}</div>
  {selected&&<div className="kd-opening"><button className="kd-secondary" onClick={close}>Retour à ma collection</button><iframe key={selected.session} ref={frame} title="Ouverture Kohidex" src={'/herbarium/booster.html?collection='+encodeURIComponent(selected.session)} /></div>}
  <div className="kd-album-head" id="kd-album"><div><p className="kd-eyebrow">ALBUM / SAISON 01</p><h2>Mon album<span>.</span></h2><p>{cards.length} cartes à collectionner · Variétés</p></div><label className="kd-season">Saison<select value="1" onChange={()=>setPage(1)}><option value="1">01 · Variétés</option></select></label></div>
@@ -74,6 +75,6 @@ export default function KohidexPage(){
  <div className="kd-page-status" aria-live="polite">{visible.length?((safePage-1)*PAGE_SIZE+1)+'–'+Math.min(safePage*PAGE_SIZE,visible.length)+' sur '+visible.length+' cartes':'Aucune carte'}</div>
  {visible.length?<AlbumCards rows={pageRows} entries={albumEntries}/>:<div className="kd-empty-results"><p>Aucune carte ne correspond à ces filtres.</p><button className="kd-secondary" onClick={()=>{setFilter('all');setRarity('all');setSearch('')}}>Afficher toutes les cartes</button></div>}
  {pages>1&&<nav className="kd-pagination" aria-label="Pages de l’album"><button type="button" className="kd-secondary" disabled={safePage===1} onClick={()=>setPage(safePage-1)}>← Précédente</button><label>Page <select value={safePage} onChange={e=>setPage(Number(e.target.value))}>{Array.from({length:pages},(_,i)=><option key={i+1} value={i+1}>{i+1}</option>)}</select> / {pages}</label><button type="button" className="kd-secondary" disabled={safePage===pages} onClick={()=>setPage(safePage+1)}>Suivante →</button></nav>}
- <details className="kd-history"><summary>Historique des ouvertures ({history.length})</summary>{history.map(p=><div key={p.id}><span>{new Date(p.opened_at).toLocaleString('fr-FR')} · Saison {p.season}</span><button className="kd-secondary" disabled={!!selected} onClick={()=>choose(p)}>Revoir le tirage</button></div>)}</details><KohidexRewards mode={mode} state={state} rows={cards} refresh={refresh} disabled={!!selected}/></>}
+ <details className="kd-history"><summary>Historique des ouvertures ({history.length})</summary>{history.map(p=><div key={p.id}><span>{new Date(p.opened_at).toLocaleString('fr-FR')} · Saison {p.season}</span><button className="kd-secondary" disabled={!!selected} onClick={()=>choose(p)}>Revoir le tirage</button></div>)}</details><KohidexRewards mode={mode} state={state} rows={cards} refresh={refresh} disabled={!!selected}/>{mode==='demo'&&<KohidexAdmin state={state} rows={cards} refresh={refresh} disabled={!!selected}/>}</>}
  {!state&&!error&&!(mode==='member'&&!user)&&<p>Chargement de la collection…</p>}</section>
 }

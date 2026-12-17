@@ -64,3 +64,7 @@ Moteur de cartes original partagé (`atlas-cards.js`), rendu isolé dans un comp
 
 ## Atelier 12 · Missions et succès
 Prototype local : quiz café hebdomadaire (3/3), mission atlas hebdomadaire (1/1), rotation de quatre semaines sur lundi Europe/Paris, code de test `KOHIDEX-DEMO` à usage unique et cinq succès avec un booster chacun. Validation locale à partir des réponses et des cartes réellement possédées ; clés de récompense uniques dans le registre des boosters, aucun changement des tirages ou de l'album. Mode membre verrouillé pour ces récompenses ; le client ne constitue pas une preuve serveur. Première contribution modérée, vrais codes Twitch et événements et administration à brancher après validation Supabase. Aucun SQL appliqué.
+
+
+## Atelier 13 · Administration locale et banques de questions
+99 questions générales et 36 découvertes liées aux notices de l’atlas. Calendriers indépendants ; rotation sans répétition avant épuisement de chaque banque. Suppression des slogans inutiles. Edition des missions par semaine, recherche des banques, export JSON, codes locaux à expiration et désactivation, une réclamation par code. Le contenu d'une mission déjà réclamée est verrouillé localement. Pas de rôle admin réel ni de mutation Supabase. Relecture éditoriale nécessaire avant publication.
