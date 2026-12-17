@@ -39,7 +39,7 @@
 .pack-brand{font-size:8px;letter-spacing:.115em}
 .kohidex-pack-art{position:relative;width:152px;height:121px;flex:none;margin:5px 0 0;isolation:isolate}
 .kohidex-art-frame{position:absolute;inset:8px 6px 5px 15px;border:1px solid #07172b;z-index:0}
-.kohidex-pack-art img{position:absolute;left:-9px;top:-3px;width:169px;height:122px;object-fit:contain;object-position:center;z-index:1;pointer-events:none}
+.kohidex-pack-art img{position:absolute;left:-9px;top:-3px;width:169px;height:122px;object-fit:contain;object-position:left top;z-index:1;pointer-events:none}
 .pack-title{font:italic 800 43px/.9 "Bodoni Moda",Georgia,serif;letter-spacing:-.065em;margin-top:3px}
 .pack-edition{font-size:11px;letter-spacing:.28em}
 .pack-sub{font-size:8px;letter-spacing:.14em}
