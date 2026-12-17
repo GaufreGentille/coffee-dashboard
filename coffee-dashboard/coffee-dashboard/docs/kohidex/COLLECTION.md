@@ -1,0 +1,13 @@
+# Kohidex · Collection V1 / recette
+
+Prévisualisation : `/?kohidex=collection`. Mode démonstration local : un booster de bienvenue par stockage navigateur, cinq cartes distinctes, historique, quantités, filtres, replay du même tirage, ajout de booster fictif pour tester les doublons. Ne pas confondre ce mode avec un inventaire de compte. Le stockage local est modifiable et ne doit jamais alimenter Supabase.
+
+## Mode membre (non déployé)
+1. Créer ou sélectionner un projet Supabase de test isolé, jamais celui de production. Appliquer le schéma communauté nécessaire si besoin, puis examiner `supabase/004_kohidex_test.sql` (convention SQL numérotée du dépôt, pas une migration CLI).
+2. Exécuter les tests SQL sur la base de test, vérifier les advisors. Aucun rôle client ne doit lire/écrire les tables privées ni appeler grant_pack. Le schéma kohidex_private ne doit pas être exposé au Data API.
+3. Ajouter uniquement les UUID des comptes de test confirmés dans kohidex_private.test_members, puis activer settings.enabled. Configurer les variables VITE_SUPABASE_URL et VITE_SUPABASE_ANON_KEY de la preview avec le projet de test et VITE_KOHIDEX_TEST_ENABLED=true. Ne jamais exposer service_role.
+4. Tester avec deux comptes confirmés différents : premier accès donne exactement un booster ; rafraîchir n'en crée pas d'autre ; deux ouvertures concurrentes du même UUID donnent le même historique et cinq cartes au total ; le compte B ne peut ouvrir le booster A ; un compte non autorisé/non confirmé est refusé. Fermer pendant l'ouverture puis revoir le tirage dans l'historique. Tester connexion/déconnexion, mobile et mouvement réduit.
+5. Les 150 cartes utilisées sont réservées à la preview (droits non validés). Les niveaux de loot sont provisoires, reprennent le hash de la simulation, et ne sont pas la rareté agricole. Les futurs boosters doivent avoir un catalogue éligible et une rareté validée. Les actions communautaires (première contribution après contrôle, quiz, codes) restent à intégrer via la primitive interne grant_pack et des règles validées côté serveur. Aucun achat.
+
+## Sécurité
+Tables dans un schéma privé, RLS sans accès client, wrappers publics invoker, implémentations definer privées à search_path vide et contrôle auth.uid + confirmation + liste test. Pas de service_role côté navigateur, pas de paramètres de tiers/quantités/user_id côté client. Ouverture transactionnelle avec verrou sur le booster, historique immuable, contrainte unique par récompense et carte par paquet, reprise idempotente. Aucun trigger sur auth.users : attribution paresseuse du bienvenue au premier accès, y compris membres existants confirmés.

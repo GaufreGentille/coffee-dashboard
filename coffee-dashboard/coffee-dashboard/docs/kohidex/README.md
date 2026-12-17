@@ -37,3 +37,6 @@ Nom approuvé le 17 décembre 2026 : **Kohidex** (kōhī, café en japonais, et 
 ## Validation
 
 Tester le booster scellé, déchirure par glissement et bouton, cinq cartes, retournement à 90°, récapitulatif, nouvelle ouverture, mobile et mouvement réduit. Vérifier les couleurs, la lisibilité et l'absence de saison sur le dos. Préserver la prévisualisation privée, les IDs, les URLs existantes et l'intégrité de la collection.
+
+## Chantier collection V1
+Album de démonstration persistant localement, distinct des comptes. Accès `/?kohidex=collection`. Le même atelier ouvre les boosters via messages same-origin avec session éphémère, sans transmettre de jeton. Backend candidat dans `supabase/004_kohidex_test.sql` ; désactivé et réservé à une liste de comptes test. Aucun SQL appliqué. Voir `docs/kohidex/COLLECTION.md`.

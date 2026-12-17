@@ -1,6 +1,23 @@
 import {mountCards} from '/atlas-genetique/atlas-cards.js?v=35';
 import {drawPack,tiers} from './booster-loot.js?v=1';
 const q=id=>document.getElementById(id);
+const collectionSession=new URLSearchParams(location.search).get('collection');
+const collectionMode=Boolean(collectionSession&&window.parent!==window);
+function collectionDraw(){
+ const request=crypto.randomUUID();
+ return new Promise((resolve,reject)=>{
+  const timer=setTimeout(()=>{window.removeEventListener('message',receive);reject(Error('Réponse indisponible. Réessayez le même booster.'));},20000);
+  function receive(event){
+   if(event.origin!==location.origin||event.source!==window.parent||event.data?.type!=='kohidex-result'||event.data.session!==collectionSession||event.data.request!==request)return;
+   clearTimeout(timer);window.removeEventListener('message',receive);
+   if(event.data.error){reject(Error(event.data.error));return;}
+   const pulls=event.data.pulls;
+   if(!Array.isArray(pulls)||pulls.length!==5||new Set(pulls.map(x=>x.id)).size!==5||pulls.some(x=>!Number.isInteger(x.tier)||x.tier<0||x.tier>4||!rows.some(r=>r.id===x.id))){reject(Error('Tirage incompatible avec le catalogue.'));return;}
+   resolve(pulls.map(x=>({row:rows.find(r=>r.id===x.id),tier:x.tier})));
+  }
+  window.addEventListener('message',receive);window.parent.postMessage({type:'kohidex-open',session:collectionSession,request},location.origin);
+ });
+}
 const stage=q('booster-stage'),pack=q('pack'),wrap=q('pack-wrap'),body=q('pack-body'),top=q('pack-top'),peel=q('pack-peel'),rear=q('pack-rear'),flex=q('opening-flex'),stack=q('stack'),handle=q('tear-handle'),root=q('reveal-root'),primary=q('primary'),skip=q('skip'),reset=q('reset'),label=q('reveal-label'),speed=q('opening-speed'),guarantee=q('guarantee');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches, template=root.innerHTML;
 let rows=[],pulls=[],items=[],index=-1,state='sealed',opens=0,owned=new Map(),dialog=null,drag=null,progress=0,animating=false;
@@ -83,7 +100,7 @@ async function show(i){
 }
 async function summary(){if(animating)return;animating=true;index=4;setState('summary');primary.hidden=true;skip.hidden=true;label.textContent='Votre tirage · Cinq cartes';for(const item of items){item.hidden=false;item.querySelector('.booster-card-cover')?.remove();item.querySelector('.booster-tier').hidden=false;}await Promise.all(items.map((item,i)=>motion(item,[{transform:'translateY(25px) rotateZ('+((i-2)*5)+'deg)',opacity:'0'},{transform:'none',opacity:'1'}],380,{delay:duration(i*75)})));reset.hidden=false;animating=false;update();}
 async function open(){if(state!=='sealed')return;setState('opening');primary.disabled=true;handle.disabled=true;label.textContent='Ouverture du booster…';try{
- pulls=drawPack(rows,{guarantee:guarantee.checked});
+ pulls=collectionMode?await collectionDraw():drawPack(rows,{guarantee:guarantee.checked});
  await finishTear();handle.hidden=true;stack.style.visibility='visible';q('pack-hint').textContent='';
  // Start extracting while the detached seal is still travelling; no pauses between phases.
  const release=releaseSeal();await sleep(175);
@@ -94,12 +111,12 @@ async function open(){if(state!=='sealed')return;setState('opening');primary.dis
  await Promise.all([...stack.children].map((card,i)=>motion(card,[{transform:'translate3d('+((4-i)*2)+'px,'+(-(4-i)*2)+'px,'+i+'px)'},{transform:'translate3d('+((i-2)*19)+'px,'+(-i*3)+'px,'+i+'px) rotateZ('+((i-2)*10)+'deg)'}],360,{delay:duration(i*25)})));
  // Mount photo cards only once the opening movement has finished.
  renderPulls();opens++;for(const {row} of pulls)owned.set(row.id,(owned.get(row.id)||0)+1);setState('ready');label.textContent='Les cinq cartes sont prêtes à être révélées.';primary.disabled=false;primary.textContent='Révéler la première carte →';skip.hidden=false;update();
- }catch(err){console.error(err);sealed();label.textContent='Impossible de préparer le booster. Réessayez.';}}
+ }catch(err){console.error(err);sealed();label.textContent=collectionMode?'Ouverture indisponible. Réessayez le même booster : le tirage est conservé.':'Impossible de préparer le booster. Réessayez.';}}
 function startReveal(all=false){wrap.hidden=true;root.hidden=false;if(all)summary();else show(0);}
 primary.addEventListener('click',()=>{if(state==='sealed')open();else if(state==='ready')startReveal();else if(state==='reveal'){if(index===4)summary();else show(index+1);}});
 handle.addEventListener('pointerdown',e=>{if(state!=='sealed'||drag!==null)return;drag={id:e.pointerId,x:e.clientX,initial:target};handle.setPointerCapture(e.pointerId);});
 handle.addEventListener('pointermove',e=>{if(!drag||drag.id!==e.pointerId||state!=='sealed')return;setTear(Math.max(target,drag.initial+(e.clientX-drag.x)/pack.clientWidth));if(target>=.96){drag=null;open();}});
 handle.addEventListener('pointerup',e=>{if(!drag||drag.id!==e.pointerId)return;drag=null;if(target>.8)open();});
 handle.addEventListener('pointercancel',()=>{drag=null;});flex.addEventListener('change',()=>{if(state==='sealed')drawSeal(target);});handle.addEventListener('click',e=>{if(e.detail===0)open();});
-skip.addEventListener('click',()=>{if(state==='ready')startReveal(true);else if(state==='reveal')summary();});reset.addEventListener('click',sealed);
-try{if(location.hostname!=='deploy-preview-13--kissasoko.netlify.app'&&!['localhost','127.0.0.1'].includes(location.hostname))throw Error('Atelier accessible uniquement sur la prévisualisation.');const response=await fetch('/atlas-genetique/data.json?v=33');if(!response.ok)throw Error('Catalogue indisponible');const data=await response.json();rows=data.rows.filter(r=>r.collectible?.art?.preview);if(rows.length<5)throw Error('Catalogue insuffisant');q('lab').hidden=false;q('lab-error').hidden=true;sealed();}catch(err){q('lab-error').textContent=err.message;console.error(err);}
+skip.addEventListener('click',()=>{if(state==='ready')startReveal(true);else if(state==='reveal')summary();});reset.addEventListener('click',()=>{if(collectionMode)window.parent.postMessage({type:'kohidex-close',session:collectionSession},location.origin);else sealed();});
+try{if(location.hostname!=='deploy-preview-13--kissasoko.netlify.app'&&!['localhost','127.0.0.1'].includes(location.hostname))throw Error('Atelier accessible uniquement sur la prévisualisation.');const response=await fetch('/atlas-genetique/data.json?v=33');if(!response.ok)throw Error('Catalogue indisponible');const data=await response.json();rows=data.rows.filter(r=>r.collectible?.art?.preview);if(rows.length<5)throw Error('Catalogue insuffisant');q('lab').hidden=false;q('lab-error').hidden=true;if(collectionMode){document.body.classList.add('collection-embedded');guarantee.checked=true;guarantee.closest('label').hidden=true;q('collection-warning').textContent='Ouverture liée à votre album de test.';reset.textContent='Retour à ma collection';}sealed();}catch(err){q('lab-error').textContent=err.message;console.error(err);}

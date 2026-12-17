@@ -2,6 +2,7 @@ import { useState, useEffect, useCallback, useRef, useLayoutEffect } from 'react
 import HarvestPanel from './components/HarvestPanel'
 import InstaVeillePanel from './components/InstaVeillePanel'
 import CommunityPage from './components/CommunityPage'
+import KohidexPage from './components/KohidexPage'
 import { gearVisual } from './lib/gearVisual.mjs'
 import { useCommunityAuth } from './components/CommunityAuth'
 import HomePage from './HomePage'
@@ -932,7 +933,7 @@ function ScrollTopButton() {
 /* ---------- Application ---------- */
 
 export default function App() {
-  const [tab, setTab] = useState('home')
+  const [tab, setTab] = useState(() => new URLSearchParams(location.search).get('kohidex')==='collection'?'kohidex-collection':'home')
   const [lastRefresh, setLastRefresh] = useState(null)
   const [menuOpen, setMenuOpen] = useState(false)
   const [aiDisclosureOpen, setAIDisclosureOpen] = useState(() => !hasSeenAIDisclosure())
@@ -1025,6 +1026,7 @@ export default function App() {
             {tab==='instagram' && <PrivateVeillePage />}
 
             {tab==='community' && <CommunityPage />}
+            {tab==='kohidex-collection' && <KohidexPage />}
 
             {tab==='science' && (
               science.loading ? <Spinner label="Recherche d'articles scientifiques..." /> :

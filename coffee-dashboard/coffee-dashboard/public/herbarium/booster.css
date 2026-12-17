@@ -49,3 +49,5 @@
 .booster-page .card-back .kohidex-back-title i{color:#da5d16;font-style:normal}
 .booster-page .card-back .kohidex-back-brand{position:absolute;top:54.6%;left:0;width:100%;text-align:center;font-family:"DM Sans",sans-serif;font-weight:700;font-size:9px;font-size:4.15cqw;letter-spacing:.16em;line-height:1}
 .booster-page .physical-card{box-shadow:1px 1px 0 #c6b8a7}
+
+.collection-embedded>.top,.collection-embedded>footer,.collection-embedded .booster-heading,.collection-embedded .booster-notes{display:none}.collection-embedded .booster-main{padding:10px;max-width:none}.collection-embedded #lab{padding:10px 0}
