@@ -40,3 +40,7 @@ Tester le booster scellé, déchirure par glissement et bouton, cinq cartes, ret
 
 ## Chantier collection V1
 Album de démonstration persistant localement, distinct des comptes. Accès `/?kohidex=collection`. Le même atelier ouvre les boosters via messages same-origin avec session éphémère, sans transmettre de jeton. Backend candidat dans `supabase/004_kohidex_test.sql` ; désactivé et réservé à une liste de comptes test. Aucun SQL appliqué. Voir `docs/kohidex/COLLECTION.md`.
+
+
+## Atelier 07 · Révélation rare
+Effets purement visuels dans `public/herbarium/booster-celebration.js` : halo et particules pour niveau 3, confettis renforcés et cartouche pour niveau 4. Déclenchés après le flip validé (ou sur la meilleure rareté non révélée lors du récapitulatif). Nettoyage à la navigation ; mouvement réduit sans confettis. Bouton de test de niveau 4 uniquement dans l’atelier autonome fictif, jamais dans l’album ou le tirage serveur. Aucun changement de probabilités ni des finitions.

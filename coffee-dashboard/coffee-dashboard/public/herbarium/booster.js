@@ -1,5 +1,6 @@
 import {mountCards} from '/atlas-genetique/atlas-cards.js?v=35';
-import {drawPack,tiers} from './booster-loot.js?v=1';
+import {drawPack,tiers,demoTier} from './booster-loot.js?v=1';
+import {createCelebration} from './booster-celebration.js?v=1';
 const q=id=>document.getElementById(id);
 const collectionSession=new URLSearchParams(location.search).get('collection');
 const collectionMode=Boolean(collectionSession&&window.parent!==window);
@@ -20,6 +21,9 @@ function collectionDraw(){
 }
 const stage=q('booster-stage'),pack=q('pack'),wrap=q('pack-wrap'),body=q('pack-body'),top=q('pack-top'),peel=q('pack-peel'),rear=q('pack-rear'),flex=q('opening-flex'),stack=q('stack'),handle=q('tear-handle'),root=q('reveal-root'),primary=q('primary'),skip=q('skip'),reset=q('reset'),label=q('reveal-label'),speed=q('opening-speed'),guarantee=q('guarantee');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches, template=root.innerHTML;
+const celebration=createCelebration(stage),revealed=new Set();let forceExceptional=false;
+const testRare=q('test-exceptional');
+function testDraw(){const result=drawPack(rows,{guarantee:true});if(!result.some(p=>p.tier===4)){const candidates=rows.filter(row=>demoTier(row.id)===4&&!result.some(p=>p.row.id===row.id));if(!candidates.length)throw Error('Aucune carte exceptionnelle disponible');result[4]={row:candidates[Math.floor(Math.random()*candidates.length)],tier:4};}return result;}
 let rows=[],pulls=[],items=[],index=-1,state='sealed',opens=0,owned=new Map(),dialog=null,drag=null,progress=0,animating=false;
 const controls=[speed,guarantee,flex],ease='cubic-bezier(.22,.75,.22,1)';
 const duration=n=>reduced?1:n*Number(speed.value);
@@ -83,12 +87,12 @@ async function releaseSeal(){
  drawSeal(1,Math.sin(t*Math.PI*2.7)*7*(1-t));peel.style.transform='translate3d('+(s*185)+'px,'+(-Math.sin(t*Math.PI)*39-s*77)+'px,'+(5+Math.sin(t*Math.PI)*24)+'px) rotateZ('+(s*33)+'deg) rotateX('+(Math.sin(t*Math.PI)*22)+'deg)';peel.style.opacity=String(1-Math.max(0,(t-.77)/.23));
  if(t<1)requestAnimationFrame(frame);else{peel.style.visibility='hidden';resolve();}}requestAnimationFrame(frame);});
 }
-function sealed(){clean();pulls=[];index=-1;drag=null;animating=false;setState('sealed');for(const el of [pack,top,peel,body,stack,rear]){el.getAnimations?.().forEach(a=>a.cancel());el.removeAttribute('style');}for(const c of stack.children){c.getAnimations?.().forEach(a=>a.cancel());c.removeAttribute('style');}stopTear();target=0;drawSeal(0);handle.hidden=false;handle.disabled=false;wrap.hidden=false;root.hidden=true;primary.hidden=false;primary.disabled=false;primary.textContent='Ouvrir le booster →';skip.hidden=true;reset.hidden=true;q('pack-hint').textContent='Glissez de gauche à droite pour ouvrir le paquet.';label.textContent='Votre booster est prêt.';update();}
+function sealed(){celebration.clear();revealed.clear();forceExceptional=false;testRare.hidden=collectionMode;testRare.disabled=false;clean();pulls=[];index=-1;drag=null;animating=false;setState('sealed');for(const el of [pack,top,peel,body,stack,rear]){el.getAnimations?.().forEach(a=>a.cancel());el.removeAttribute('style');}for(const c of stack.children){c.getAnimations?.().forEach(a=>a.cancel());c.removeAttribute('style');}stopTear();target=0;drawSeal(0);handle.hidden=false;handle.disabled=false;wrap.hidden=false;root.hidden=true;primary.hidden=false;primary.disabled=false;primary.textContent='Ouvrir le booster →';skip.hidden=true;reset.hidden=true;q('pack-hint').textContent='Glissez de gauche à droite pour ouvrir le paquet.';label.textContent='Votre booster est prêt.';update();}
 function renderPulls(){const before=new Set(document.querySelectorAll('.tcg-dialog'));mountCards(root,{rows:pulls.map(p=>p.row)},id=>{location.href='/atlas-genetique/?cultivar='+encodeURIComponent(id)+'#detail'});dialog=[...document.querySelectorAll('.tcg-dialog')].find(x=>!before.has(x));const grid=root.querySelector('.tcg-grid');const byId=new Map([...grid.children].map(item=>[item.querySelector('.tcg-card').dataset.cultivar,item]));items=pulls.map(({row,tier})=>{const item=byId.get(row.id);if(!item)throw Error('Carte absente du rendu');item.dataset.tier=String(tier);const tag=document.createElement('p');tag.className='booster-tier';tag.dataset.tier=String(tier);tag.textContent='Tirage · '+tiers[tier];item.append(tag);item.hidden=true;return item;});grid.replaceChildren(...items);}
 function cover(item){const c=document.createElement('div');c.className='card-back booster-card-cover';c.setAttribute('aria-hidden','true');c.innerHTML='<span class="kohidex-back-title">Kohidex<i>.</i></span><small class="kohidex-back-brand">KISSA SŌKO</small>';return c;}
 function makeRig(item){const stage=item.querySelector('.tcg-stage'),rig=document.createElement('div');rig.className='booster-flip-rig';stage.replaceWith(rig);rig.append(stage,cover(item));for(const side of ['left','right']){const edge=document.createElement('i');edge.className='card-edge '+side;edge.setAttribute('aria-hidden','true');rig.append(edge);}rig.style.setProperty('--edge-half',(rig.clientWidth/2)+'px');return {rig,stage};}
 async function show(i){
- if(animating)return;animating=true;index=i;setState('reveal');primary.disabled=true;skip.disabled=true;
+ if(animating)return;celebration.clear();animating=true;index=i;setState('reveal');primary.disabled=true;skip.disabled=true;
  for(const [j,item] of items.entries()){item.hidden=j!==i;item.style.transform='';}
  const item=items[i],{rig,stage:front}=makeRig(item),card=item.querySelector('.tcg-card');item.querySelector('.booster-tier').hidden=true;card.disabled=true;label.textContent='Carte '+(i+1)+' sur 5';
  // One continuous rotation of both faces. At 90° the camera sees the actual thin edge.
@@ -96,11 +100,11 @@ async function show(i){
  await motion(item,[{transform:'translate3d(38px,85px,-90px) rotateZ(9deg) scale(.83)',opacity:'0'},{transform:'translate3d(0,-13px,18px) rotateZ(-2deg) scale(1.015)',opacity:'1',offset:.72},{transform:'translate3d(0,0,0) rotateZ(0deg) scale(1)',opacity:'1'}],430);
  await motion(rig,[{transform:'translateZ(0px) rotateY(0deg)',offset:0},{transform:'translateZ(25px) rotateY(40deg)',offset:.28},{transform:'translateZ(40px) rotateY(90deg)',offset:.5},{transform:'translateZ(22px) rotateY(146deg)',offset:.76},{transform:'translateZ(0px) rotateY(180deg)',offset:1}],850,{easing:'cubic-bezier(.42,0,.58,1)'});
  }finally{rig.replaceWith(front);card.disabled=false;item.querySelector('.booster-tier').hidden=false;animating=false;}
- const {row,tier}=pulls[i];label.textContent='Carte '+(i+1)+' sur 5 · '+(row.collectible.name||row.name)+' · '+tiers[tier];primary.hidden=false;primary.disabled=false;primary.textContent=i===4?'Voir les cinq cartes →':'Carte suivante →';skip.hidden=i===4;skip.disabled=false;update();
+ const {row,tier}=pulls[i];revealed.add(i);if(tier>=3)celebration.play(front,tier);label.textContent='Carte '+(i+1)+' sur 5 · '+(row.collectible.name||row.name)+' · '+tiers[tier];primary.hidden=false;primary.disabled=false;primary.textContent=i===4?'Voir les cinq cartes →':'Carte suivante →';skip.hidden=i===4;skip.disabled=false;update();
 }
-async function summary(){if(animating)return;animating=true;index=4;setState('summary');primary.hidden=true;skip.hidden=true;label.textContent='Votre tirage · Cinq cartes';for(const item of items){item.hidden=false;item.querySelector('.booster-card-cover')?.remove();item.querySelector('.booster-tier').hidden=false;}await Promise.all(items.map((item,i)=>motion(item,[{transform:'translateY(25px) rotateZ('+((i-2)*5)+'deg)',opacity:'0'},{transform:'none',opacity:'1'}],380,{delay:duration(i*75)})));reset.hidden=false;animating=false;update();}
-async function open(){if(state!=='sealed')return;setState('opening');primary.disabled=true;handle.disabled=true;label.textContent='Ouverture du booster…';try{
- pulls=collectionMode?await collectionDraw():drawPack(rows,{guarantee:guarantee.checked});
+async function summary(){if(animating)return;celebration.clear();const unseen=pulls.map((p,i)=>({...p,i})).filter(p=>!revealed.has(p.i)&&p.tier>=3).sort((a,b)=>b.tier-a.tier)[0];animating=true;index=4;setState('summary');primary.hidden=true;skip.hidden=true;label.textContent='Votre tirage · Cinq cartes';for(const item of items){item.hidden=false;item.querySelector('.booster-card-cover')?.remove();item.querySelector('.booster-tier').hidden=false;}await Promise.all(items.map((item,i)=>motion(item,[{transform:'translateY(25px) rotateZ('+((i-2)*5)+'deg)',opacity:'0'},{transform:'none',opacity:'1'}],380,{delay:duration(i*75)})));reset.hidden=false;animating=false;update();if(unseen){celebration.play(items[unseen.i].querySelector('.tcg-stage'),unseen.tier);}pulls.forEach((_,i)=>revealed.add(i));}
+async function open(){if(state!=='sealed')return;setState('opening');testRare.hidden=true;primary.disabled=true;handle.disabled=true;label.textContent='Ouverture du booster…';try{
+ pulls=collectionMode?await collectionDraw():forceExceptional?testDraw():drawPack(rows,{guarantee:guarantee.checked});
  await finishTear();handle.hidden=true;stack.style.visibility='visible';q('pack-hint').textContent='';
  // Start extracting while the detached seal is still travelling; no pauses between phases.
  const release=releaseSeal();await sleep(175);
@@ -113,6 +117,7 @@ async function open(){if(state!=='sealed')return;setState('opening');primary.dis
  renderPulls();opens++;for(const {row} of pulls)owned.set(row.id,(owned.get(row.id)||0)+1);setState('ready');label.textContent='Les cinq cartes sont prêtes à être révélées.';primary.disabled=false;primary.textContent='Révéler la première carte →';skip.hidden=false;update();
  }catch(err){console.error(err);sealed();label.textContent=collectionMode?'Ouverture indisponible. Réessayez le même booster : le tirage est conservé.':'Impossible de préparer le booster. Réessayez.';}}
 function startReveal(all=false){wrap.hidden=true;root.hidden=false;if(all)summary();else show(0);}
+testRare.addEventListener('click',()=>{if(!collectionMode&&state==='sealed'){forceExceptional=true;open();}});
 primary.addEventListener('click',()=>{if(state==='sealed')open();else if(state==='ready')startReveal();else if(state==='reveal'){if(index===4)summary();else show(index+1);}});
 handle.addEventListener('pointerdown',e=>{if(state!=='sealed'||drag!==null)return;drag={id:e.pointerId,x:e.clientX,initial:target};handle.setPointerCapture(e.pointerId);});
 handle.addEventListener('pointermove',e=>{if(!drag||drag.id!==e.pointerId||state!=='sealed')return;setTear(Math.max(target,drag.initial+(e.clientX-drag.x)/pack.clientWidth));if(target>=.96){drag=null;open();}});

@@ -51,3 +51,16 @@
 .booster-page .physical-card{box-shadow:1px 1px 0 #c6b8a7}
 
 .collection-embedded>.top,.collection-embedded>footer,.collection-embedded .booster-heading,.collection-embedded .booster-notes{display:none}.collection-embedded .booster-main{padding:10px;max-width:none}.collection-embedded #lab{padding:10px 0}
+
+/* Atelier 07 · Celebrations are isolated above the scene, never on the 3D rig. */
+.kd-celebration{position:absolute;inset:0;pointer-events:none;z-index:20;overflow:hidden;isolation:isolate}
+.kd-fx-halo{position:absolute;left:var(--fx-x);top:var(--fx-y);width:calc(var(--fx-radius)*2.5);height:calc(var(--fx-radius)*2.5);border-radius:50%;background:radial-gradient(circle,transparent 28%,#fff8e900 35%,#fff8e9a6 48%,#da5d1644 58%,transparent 73%);animation:kd-halo 1.45s ease-out both}
+.kd-celebration.is-exceptional .kd-fx-halo{background:radial-gradient(circle,transparent 25%,#fff8e900 32%,#fff8e9d9 46%,#f2a46275 56%,#da5d1628 66%,transparent 75%);animation-duration:2.2s}
+.kd-fx-title{position:absolute;left:50%;top:12px;transform:translateX(-50%);white-space:nowrap;background:#07172b;color:#f4ede3;border:1px solid #da5d16;padding:7px 18px;font:italic 800 clamp(18px,3vw,26px)/1.1 "Bodoni Moda",Georgia,serif;box-shadow:0 6px 20px #07172b22;animation:kd-title 1.8s ease both}
+.is-exceptional .kd-fx-title{animation-duration:2.65s}
+.kd-fx-particle{position:absolute;left:var(--fx-x);top:var(--fx-y);height:calc(var(--particle-size)*1.5);width:var(--particle-size);background:var(--particle-color);border-radius:1px;opacity:0;animation:kd-confetti var(--life) cubic-bezier(.15,.55,.3,1) var(--delay) both;will-change:transform,opacity}
+.kd-fx-particle.is-spark{height:calc(var(--particle-size)*2);width:calc(var(--particle-size)*2);clip-path:polygon(50% 0,58% 40%,100% 50%,58% 60%,50% 100%,42% 60%,0 50%,42% 40%);background:#fff8e9;filter:drop-shadow(0 0 4px #da5d16)}
+@keyframes kd-confetti{0%{transform:translate(0,0) rotate(0) scale(.5);opacity:0}10%{opacity:1}50%{transform:translate(var(--dx),var(--dy)) rotate(var(--spin)) scale(1);opacity:.95}100%{transform:translate(var(--fall-x),var(--fall-y)) rotate(calc(var(--spin)*1.7)) scale(.65);opacity:0}}
+@keyframes kd-halo{0%{transform:translate(-50%,-50%) scale(.6);opacity:0}20%{opacity:.9}100%{transform:translate(-50%,-50%) scale(1.38);opacity:0}}
+@keyframes kd-title{0%{opacity:0;transform:translate(-50%,-7px)}12%,78%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,0)}}
+@media(prefers-reduced-motion:reduce){.kd-fx-particle{display:none}.kd-fx-title{animation:none!important;opacity:1}.kd-fx-halo{animation:none!important;transform:translate(-50%,-50%);opacity:.35}}
