@@ -32,3 +32,20 @@
 .seal-type{font:700 8px "DM Sans",sans-serif;letter-spacing:1.04px;fill:#f4ede3}
 .tear-handle{transform:translateZ(8px)}
 .physical-stack{transform:translateZ(1px)}
+
+/* Kohidex identity: only artwork and type, no changes to the validated opening or flip rig. */
+.pack-body{background:radial-gradient(ellipse at 42% 42%,#faf6ef 2%,#f4ede3 48%,transparent 80%),linear-gradient(100deg,#b9a998 0%,#e0d4c3 3%,#f4ede3 9%,#f4ede3 82%,#ddcebc 95%,#ad9c89 100%);box-shadow:inset 4px 0 8px #07172b15,inset -5px 0 9px #07172b18}
+.pack-print{inset:43px 13px 27px;gap:4px;justify-content:space-between}
+.pack-brand{font-size:8px;letter-spacing:.115em}
+.kohidex-pack-art{position:relative;width:152px;height:121px;flex:none;margin:5px 0 0;isolation:isolate}
+.kohidex-art-frame{position:absolute;inset:8px 6px 5px 15px;border:1px solid #07172b;z-index:0}
+.kohidex-pack-art img{position:absolute;left:-9px;top:-3px;width:169px;height:122px;object-fit:contain;object-position:center;z-index:1;pointer-events:none}
+.pack-title{font:italic 800 43px/.9 "Bodoni Moda",Georgia,serif;letter-spacing:-.065em;margin-top:3px}
+.pack-edition{font-size:11px;letter-spacing:.28em}
+.pack-sub{font-size:8px;letter-spacing:.14em}
+.booster-page .card-back{container-type:inline-size;background:#07172b url("/herbarium/brand/kohidex-back.svg?v=1") center/100% 100% no-repeat;border:0;border-radius:6px;box-shadow:none;display:block;color:#f4ede3}
+.booster-page .card-back::before{display:none}
+.booster-page .card-back .kohidex-back-title{position:absolute;top:43.1%;left:0;width:100%;text-align:center;line-height:1;font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-weight:800;letter-spacing:-.055em;font-size:clamp(22px,6.2vw,52px);font-size:19cqw;white-space:nowrap}
+.booster-page .card-back .kohidex-back-title i{color:#da5d16;font-style:normal}
+.booster-page .card-back .kohidex-back-brand{position:absolute;top:54.6%;left:0;width:100%;text-align:center;font-family:"DM Sans",sans-serif;font-weight:700;font-size:9px;font-size:4.15cqw;letter-spacing:.16em;line-height:1}
+.booster-page .physical-card{box-shadow:1px 1px 0 #c6b8a7}

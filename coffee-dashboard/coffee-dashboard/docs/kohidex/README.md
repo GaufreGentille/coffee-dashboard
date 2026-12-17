@@ -1,0 +1,39 @@
+# Kohidex · Référentiel du projet
+
+Nom approuvé le 17 décembre 2026 : **Kohidex** (kōhī, café en japonais, et index ; clin d’œil au Pokédex). Ancien nom : Herbarium. Marque mère : Kissa Sōko. Signature éditoriale : Le café à collectionner. Ce document est la référence de reprise du chantier. Les dossiers et URL historiques `herbarium` sont conservés pour ne pas casser les liens, l’atlas ou les prévisualisations. Aucun changement de production sans validation.
+
+## Identité graphique
+
+- Papier #F4EDE3, encre #07172B, orange #DA5D16. Pas de doré, vert botanique ajouté, motif planétaire, ornement victorien ni emoji.
+- Titres : Bodoni Moda, italique, 800 ; textes et petits libellés : DM Sans, polices locales du site.
+- Dos universel : fond encre, cadre fin, motif caféier crème et orange, titre Kohidex et signature Kissa Sōko. Aucun numéro de saison, espèce, rareté ni indice de tirage. Identique pour toutes les cartes lors de leur révélation. Les fiches scientifiques au verso du catalogue demeurent consultables séparément dans le moteur existant.
+- Booster : enveloppe crème bombée, bande supérieure continue, illustration botanique originale de Kissa Sōko dans un cadre rectangulaire fin, débordement en haut à gauche, nom en bas, saison 01 / Variétés, 5 cartes. Visuels de test à valider dans le navigateur.
+- La source de l'illustration est `public/kissa-hero-botanical.png` (blob 94f9c06a66f443484ace333e05c5c042d92c364c), utilisée directement sans copie. `public/kissa-bottom-botanical.png` reste disponible pour de futures déclinaisons. Le motif vectoriel du dos est une adaptation originale simplifiée de ce langage graphique ; sa source SVG est dans `public/herbarium/brand/`.
+
+## Saisons
+
+01 Variétés (en cours) ; pistes non verrouillées : méthodes d’extraction, process, figures emblématiques, marques et manufactures, terroirs, science du café. Les saisons ont leur propre emballage ; le dos reste universel.
+
+## État technique
+
+- Branche `feat/atlas-genetique`, PR 13, preview Netlify ; ne pas fusionner main sans demande.
+- Catalogue : 150 cartes photographiques actives à ce stade. Dernier lot de 14 photos (160–173 proposés) non intégré ; numérotation et identifications à réconcilier avant activation. Six références difficiles laissées de côté à la demande de Raph. Aucun nouveau lot photographique ajouté par le chantier identité.
+- Format 63 × 88. Full Art V34 : masque cerises et opacité atténuée ; Emboss V30 à préserver. Les droits et crédits des photos restent à vérifier avant publication.
+- Animation validée : retournement continu 180°, passage de profil, déchirure SVG continue (atelier 04, commit 5114aa9bf8d4fe994ec811ec1f4703696d6ff9bf). Pas de lamelles. Ne pas modifier le moteur du retournement ou de déchirure pour un changement visuel. Les assets du dos ne sont que l'habillage.
+- Simulation actuelle : 5 cartes distinctes, poids 55/26/13/5/1, rare ou supérieure garantie optionnelle, rareté de tirage provisoire distincte de la rareté agricole. Les données de session sont fictives.
+- Suite envisagée : utiliser les comptes Supabase existants, booster de bienvenue après confirmation email et pour les anciens membres, inventaire persistant, moteur de loot serveur transactionnel et idempotent, règles anti-abus, récompenses communautaires/quiz/live, codes événementiels et administration. Aucun déploiement Supabase réalisé à ce stade. Aucun achat ni valeur monétaire.
+
+## Reprise et fichiers
+
+- `public/herbarium/booster.html` : structure, illustration de l'enveloppe, dos de la pile.
+- `public/herbarium/booster.css` : DA et habillage du dos, positionnement.
+- `public/herbarium/booster.js` : moteur d'ouverture et révélation, `cover()` pour le dos de la carte.
+- `public/herbarium/booster-loot.js` : simulation seulement.
+- `public/herbarium/brand/kohidex-back.svg` : motif vectoriel universel sans texte, typographie HTML avec polices locales.
+- `public/atlas-genetique/data.json` : catalogue ; `atlas-cards.js` et `atlas.css` : moteur des cartes.
+- `docs/kohidex/PROMPTS.md` : prompts de référence pour de futurs visuels, pas un historique exhaustif des générations.
+- `docs/kohidex/assets.json` : manifeste des sources et usages.
+
+## Validation
+
+Tester le booster scellé, déchirure par glissement et bouton, cinq cartes, retournement à 90°, récapitulatif, nouvelle ouverture, mobile et mouvement réduit. Vérifier les couleurs, la lisibilité et l'absence de saison sur le dos. Préserver la prévisualisation privée, les IDs, les URLs existantes et l'intégrité de la collection.
