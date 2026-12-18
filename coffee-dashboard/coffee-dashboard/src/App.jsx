@@ -59,7 +59,7 @@ const TABS = [
   { id:'community', label:'Communauté', nav:true  },
   // Les marchés sont visibles dans le bandeau, les playlists dans le menu.
   { id:'atlas', label:'Atlas génétique', nav:false, href:'/atlas-genetique/' },
-  { id:'herbarium', label:'Kohidex', nav:false, href:'/herbarium/' },
+  { id:'herbarium', label:'Kohidex', nav:false, href:'/kohidex/' },
   { id:'game',      label:'Jeu',        nav:false, href:'/hangar-torref-843/' },
 ]
 

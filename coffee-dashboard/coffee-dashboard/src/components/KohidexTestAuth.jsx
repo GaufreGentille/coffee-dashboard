@@ -11,7 +11,7 @@ export function useKohidexTestAuth(){
 export default function KohidexTestAuth({user,loading,disabled}){
  const [mode,setMode]=useState('login'),[email,setEmail]=useState(''),[password,setPassword]=useState(''),[busy,setBusy]=useState(false),[message,setMessage]=useState(''),[error,setError]=useState('');
  async function submit(e){e.preventDefault();if(busy||disabled||!kohidexTestDb)return;setBusy(true);setError('');setMessage('');
- try{const credentials={email:email.trim(),password};const result=mode==='signup'?await kohidexTestDb.auth.signUp({...credentials,options:{emailRedirectTo:location.origin+'/herbarium/auth-confirm.html'}}):await kohidexTestDb.auth.signInWithPassword(credentials);
+ try{const credentials={email:email.trim(),password};const result=mode==='signup'?await kohidexTestDb.auth.signUp({...credentials,options:{emailRedirectTo:location.origin+'/kohidex/auth-confirm.html'}}):await kohidexTestDb.auth.signInWithPassword(credentials);
  if(result.error)throw result.error;setPassword('');if(mode==='signup'&&!result.data.session){setMessage('Confirme ton adresse via le mail Supabase, puis reviens te connecter.');setMode('login');}
  }catch(e){setError(e.message||'Connexion impossible.')}finally{setBusy(false)}}
  async function logout(){setBusy(true);setError('');try{const {error}=await kohidexTestDb.auth.signOut({scope:'local'});if(error)throw error;setPassword('')}catch(e){setError(e.message)}finally{setBusy(false)}}

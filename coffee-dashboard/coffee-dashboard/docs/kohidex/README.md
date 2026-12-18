@@ -8,7 +8,7 @@ Nom approuvé le 17 décembre 2026 : **Kohidex** (kōhī, café en japonais, et 
 - Titres : Bodoni Moda, italique, 800 ; textes et petits libellés : DM Sans, polices locales du site.
 - Dos universel : fond encre, cadre fin, motif caféier crème et orange, titre Kohidex et signature Kissa Sōko. Aucun numéro de saison, espèce, rareté ni indice de tirage. Identique pour toutes les cartes lors de leur révélation. Les fiches scientifiques au verso du catalogue demeurent consultables séparément dans le moteur existant.
 - Booster : enveloppe crème bombée, bande supérieure continue, illustration botanique originale de Kissa Sōko dans un cadre rectangulaire fin, débordement en haut à gauche, nom en bas, saison 01 / Variétés, 5 cartes. Visuels de test à valider dans le navigateur.
-- La source de l'illustration est `public/kissa-hero-botanical.png` (blob 94f9c06a66f443484ace333e05c5c042d92c364c), utilisée directement sans copie. `public/kissa-bottom-botanical.png` reste disponible pour de futures déclinaisons. Le motif vectoriel du dos est une adaptation originale simplifiée de ce langage graphique ; sa source SVG est dans `public/herbarium/brand/`.
+- La source de l'illustration est `public/kissa-hero-botanical.png` (blob 94f9c06a66f443484ace333e05c5c042d92c364c), utilisée directement sans copie. `public/kissa-bottom-botanical.png` reste disponible pour de futures déclinaisons. Le motif vectoriel du dos est une adaptation originale simplifiée de ce langage graphique ; sa source SVG est dans `public/kohidex/brand/`.
 
 ## Saisons
 
@@ -25,11 +25,11 @@ Nom approuvé le 17 décembre 2026 : **Kohidex** (kōhī, café en japonais, et 
 
 ## Reprise et fichiers
 
-- `public/herbarium/booster.html` : structure, illustration de l'enveloppe, dos de la pile.
-- `public/herbarium/booster.css` : DA et habillage du dos, positionnement.
-- `public/herbarium/booster.js` : moteur d'ouverture et révélation, `cover()` pour le dos de la carte.
-- `public/herbarium/booster-loot.js` : simulation seulement.
-- `public/herbarium/brand/kohidex-back.svg` : motif vectoriel universel sans texte, typographie HTML avec polices locales.
+- `public/kohidex/booster.html` : structure, illustration de l'enveloppe, dos de la pile.
+- `public/kohidex/booster.css` : DA et habillage du dos, positionnement.
+- `public/kohidex/booster.js` : moteur d'ouverture et révélation, `cover()` pour le dos de la carte.
+- `public/kohidex/booster-loot.js` : simulation seulement.
+- `public/kohidex/brand/kohidex-back.svg` : motif vectoriel universel sans texte, typographie HTML avec polices locales.
 - `public/atlas-genetique/data.json` : catalogue ; `atlas-cards.js` et `atlas.css` : moteur des cartes.
 - `docs/kohidex/PROMPTS.md` : prompts de référence pour de futurs visuels, pas un historique exhaustif des générations.
 - `docs/kohidex/assets.json` : manifeste des sources et usages.
@@ -43,7 +43,7 @@ Album de démonstration persistant localement, distinct des comptes. Accès `/?k
 
 
 ## Atelier 07 · Révélation rare
-Effets purement visuels dans `public/herbarium/booster-celebration.js` : halo et particules pour niveau 3, confettis renforcés et cartouche pour niveau 4. Déclenchés après le flip validé (ou sur la meilleure rareté non révélée lors du récapitulatif). Nettoyage à la navigation ; mouvement réduit sans confettis. Bouton de test de niveau 4 uniquement dans l’atelier autonome fictif, jamais dans l’album ou le tirage serveur. Aucun changement de probabilités ni des finitions.
+Effets purement visuels dans `public/kohidex/booster-celebration.js` : halo et particules pour niveau 3, confettis renforcés et cartouche pour niveau 4. Déclenchés après le flip validé (ou sur la meilleure rareté non révélée lors du récapitulatif). Nettoyage à la navigation ; mouvement réduit sans confettis. Bouton de test de niveau 4 uniquement dans l’atelier autonome fictif, jamais dans l’album ou le tirage serveur. Aucun changement de probabilités ni des finitions.
 
 
 ## Atelier 08 · Confettis papier

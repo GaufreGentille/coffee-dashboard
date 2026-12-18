@@ -24,7 +24,7 @@ Le recadrage n'est plus déclenché par le ResizeObserver du SVG. Observation du
 
 ## Prototype 03 : séparation et lecture
 
-Herbarium est accessible via /herbarium/ et une entrée dédiée du menu, l’atlas via /atlas-genetique/. Une seule base data.json. L’atlas affiche un résumé à droite, la fiche intégrale sous la carte mentale (ou au centre en mode fiche), et conserve les données précédentes. Les cartes ont une inclinaison maximale ±6° avec amortissement et un foil surtout dans l’illustration ou le cadre, déplacement réduit et différé. Liens directs vers la fiche via ?cultivar=identifiant#detail. Aucun changement de production ni Supabase.
+Herbarium est accessible via /kohidex/ et une entrée dédiée du menu, l’atlas via /atlas-genetique/. Une seule base data.json. L’atlas affiche un résumé à droite, la fiche intégrale sous la carte mentale (ou au centre en mode fiche), et conserve les données précédentes. Les cartes ont une inclinaison maximale ±6° avec amortissement et un foil surtout dans l’illustration ou le cadre, déplacement réduit et différé. Liens directs vers la fiche via ?cultivar=identifiant#detail. Aucun changement de production ni Supabase.
 
 ## Enrichissement documentaire : Canephora et Arabica
 
@@ -60,7 +60,7 @@ Remplace la navigation à très long fragment par une ouverture de fenêtre et u
 
 ### V10 : photos intégrées au dépôt de test
 
-Les cinq WebP du lot de travail sont désormais des blobs Git réels dans public/herbarium/art/. Affichage automatique uniquement sur la préversion #13, sans lanceur ni import. Premier lot affiché par défaut ; décocher pour voir les autres gabarits. Les champs rights et enabled restent en attente pour la publication générale. Ne pas fusionner les fichiers Herbarium ni les photos dans main avant validation des crédits/licences.
+Les cinq WebP du lot de travail sont désormais des blobs Git réels dans public/kohidex/art/. Affichage automatique uniquement sur la préversion #13, sans lanceur ni import. Premier lot affiché par défaut ; décocher pour voir les autres gabarits. Les champs rights et enabled restent en attente pour la publication générale. Ne pas fusionner les fichiers Herbarium ni les photos dans main avant validation des crédits/licences.
 
 ### V11 : correctif de chargement photographique
 
