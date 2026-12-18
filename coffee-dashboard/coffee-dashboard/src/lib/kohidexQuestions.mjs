@@ -46,7 +46,7 @@ export const quizBank=[
   },
   {
     "id": "q005",
-    "prompt": "Quel mécanisme caractérise la presse française ?",
+    "prompt": "Quel mécanisme caractérise la cafetière à piston ?",
     "choices": [
       "Percolation sous haute pression",
       "Immersion puis piston",
@@ -345,7 +345,7 @@ export const quizBank=[
     "id": "q032",
     "prompt": "Quel appareil emploie la pression de vapeur pour faire monter l'eau à travers le café ?",
     "choices": [
-      "Presse française",
+      "Cafetière à piston",
       "Cafetière moka",
       "V60"
     ],
