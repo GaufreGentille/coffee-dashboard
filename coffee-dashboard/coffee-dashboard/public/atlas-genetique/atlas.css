@@ -93,3 +93,7 @@
 /* V32: full art holography is constrained to the image mask. */
 .herbarium-page .tcg-card.tcg-full-art .tcg-shine,.herbarium-page .tcg-card.tcg-full-art .tcg-face::after{display:none!important}
 .herbarium-page .tcg-card.tcg-full-art .tcg-masked-foil{mask-mode:alpha;-webkit-mask-image:var(--foil-mask);-webkit-mask-size:cover;-webkit-mask-position:var(--foil-position);-webkit-mask-repeat:no-repeat;background-image:linear-gradient(112deg,#71d4efb8 0%,#c997ffc0 18%,#ff95bbb8 36%,#ffe4a0bc 51%,#65e0c0b8 66%,#8d9ef8b8 82%,#ffdb7790 100%);background-size:190% 180%}
+
+/* Kohidex · one physical corner geometry for both sides (3 mm / 63 × 88 mm). */
+:root{--kohidex-card-radius:4.76190476% / 3.40909091%}
+.tcg-card{border-radius:var(--kohidex-card-radius)}

@@ -9,7 +9,7 @@
   <g stroke="none" fill="#07172b"><ellipse cx="281" cy="200" rx="3.6" ry="6" transform="rotate(32 281 200)"/><ellipse cx="349" cy="200" rx="3.6" ry="6" transform="rotate(-32 349 200)"/><ellipse cx="307" cy="233" rx="3.6" ry="6" transform="rotate(25 307 233)"/></g>
  </g>
 </defs>
-<rect width="630" height="880" rx="20" fill="#07172b"/>
+<rect width="630" height="880" rx="30" fill="#07172b"/>
 <rect x="26" y="26" width="578" height="828" rx="16" stroke="#f4ede3" stroke-width="3.2" fill="none"/>
 <path d="M55 92V64Q55 55 64 55H92M538 55H566Q575 55 575 64V92M575 788V816Q575 825 566 825H538M92 825H64Q55 825 55 816V788" stroke="#f4ede3" stroke-width="2" fill="none" stroke-linecap="round"/>
 <g fill="#da5d16"><circle cx="65" cy="65" r="5"/><circle cx="565" cy="65" r="5"/><circle cx="65" cy="815" r="5"/><circle cx="565" cy="815" r="5"/></g>
