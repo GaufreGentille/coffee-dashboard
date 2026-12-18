@@ -1,35 +1,33 @@
 import { useState,useEffect,useRef,useCallback,useMemo } from 'react'
 import { demoTier,tiers } from '../lib/kohidexLoot.mjs'
-import { isKohidexPreview as preview, kohidexTestDb, kohidexRpc as rpc } from '../lib/kohidexTestClient'
-import KohidexTestAuth,{useKohidexTestAuth} from './KohidexTestAuth'
+import { kohidexDb, kohidexRpc as rpc } from '../lib/kohidexClient'
+import {useCommunityAuth,memberName} from './CommunityAuth'
 import './kohidex.css'
 import KohidexRewards from './KohidexRewards'
 import KohidexTrades from './KohidexTrades'
 import AlbumCards from './KohidexCardRenderer'
-import KohidexAdmin from './KohidexAdmin'
 import KohidexMissionAdmin from './KohidexMissionAdmin'
 import KohidexEventAdmin from './KohidexEventAdmin'
-const enabled=Boolean(kohidexTestDb)
-const demoModule=()=>import('../lib/kohidexDemo.mjs')
+const enabled=Boolean(kohidexDb)
 const PAGE_SIZE=12;
 const TAB_HASH={packs:'kd-packs',album:'kd-album',missions:'kd-rewards',success:'kd-success',trades:'kd-trades',admin:'kd-admin'};
 const readTab=()=>({'#kd-packs':'packs','#kd-history':'packs','#kd-album':'album','#kd-rewards':'missions','#kd-success':'success','#kd-trades':'trades','#kd-admin':'admin','#kd-mission-admin':'admin'}[location.hash]||'packs');
 export default function KohidexPage(){
- const auth=useKohidexTestAuth(),[mode,setMode]=useState(()=>preview()&&new URLSearchParams(location.search).get('mode')==='member'?'member':'demo');
- if(!preview())return <section className="kd-page"><h1>Kohidex<span>.</span></h1><p>La collection personnelle est en préparation.</p><a href="/herbarium/">Consulter le catalogue</a></section>;
- return <KohidexCollection key={mode==='demo'?'demo':'member:'+(auth.user?.id||'guest')} mode={mode} setMode={setMode} auth={auth}/>;
+ const auth=useCommunityAuth();
+ if(!enabled)return <section className="kd-page"><h1>Kohidex<span>.</span></h1><p>La collection personnelle est indisponible.</p><a href="/herbarium/">Consulter le catalogue</a></section>;
+ return <KohidexCollection key={auth.user?.id||'guest'} auth={auth}/>;
 }
-function KohidexCollection({mode,setMode,auth}){
- const {user,loading}=auth,[rows,setRows]=useState([]),[state,setState]=useState(null),[error,setError]=useState(''),[busy,setBusy]=useState(false),[selected,setSelected]=useState(null),[filter,setFilter]=useState('all'),[search,setSearch]=useState(''),[rarity,setRarity]=useState('all'),[order,setOrder]=useState('number'),[page,setPage]=useState(1)
+function KohidexCollection({auth}){
+ const {user,loading}=auth,[rows,setRows]=useState([]),[state,setState]=useState(null),[error,setError]=useState(''),[selected,setSelected]=useState(null),[filter,setFilter]=useState('all'),[search,setSearch]=useState(''),[rarity,setRarity]=useState('all'),[order,setOrder]=useState('number'),[page,setPage]=useState(1)
  const [tab,setTab]=useState(readTab),[adminAccess,setAdminAccess]=useState(null);
  const tabNav=useRef(null);
  const frame=useRef(null),active=useRef(null),inFlight=useRef(null),generation=useRef(0)
- useEffect(()=>{if(!preview())return;let live=true;fetch('/atlas-genetique/data.json?v=33').then(r=>{if(!r.ok)throw Error('Catalogue indisponible');return r.json()}).then(d=>{if(live)setRows(d.rows.filter(r=>r.collectible?.art?.preview).sort((a,b)=>a.collectible.number.localeCompare(b.collectible.number)))}).catch(e=>{if(live)setError(e.message)});return()=>{live=false}},[])
- const refresh=useCallback(async()=>{if(!rows.length||!preview())return;const g=generation.current;try{const result=mode==='demo'?await(await demoModule()).demoState(rows):enabled&&user?await rpc('ks_kohidex_state'):null;if(g===generation.current){setState(result);setError('')}}catch(e){if(g===generation.current){setState(null);setError(e.message||'Collection indisponible')}}},[mode,rows,user?.id])
+ useEffect(()=>{let live=true;fetch('/atlas-genetique/data.json?v=33').then(r=>{if(!r.ok)throw Error('Catalogue indisponible');return r.json()}).then(d=>{if(live)setRows(d.rows.filter(r=>r.collectible?.art?.preview).sort((a,b)=>a.collectible.number.localeCompare(b.collectible.number)))}).catch(e=>{if(live)setError(e.message)});return()=>{live=false}},[])
+ const refresh=useCallback(async()=>{if(!rows.length)return;const g=generation.current;try{const result=user?await rpc('ks_kohidex_state'):null;if(g===generation.current){setState(result);setError('')}}catch(e){if(g===generation.current){setState(null);setError(e.message||'Collection indisponible')}}},[rows,user?.id])
  useEffect(()=>{generation.current++;active.current=null;inFlight.current=null;setSelected(null);setState(null);setError('');refresh();return()=>{generation.current++}},[refresh])
  const hasState=Boolean(state);
- useEffect(()=>{if(mode!=='member'||!user||!hasState){setAdminAccess(null);return;}let live=true;rpc('ks_kohidex_rewards').then(data=>{if(live)setAdminAccess(data.isAdmin===true)}).catch(()=>{if(live)setAdminAccess(false)});return()=>{live=false}},[mode,user?.id,hasState]);
- const tabs=[{id:'packs',label:'Mes boosters'},{id:'album',label:'Mon album'},{id:'missions',label:'Missions'},{id:'success',label:'Succès'},...(mode==='member'?[{id:'trades',label:'Échanges'}]:[]),...(mode==='demo'||adminAccess===true?[{id:'admin',label:mode==='demo'?'Administration (test)':'Administration'}]:[])];
+ useEffect(()=>{if(!user||!hasState){setAdminAccess(null);return;}let live=true;rpc('ks_kohidex_rewards').then(data=>{if(live)setAdminAccess(data.isAdmin===true)}).catch(()=>{if(live)setAdminAccess(false)});return()=>{live=false}},[user?.id,hasState]);
+ const tabs=[{id:'packs',label:'Mes boosters'},{id:'album',label:'Mon album'},{id:'missions',label:'Missions'},{id:'success',label:'Succès'},{id:'trades',label:'Échanges'},...(adminAccess===true?[{id:'admin',label:'Administration'}]:[])];
  const visibleTab=tabs.some(t=>t.id===tab)?tab:'packs';
  function switchTab(id,focus=false){if(active.current||!tabs.some(t=>t.id===id))return;setTab(id);const hash='#'+TAB_HASH[id];if(location.hash!==hash)window.history.pushState(window.history.state,'',location.pathname+location.search+hash);if(focus)tabNav.current?.querySelector('[data-tab="'+id+'"]')?.focus();}
  useEffect(()=>{function sync(){if(active.current){if(location.hash!=='#kd-packs')window.history.replaceState(window.history.state,'',location.pathname+location.search+'#kd-packs');return;}setTab(readTab())}window.addEventListener('hashchange',sync);window.addEventListener('popstate',sync);return()=>{window.removeEventListener('hashchange',sync);window.removeEventListener('popstate',sync)}},[]);
@@ -44,15 +42,14 @@ function KohidexCollection({mode,setMode,auth}){
    if(event.data.type!=='kohidex-open'||typeof event.data.request!=='string')return;
    const source=event.source,request=event.data.request,g=generation.current;
    try{
-    if(!inFlight.current)inFlight.current=mode==='demo'?demoModule().then(m=>m.demoOpen(rows,current.pack.id)):rpc('ks_kohidex_open',{p_pack:current.pack.id});
+    if(!inFlight.current)inFlight.current=rpc('ks_kohidex_open',{p_pack:current.pack.id});
     const pulls=await inFlight.current;
     if(active.current!==current||g!==generation.current)return;
     source.postMessage({type:'kohidex-result',session:current.session,request,pulls},location.origin);refresh();
    }catch(e){if(active.current===current&&g===generation.current){inFlight.current=null;source.postMessage({type:'kohidex-result',session:current.session,request,error:e.message||'Ouverture indisponible'},location.origin)}}
   }
   window.addEventListener('message',onMessage);return()=>window.removeEventListener('message',onMessage)
- },[mode,rows,refresh])
- async function extra(){if(busy||mode!=='demo')return;setBusy(true);try{await(await demoModule()).demoGrant();await refresh()}catch(e){setError(e.message)}finally{setBusy(false)}}
+ },[rows,refresh])
  const owned=useMemo(()=>new Map((state?.cards||[]).map(c=>[c.id,c.quantity])),[state]),cards=useMemo(()=>{const eligible=new Set(state?.catalogue||rows.map(r=>r.id));return rows.filter(r=>eligible.has(r.id))},[state,rows]),available=(state?.packs||[]).filter(p=>!p.opened_at),history=(state?.packs||[]).filter(p=>p.opened_at).reverse(),total=[...owned.values()].reduce((a,b)=>a+b,0)
  const stats=useMemo(()=>tiers.map((name,i)=>{const subset=cards.filter(r=>demoTier(r)===i);return {name,all:subset.length,owned:subset.filter(r=>owned.has(r.id)).length}}),[cards,owned])
  const normalize=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -60,19 +57,15 @@ function KohidexCollection({mode,setMode,auth}){
  const pages=Math.max(1,Math.ceil(visible.length/PAGE_SIZE)),safePage=Math.min(page,pages);
  const pageRows=useMemo(()=>visible.slice((safePage-1)*PAGE_SIZE,safePage*PAGE_SIZE),[visible,safePage]);
  const albumEntries=useMemo(()=>Object.fromEntries(pageRows.map(r=>[r.id,{quantity:owned.get(r.id)||0,rarity:tiers[demoTier(r)]}])),[pageRows,owned])
- useEffect(()=>setPage(1),[filter,rarity,search,order,mode])
- if(!preview())return <section className="kd-page"><h1>Kohidex<span>.</span></h1><p>La collection personnelle est en préparation.</p><a href="/herbarium/">Consulter le catalogue</a></section>
+ useEffect(()=>setPage(1),[filter,rarity,search,order])
  return <section className="kd-page"><header className="kd-heading"><div><p className="kd-eyebrow">KISSA SŌKO / SAISON 01 · VARIÉTÉS</p><h1>Ma collection<span>.</span></h1></div><a href="/herbarium/">Catalogue complet →</a></header>
- <div className="kd-switch"><button type="button" disabled={!!selected} aria-pressed={mode==='demo'} onClick={()=>setMode('demo')}>Démonstration locale</button><button type="button" disabled={!!selected||!enabled} aria-pressed={mode==='member'} onClick={()=>setMode('member')}>Compte membre (test)</button></div>
- <p className="kd-notice">{mode==='demo'?'Démonstration locale, sans compte.': 'Kohidex-dev · comptes et tirages de test indépendants de Kissa Sōko.'}</p>
- {mode==='member'&&<KohidexTestAuth user={user} loading={loading} disabled={!!selected}/>} 
- {mode==='member'&&user&&!state&&!loading&&<p>Si l'accès est refusé, le compte doit être autorisé dans Kohidex-dev après confirmation de l'adresse.</p>}
+ <div className="kd-test-auth"><div><strong>{user?memberName(user):'Compte Kissa Sōko'}</strong><p>{user?'Ton album personnel':'Connecte-toi pour retrouver ta collection et tes boosters.'}</p></div>{user?<button className="kd-secondary" disabled={!!selected} onClick={auth.signOut}>Déconnexion</button>:<button className="kd-button" disabled={loading} onClick={auth.openAuth}>{loading?'Vérification…':'Se connecter / S’inscrire'}</button>}</div>
  {error&&<p role="alert" className="kd-error">{error} <button type="button" onClick={refresh}>Réessayer</button></p>}
  {state&&<><div className="kd-stats"><div><strong>{owned.size}/{cards.length}</strong><span>Cartes uniques</span></div><div><strong>{total-owned.size}</strong><span>Doublons</span></div><div><strong>{available.length}</strong><span>Boosters disponibles</span></div><div><strong>{history.length}</strong><span>Ouvertures</span></div></div>
  <progress value={owned.size} max={Math.max(cards.length,1)} aria-label="Progression de la collection"/>
  <nav ref={tabNav} className="kd-section-nav kd-tabs" role="tablist" aria-label="Kohidex">{tabs.map(t=><button type="button" key={t.id} data-tab={t.id} id={'kd-tab-'+t.id} role="tab" aria-selected={visibleTab===t.id} aria-controls={'kd-panel-'+t.id} tabIndex={visibleTab===t.id?0:-1} disabled={!!selected&&t.id!=='packs'} onClick={()=>switchTab(t.id)} onKeyDown={e=>tabKey(e,t.id)}>{t.label}{t.id==='packs'&&available.length>0&&<span className="kd-tab-count">{available.length}</span>}</button>)}</nav>
  {visibleTab==='packs'&&<section className="kd-tab-panel" role="tabpanel" id="kd-panel-packs" aria-labelledby="kd-tab-packs">
- <div className="kd-packs" id="kd-packs"><div><p className="kd-eyebrow">RÉCOMPENSES</p><h2>Mes boosters<span>.</span></h2><p>{available.length?'Un booster vous attend.':'Aucun booster disponible.'}</p></div>{available[0]&&<button className="kd-button" disabled={!!selected} onClick={()=>choose(available[0])}>Ouvrir un booster →</button>}{mode==='demo'&&<button className="kd-secondary" disabled={busy||!!selected} onClick={extra}>Ajouter un booster fictif</button>}</div>
+ <div className="kd-packs" id="kd-packs"><div><p className="kd-eyebrow">RÉCOMPENSES</p><h2>Mes boosters<span>.</span></h2><p>{available.length?'Un booster vous attend.':'Aucun booster disponible.'}</p></div>{available[0]&&<button className="kd-button" disabled={!!selected} onClick={()=>choose(available[0])}>Ouvrir un booster →</button>}</div>
  {selected&&<div className="kd-opening"><button className="kd-secondary" onClick={close}>Retour à ma collection</button><iframe key={selected.session} ref={frame} title="Ouverture Kohidex" src={'/herbarium/booster.html?collection='+encodeURIComponent(selected.session)} /></div>}
  <details className="kd-history"><summary>Historique des ouvertures ({history.length})</summary>{history.map(p=><div key={p.id}><span>{new Date(p.opened_at).toLocaleString('fr-FR')} · Saison {p.season}</span><button className="kd-secondary" disabled={!!selected} onClick={()=>choose(p)}>Revoir le tirage</button></div>)}</details></section>}
  {visibleTab==='album'&&<section className="kd-tab-panel" role="tabpanel" id="kd-panel-album" aria-labelledby="kd-tab-album">
@@ -83,8 +76,8 @@ function KohidexCollection({mode,setMode,auth}){
  {visible.length?<AlbumCards rows={pageRows} entries={albumEntries}/>:<div className="kd-empty-results"><p>Aucune carte ne correspond à ces filtres.</p><button className="kd-secondary" onClick={()=>{setFilter('all');setRarity('all');setSearch('')}}>Afficher toutes les cartes</button></div>}
  {pages>1&&<nav className="kd-pagination" aria-label="Pages de l’album"><button type="button" className="kd-secondary" disabled={safePage===1} onClick={()=>setPage(safePage-1)}>← Précédente</button><label>Page <select value={safePage} onChange={e=>setPage(Number(e.target.value))}>{Array.from({length:pages},(_,i)=><option key={i+1} value={i+1}>{i+1}</option>)}</select> / {pages}</label><button type="button" className="kd-secondary" disabled={safePage===pages} onClick={()=>setPage(safePage+1)}>Suivante →</button></nav>}
 </section>}
- {(visibleTab==='missions'||visibleTab==='success')&&<section className="kd-tab-panel" role="tabpanel" id={'kd-panel-'+visibleTab} aria-labelledby={'kd-tab-'+visibleTab}><KohidexRewards mode={mode} state={state} rows={cards} refresh={refresh} disabled={!!selected} section={visibleTab} onBoosters={()=>switchTab('packs')}/></section>}
- {visibleTab==='trades'&&mode==='member'&&<section className="kd-tab-panel" role="tabpanel" id="kd-panel-trades" aria-labelledby="kd-tab-trades"><KohidexTrades rows={cards} state={state} refresh={refresh} disabled={!!selected}/></section>}
- {visibleTab==='admin'&&(mode==='demo'||adminAccess===true)&&<section className="kd-tab-panel" role="tabpanel" id="kd-panel-admin" aria-labelledby="kd-tab-admin">{mode==='demo'?<KohidexAdmin state={state} rows={cards} refresh={refresh} disabled={!!selected}/>:<><h2>Administration<span>.</span></h2><KohidexMissionAdmin rows={cards} disabled={!!selected}/><KohidexEventAdmin disabled={!!selected}/></>}</section>}</>}
- {!state&&!error&&!(mode==='member'&&!user)&&<p>Chargement de la collection…</p>}</section>
+ {(visibleTab==='missions'||visibleTab==='success')&&<section className="kd-tab-panel" role="tabpanel" id={'kd-panel-'+visibleTab} aria-labelledby={'kd-tab-'+visibleTab}><KohidexRewards state={state} refresh={refresh} disabled={!!selected} section={visibleTab} onBoosters={()=>switchTab('packs')}/></section>}
+ {visibleTab==='trades'&&<section className="kd-tab-panel" role="tabpanel" id="kd-panel-trades" aria-labelledby="kd-tab-trades"><KohidexTrades rows={cards} state={state} refresh={refresh} disabled={!!selected}/></section>}
+ {visibleTab==='admin'&&adminAccess===true&&<section className="kd-tab-panel" role="tabpanel" id="kd-panel-admin" aria-labelledby="kd-tab-admin"><h2>Administration<span>.</span></h2><KohidexMissionAdmin rows={cards} disabled={!!selected}/><KohidexEventAdmin disabled={!!selected}/></section>}</>}
+ {!state&&!error&&(user||loading)&&<p>Chargement de la collection…</p>}</section>
 }

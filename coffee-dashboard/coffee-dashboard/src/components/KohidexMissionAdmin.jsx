@@ -1,6 +1,6 @@
 import {useEffect,useState} from 'react'
-import {kohidexRpc} from '../lib/kohidexTestClient'
-import {weekInfo} from '../lib/kohidexRewards.mjs'
+import {kohidexRpc} from '../lib/kohidexClient'
+import {weekInfo} from '../lib/kohidexWeek.mjs'
 export default function KohidexMissionAdmin({rows,disabled}){
  const [week,setWeek]=useState(()=>weekInfo(new Date(Date.now()+7*86400000)).key),[kind,setKind]=useState('quiz'),[draft,setDraft]=useState(null),[bank,setBank]=useState([]),[search,setSearch]=useState(''),[busy,setBusy]=useState(false),[error,setError]=useState(''),[message,setMessage]=useState('');
  const args={p_week:week,p_kind:kind};

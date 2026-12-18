@@ -1,5 +1,5 @@
 import {useEffect,useMemo,useRef,useState} from 'react'
-import {kohidexRpc} from '../lib/kohidexTestClient'
+import {kohidexRpc} from '../lib/kohidexClient'
 import {demoTier,tiers} from '../lib/kohidexLoot.mjs'
 import {filterTradeOffers,TRADE_PAGE_SIZE} from '../lib/kohidexTrades.mjs'
 import KohidexCardRenderer from './KohidexCardRenderer'

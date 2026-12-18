@@ -1,5 +1,5 @@
 import {useEffect,useState} from 'react'
-import {kohidexRpc} from '../lib/kohidexTestClient'
+import {kohidexRpc} from '../lib/kohidexClient'
 export default function KohidexEventAdmin({disabled}){
  const [events,setEvents]=useState([]),[title,setTitle]=useState(''),[expires,setExpires]=useState(''),[max,setMax]=useState(100),[code,setCode]=useState(''),[error,setError]=useState(''),[busy,setBusy]=useState(false)
  const load=async()=>setEvents(await kohidexRpc('ks_kohidex_list_events'))
