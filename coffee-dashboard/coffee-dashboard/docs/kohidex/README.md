@@ -68,3 +68,7 @@ Prototype local : quiz café hebdomadaire (3/3), mission atlas hebdomadaire (1/1
 
 ## Atelier 13 · Administration locale et banques de questions
 99 questions générales et 36 découvertes liées aux notices de l’atlas. Calendriers indépendants ; rotation sans répétition avant épuisement de chaque banque. Suppression des slogans inutiles. Edition des missions par semaine, recherche des banques, export JSON, codes locaux à expiration et désactivation, une réclamation par code. Le contenu d'une mission déjà réclamée est verrouillé localement. Pas de rôle admin réel ni de mutation Supabase. Relecture éditoriale nécessaire avant publication.
+
+
+## Atelier 14 · Base de test Supabase
+Projet Kohidex-dev créé le 18 décembre 2026, schéma de collection installé et contrôlé (150 cartes, taux validés, tests SQL transactionnels et contrôle des accès). Base laissée désactivée, sans compte ni tirage résiduel. Détails et prochaines étapes dans COLLECTION.md. Aucun changement de production. Les interfaces de récompenses et administration restent locales ; la connexion Auth/preview reste à réaliser.
