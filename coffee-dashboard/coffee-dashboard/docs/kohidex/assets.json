@@ -1,0 +1,49 @@
+{
+  "project": "Kohidex",
+  "formerName": "Herbarium",
+  "brand": "Kissa Sōko",
+  "season": {
+    "number": 1,
+    "name": "Variétés"
+  },
+  "palette": {
+    "paper": "#f4ede3",
+    "ink": "#07172b",
+    "orange": "#da5d16"
+  },
+  "fonts": {
+    "title": "Bodoni Moda italic 800",
+    "body": "DM Sans"
+  },
+  "assets": [
+    {
+      "path": "public/kissa-hero-botanical.png",
+      "role": "Illustration originale du booster",
+      "source": "Kissa Sōko, existant",
+      "sha": "94f9c06a66f443484ace333e05c5c042d92c364c"
+    },
+    {
+      "path": "public/kissa-bottom-botanical.png",
+      "role": "Illustration originale disponible",
+      "source": "Kissa Sōko, existant",
+      "sha": "66ea87d02f1cac94924690be3921a825659cb3bc"
+    },
+    {
+      "path": "public/herbarium/brand/kohidex-back.svg",
+      "role": "Motif du dos universel",
+      "source": "Adaptation vectorielle du langage graphique Kissa Sōko",
+      "season": null
+    },
+    {
+      "path": "public/herbarium/booster.css",
+      "role": "Matière, composition et typographie web"
+    },
+    {
+      "path": "public/herbarium/art/",
+      "role": "Photos du catalogue, crédits et droits à confirmer"
+    }
+  ],
+  "validatedAnimationCommit": "5114aa9bf8d4fe994ec811ec1f4703696d6ff9bf",
+  "state": "preview-only",
+  "notes": "Les maquettes générées précédemment ne sont pas les assets web de production. Les visuels actuels sont éditables et réutilisent les sources du dépôt."
+}

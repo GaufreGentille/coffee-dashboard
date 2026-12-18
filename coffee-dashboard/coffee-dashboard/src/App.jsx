@@ -4,6 +4,7 @@ import InstaVeillePanel from './components/InstaVeillePanel'
 import CommunityPage from './components/CommunityPage'
 import { gearVisual } from './lib/gearVisual.mjs'
 import { useCommunityAuth } from './components/CommunityAuth'
+import KohidexPage from './components/KohidexPage'
 import HomePage from './HomePage'
 import { useTwitchLive, TwitchLiveBadge, TwitchLiveDock } from './components/TwitchLive'
 import SiteMenu from './components/SiteMenu'
@@ -58,6 +59,7 @@ const TABS = [
   { id:'community', label:'Communauté', nav:true  },
   // Les marchés sont visibles dans le bandeau, les playlists dans le menu.
   { id:'atlas', label:'Atlas génétique', nav:false, href:'/atlas-genetique/' },
+  { id:'herbarium', label:'Kohidex', nav:false, href:'/herbarium/' },
   { id:'game',      label:'Jeu',        nav:false, href:'/hangar-torref-843/' },
 ]
 
@@ -933,7 +935,7 @@ function ScrollTopButton() {
 /* ---------- Application ---------- */
 
 export default function App() {
-  const [tab, setTab] = useState('home')
+  const [tab, setTab] = useState(() => new URLSearchParams(location.search).get('kohidex')==='collection'?'kohidex-collection':'home')
   const [lastRefresh, setLastRefresh] = useState(null)
   const [menuOpen, setMenuOpen] = useState(false)
   const live = useTwitchLive()
@@ -1032,6 +1034,7 @@ export default function App() {
             {tab==='instagram' && <PrivateVeillePage />}
 
             {tab==='community' && <CommunityPage />}
+            {tab==='kohidex-collection' && <KohidexPage />}
 
             {tab==='science' && (
               science.loading ? <Spinner label="Recherche d'articles scientifiques..." /> :

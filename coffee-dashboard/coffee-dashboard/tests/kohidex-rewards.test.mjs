@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {webcrypto} from 'node:crypto';
+import {weeklyMissions,weekInfo,achievements,DEMO_CODE} from '../src/lib/kohidexRewards.mjs';
+import {demoState,demoOpen,demoSubmitMission,demoRedeemCode,demoClaimAchievement} from '../src/lib/kohidexDemo.mjs';
+const store=new Map();Object.defineProperty(globalThis,'localStorage',{configurable:true,value:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)}});
+if(!globalThis.crypto)Object.defineProperty(globalThis,'crypto',{value:webcrypto});
+if(!globalThis.navigator)Object.defineProperty(globalThis,'navigator',{value:{}});
+const rows=JSON.parse(readFileSync(new URL('../public/atlas-genetique/data.json',import.meta.url),'utf8')).rows.filter(r=>r.collectible?.art?.preview);
+test('Monday Paris boundary and valid rotating content',()=>{assert.equal(weekInfo(new Date('2026-12-20T22:59:00Z')).key,'2026-12-14');assert.equal(weekInfo(new Date('2026-12-20T23:00:00Z')).key,'2026-12-21');for(let i=0;i<4;i++){const m=weeklyMissions(new Date(Date.UTC(2026,11,7+i*7)));assert.equal(m.length,2);for(const q of m.flatMap(x=>x.questions))assert.ok(q.answer>=0&&q.answer<q.choices.length);}});
+test('claims, duplicate refusal and unchanged inventory',async()=>{store.clear();let s=await demoState(rows);assert.equal(s.packs.length,1);const now=new Date('2026-12-17T12:00:00Z');for(const m of weeklyMissions(now)){assert.equal((await demoSubmitMission(m.id,m.key,[],now)).granted,false);assert.equal((await demoSubmitMission(m.id,m.key,m.questions.map(q=>q.answer),now)).granted,true);assert.equal((await demoSubmitMission(m.id,m.key,m.questions.map(q=>q.answer),now)).granted,false);}await assert.rejects(demoRedeemCode('invalid'));assert.equal((await demoRedeemCode(DEMO_CODE)).granted,true);assert.equal((await demoRedeemCode(DEMO_CODE)).granted,false);await assert.rejects(demoClaimAchievement(rows,'first'));const first=s.packs[0].id;await demoOpen(rows,first);s=await demoState(rows);assert.equal(s.cards.reduce((n,c)=>n+c.quantity,0),5);assert.equal((await demoClaimAchievement(rows,'first')).granted,true);assert.equal((await demoClaimAchievement(rows,'first')).granted,false);s=await demoState(rows);assert.equal(s.packs.length,5);assert.equal(achievements(rows,s.cards).find(a=>a.id==='first').ready,true);});

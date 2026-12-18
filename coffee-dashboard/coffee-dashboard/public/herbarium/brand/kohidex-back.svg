@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 880" role="img" aria-label="Motif du dos universel Kohidex">
+<defs>
+ <g id="sprig" stroke="#f4ede3" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M315 324Q315 265 315 216M315 274Q250 246 189 215M315 274Q380 246 441 215"/>
+  <path d="M291 259C253 204 205 192 147 213C184 245 231 277 291 259Z M339 259C377 204 425 192 483 213C446 245 399 277 339 259Z"/>
+  <path d="M147 213Q227 219 291 259M483 213Q403 219 339 259M195 218Q214 237 239 240M435 218Q416 237 391 240"/>
+  <path d="M315 216Q298 176 270 151M315 216Q332 176 360 151M270 151C246 134 244 111 255 103C278 107 291 128 270 151ZM360 151C384 134 386 111 375 103C352 107 339 128 360 151Z"/>
+  <g stroke="#07172b" stroke-width="5" fill="#da5d16"><circle cx="289" cy="210" r="26"/><circle cx="341" cy="210" r="26"/><circle cx="315" cy="243" r="27"/></g>
+  <g stroke="none" fill="#07172b"><ellipse cx="281" cy="200" rx="3.6" ry="6" transform="rotate(32 281 200)"/><ellipse cx="349" cy="200" rx="3.6" ry="6" transform="rotate(-32 349 200)"/><ellipse cx="307" cy="233" rx="3.6" ry="6" transform="rotate(25 307 233)"/></g>
+ </g>
+</defs>
+<rect width="630" height="880" rx="30" fill="#07172b"/>
+<rect x="26" y="26" width="578" height="828" rx="16" stroke="#f4ede3" stroke-width="3.2" fill="none"/>
+<path d="M55 92V64Q55 55 64 55H92M538 55H566Q575 55 575 64V92M575 788V816Q575 825 566 825H538M92 825H64Q55 825 55 816V788" stroke="#f4ede3" stroke-width="2" fill="none" stroke-linecap="round"/>
+<g fill="#da5d16"><circle cx="65" cy="65" r="5"/><circle cx="565" cy="65" r="5"/><circle cx="65" cy="815" r="5"/><circle cx="565" cy="815" r="5"/></g>
+<use href="#sprig"/><use href="#sprig" transform="rotate(180 315 440)"/>
+<path d="M135 489H192M438 489H495" stroke="#da5d16" stroke-width="3.8" stroke-linecap="round"/>
+</svg>
