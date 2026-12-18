@@ -33,7 +33,7 @@ begin
  if jsonb_typeof(p_draft)<>'object' or octet_length(p_draft::text)>24000 then raise exception 'Contenu invalide';end if;
  t:=btrim(p_draft->>'title');d:=coalesce(p_draft->>'description','');qs:=p_draft->'questions';h:=p_draft->>'href';
  if t is null or length(t) not between 1 and 150 or length(d)>600 or coalesce(jsonb_typeof(qs),'')<>'array' then raise exception 'Contenu invalide';end if;
- if jsonb_array_length(qs)<>case when p_kind='quiz' then 3 else 1 end then raise exception 'Nombre de questions invalide';end if;
+ if jsonb_array_length(qs)<>(case when p_kind='quiz' then 3 else 1 end) then raise exception 'Nombre de questions invalide';end if;
  if p_kind='discovery' then
  if h is null or not exists(select 1 from kohidex_private.cards c where c.active and h='/atlas-genetique/?cultivar='||c.id||'#detail') then raise exception 'Fiche inconnue';end if;
  else h:=null;end if;
