@@ -76,3 +76,7 @@ Projet Kohidex-dev créé le 18 décembre 2026, schéma de collection installé 
 
 ## Atelier 15 · Session de test indépendante
 Connexion et inscription Kohidex-dev dans la preview, clé publique et stockage de session distincts, mode membre accessible sans configuration des variables de production. Aucun changement de la communauté. La base reste désactivée jusqu'à autorisation du premier compte confirmé. Voir COLLECTION.md pour le retour de confirmation et les vérifications.
+
+
+## Atelier 16 · Récompenses serveur
+Missions, succès, codes événementiels et administration des codes sur Kohidex-dev. Voir COLLECTION.md pour les limites de test et la séparation production.
