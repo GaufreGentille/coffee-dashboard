@@ -22,7 +22,7 @@ function KohidexCollection({auth}){
  const [tab,setTab]=useState(readTab),[adminAccess,setAdminAccess]=useState(null);
  const tabNav=useRef(null);
  const frame=useRef(null),active=useRef(null),inFlight=useRef(null),generation=useRef(0)
- useEffect(()=>{let live=true;fetch('/atlas-genetique/data.json?v=33').then(r=>{if(!r.ok)throw Error('Catalogue indisponible');return r.json()}).then(d=>{if(live)setRows(d.rows.filter(r=>r.collectible?.art?.preview).sort((a,b)=>a.collectible.number.localeCompare(b.collectible.number)))}).catch(e=>{if(live)setError(e.message)});return()=>{live=false}},[])
+ useEffect(()=>{let live=true;fetch('/atlas-genetique/data.json?v=34').then(r=>{if(!r.ok)throw Error('Catalogue indisponible');return r.json()}).then(d=>{if(live)setRows(d.rows.filter(r=>r.collectible?.art?.preview).sort((a,b)=>a.collectible.number.localeCompare(b.collectible.number)))}).catch(e=>{if(live)setError(e.message)});return()=>{live=false}},[])
  const refresh=useCallback(async()=>{if(!rows.length)return;const g=generation.current;try{const result=user?await rpc('ks_kohidex_state'):null;if(g===generation.current){setState(result);setError('')}}catch(e){if(g===generation.current){setState(null);setError(e.message||'Collection indisponible')}}},[rows,user?.id])
  useEffect(()=>{generation.current++;active.current=null;inFlight.current=null;setSelected(null);setState(null);setError('');refresh();return()=>{generation.current++}},[refresh])
  const hasState=Boolean(state);

@@ -1016,9 +1016,9 @@
           "file": "/herbarium/art/001_typica.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -1167,9 +1167,9 @@
           "file": "/herbarium/art/002_bourbon.webp",
           "position": "45% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -1327,9 +1327,9 @@
           "file": "/herbarium/art/017_caturra.webp",
           "position": "50% 45%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -1396,9 +1396,9 @@
           "file": "/herbarium/art/026_villa_sarchi.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -1474,9 +1474,9 @@
           "file": "/herbarium/art/016_maragogipe.webp",
           "position": "45% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -1520,9 +1520,9 @@
           "file": "/herbarium/art/008_pacas.webp",
           "position": "52% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -1662,9 +1662,9 @@
           "file": "/herbarium/art/030_pache.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -1731,9 +1731,9 @@
           "file": "/herbarium/art/022_mundo_novo.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -1800,9 +1800,9 @@
           "file": "/herbarium/art/023_catuai_vermelho.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
@@ -1871,9 +1871,9 @@
           "file": "/herbarium/art/015_pacamara.webp",
           "position": "50% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -1983,9 +1983,9 @@
           "file": "/herbarium/art/018_sl28.webp",
           "position": "52% 43%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
@@ -2049,9 +2049,9 @@
           "file": "/herbarium/art/021_sl34.webp",
           "position": "50% 46%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
@@ -2115,9 +2115,9 @@
           "file": "/herbarium/art/036_k7.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
@@ -2163,9 +2163,9 @@
           "file": "/herbarium/art/041_kent.webp",
           "position": "70% 48%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -2205,9 +2205,9 @@
           "file": "/herbarium/art/062_jackson_2_1257.webp",
           "position": "55% 60%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -2272,9 +2272,9 @@
           "file": "/herbarium/art/025_sudan_rume.webp",
           "position": "50% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
@@ -2357,9 +2357,9 @@
           "file": "/herbarium/art/003_gesha.webp",
           "position": "53% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -2470,9 +2470,9 @@
           "file": "/herbarium/art/020_java.webp",
           "position": "50% 51%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
@@ -2513,9 +2513,9 @@
           "file": "/herbarium/art/039_bourbon_mayaguez_139.webp",
           "position": "50% 55%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
@@ -2613,9 +2613,9 @@
           "file": "/herbarium/art/063_bourbon_mayaguez_71.webp",
           "position": "50% 65%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -2644,9 +2644,9 @@
           "file": "/herbarium/art/060_hybride_de_timor.webp",
           "position": "38% 55%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -2794,9 +2794,9 @@
           "file": "/herbarium/art/029_catimor.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -2830,9 +2830,9 @@
           "file": "/herbarium/art/061_sarchimor.webp",
           "position": "56% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -2921,14 +2921,14 @@
         "number": "151",
         "edition": "Origines",
         "finish": "emboss",
-        "note": "Population CATIE issue du programme Sarchimor ; matériel non fixé. Photographie fournie pour le prototype ; identification variétale et droits à confirmer.",
+        "note": "Population CATIE issue du programme Sarchimor ; matériel non fixé. Identification variétale de la photographie à confirmer.",
         "art": {
           "file": "/herbarium/art/151_t5296.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -2999,9 +2999,9 @@
           "file": "/herbarium/art/081_cuscatleco.webp",
           "position": "30% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -3029,9 +3029,9 @@
           "file": "/herbarium/art/031_parainema.webp",
           "position": "50% 58%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -3124,9 +3124,9 @@
           "file": "/herbarium/art/083_limani.webp",
           "position": "66% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -3155,9 +3155,9 @@
           "file": "/herbarium/art/048_iapar_59.webp",
           "position": "35% 48%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -3264,9 +3264,9 @@
           "file": "/herbarium/art/037_obata_vermelho.webp",
           "position": "50% 47%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
@@ -3313,9 +3313,9 @@
           "file": "/herbarium/art/033_marsellesa.webp",
           "position": "50% 52%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -3412,9 +3412,9 @@
           "file": "/herbarium/art/088_ipr_107.webp",
           "position": "50% 66%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -3470,9 +3470,9 @@
           "file": "/herbarium/art/034_centroamericano.webp",
           "position": "58% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
@@ -3541,9 +3541,9 @@
           "file": "/herbarium/art/049_milenio.webp",
           "position": "50% 48%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -3618,9 +3618,9 @@
           "file": "/herbarium/art/050_mundo_maya.webp",
           "position": "50% 44%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -3707,9 +3707,9 @@
           "file": "/herbarium/art/066_esperanza.webp",
           "position": "55% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -3793,9 +3793,9 @@
           "file": "/herbarium/art/065_casiopea.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -3869,9 +3869,9 @@
           "file": "/herbarium/art/085_h3.webp",
           "position": "65% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -3921,9 +3921,9 @@
           "file": "/herbarium/art/028_starmaya.webp",
           "position": "48% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -3994,9 +3994,9 @@
           "file": "/herbarium/art/044_s795.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -4175,9 +4175,9 @@
           "file": "/herbarium/art/090_ab3_java.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -4206,9 +4206,9 @@
           "file": "/herbarium/art/043_anacafe_14.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -4298,9 +4298,9 @@
           "file": "/herbarium/art/032_batian.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -4354,9 +4354,9 @@
           "file": "/herbarium/art/091_bpl10_java.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -4405,9 +4405,9 @@
           "file": "/herbarium/art/092_caripe_criollo.webp",
           "position": "50% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -4435,9 +4435,9 @@
           "file": "/herbarium/art/054_catigua_mg2.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -4539,9 +4539,9 @@
           "file": "/herbarium/art/110_catimor_129.jpg",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -4618,9 +4618,9 @@
           "file": "/herbarium/art/047_costa_rica_95.webp",
           "position": "50% 36%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -4712,9 +4712,9 @@
           "file": "/herbarium/art/111_ec15_mundomex.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -4742,9 +4742,9 @@
           "file": "/herbarium/art/067_evaluna.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -4833,17 +4833,18 @@
       "collectible": {
         "number": "112",
         "edition": "Origines",
-        "finish": "vintage",
+        "finish": "mat",
         "art": {
           "file": "/herbarium/art/112_fronton.jpg",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
-        }
+        },
+        "drawTier": 1
       }
     },
     {
@@ -4900,9 +4901,9 @@
           "file": "/herbarium/art/093_harar_rwanda.webp",
           "position": "50% 48%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -4930,9 +4931,9 @@
           "file": "/herbarium/art/074_ihcafe_90.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -5017,14 +5018,14 @@
         "number": "087",
         "edition": "Origines",
         "finish": "mat",
-        "note": "Catuaí Vermelho IAC 99 × Icatu nain. Sélection IAC puis IDR-Paraná. Nouvelle photographie fournie comme IPR 103 ; identification et droits à confirmer. L’ancienne photographie avec panneau IPR-107 est écartée.",
+        "note": "Catuaí Vermelho IAC 99 × Icatu nain. Sélection IAC puis IDR-Paraná. Nouvelle photographie fournie comme IPR 103 ; identification à confirmer. L’ancienne photographie avec panneau IPR-107 est écartée.",
         "art": {
           "file": "/herbarium/art/087_ipr_103.webp",
           "position": "66% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -5074,9 +5075,9 @@
           "file": "/herbarium/art/089_kartika_1.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -5137,9 +5138,9 @@
           "file": "/herbarium/art/094_kp423.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -5169,9 +5170,9 @@
           "file": "/herbarium/art/068_lempira.webp",
           "position": "47% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -5262,9 +5263,9 @@
           "file": "/herbarium/art/007_mibirizi.webp",
           "position": "48% 50%",
           "layout": "obscure",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -5395,9 +5396,9 @@
           "file": "/herbarium/art/113_monte_claro.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -5443,9 +5444,9 @@
           "file": "/herbarium/art/086_nayarita.webp",
           "position": "50% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -5467,17 +5468,18 @@
       "collectible": {
         "number": "064",
         "edition": "Origines",
-        "finish": "vintage",
+        "finish": "mat",
         "art": {
           "file": "/herbarium/art/064_nyasaland.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
-        }
+        },
+        "drawTier": 1
       },
       "agronomy": [
         {
@@ -5555,9 +5557,9 @@
           "file": "/herbarium/art/069_oro_azteca.webp",
           "position": "50% 55%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -5634,9 +5636,9 @@
           "file": "/herbarium/art/073_paraiso.webp",
           "position": "52% 55%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -5717,9 +5719,9 @@
           "file": "/herbarium/art/114_pop3303_21.webp",
           "position": "50% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -5771,14 +5773,14 @@
         "number": "152",
         "edition": "Origines",
         "finish": "holo",
-        "note": "Sélection de Sln.6 par Rwanda Agricultural Board, diffusée en 2015. Photographie fournie pour le prototype ; identification variétale et droits à confirmer.",
+        "note": "Sélection de Sln.6 par Rwanda Agricultural Board, diffusée en 2015. Identification variétale de la photographie à confirmer.",
         "art": {
           "file": "/herbarium/art/152_rab_c15.webp",
           "position": "50% 52%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -5810,9 +5812,9 @@
           "file": "/herbarium/art/027_ruiru_11.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -5916,14 +5918,14 @@
         "number": "147",
         "edition": "Origines",
         "finish": "mat",
-        "note": "Lignée avancée CCRI issue de Catuaí × HDT. WCR précise qu’elle reste en évaluation et n’a pas été diffusée commercialement. Photographie fournie pour le prototype ; identification variétale et droits à confirmer.",
+        "note": "Lignée avancée CCRI issue de Catuaí × HDT. WCR précise qu’elle reste en évaluation et n’a pas été diffusée commercialement. Identification variétale de la photographie à confirmer.",
         "art": {
           "file": "/herbarium/art/147_s4808.webp",
           "position": "50% 56%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -5977,9 +5979,9 @@
           "file": "/herbarium/art/051_sl14.webp",
           "position": "55% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -6037,14 +6039,14 @@
         "number": "145",
         "edition": "Origines",
         "finish": "emboss",
-        "note": "S.2931 ; issu de Devamachy × S.333, avec des héritages Arabica, Canephora et Liberica. Photographie fournie pour le prototype ; identification variétale et droits à confirmer.",
+        "note": "S.2931 ; issu de Devamachy × S.333, avec des héritages Arabica, Canephora et Liberica. Identification variétale de la photographie à confirmer.",
         "art": {
           "file": "/herbarium/art/145_sln_5b.webp",
           "position": "58% 55%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -6096,14 +6098,14 @@
         "number": "146",
         "edition": "Origines",
         "finish": "reverse",
-        "note": "Kent × clone Canephora S.274, suivi d’un rétrocroisement avec Kent ; diffusion indienne dans les années 1970. Photographie fournie pour le prototype ; identification variétale et droits à confirmer.",
+        "note": "Kent × clone Canephora S.274, suivi d’un rétrocroisement avec Kent ; diffusion indienne dans les années 1970. Identification variétale de la photographie à confirmer.",
         "art": {
           "file": "/herbarium/art/146_sln_6.webp",
           "position": "50% 54%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -6130,9 +6132,9 @@
           "file": "/herbarium/art/045_tekisic.webp",
           "position": "50% 55%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -6204,9 +6206,9 @@
           "file": "/herbarium/art/084_venecia.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -6249,9 +6251,9 @@
           "file": "/herbarium/art/009_laurina.webp",
           "position": "43% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -6315,9 +6317,9 @@
           "file": "/herbarium/art/040_blue_mountain.webp",
           "position": "50% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -6364,9 +6366,9 @@
           "file": "/herbarium/art/024_wush_wush.webp",
           "position": "50% 40%",
           "layout": "obscure",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
@@ -6455,9 +6457,9 @@
           "file": "/herbarium/art/005_pink_bourbon.webp",
           "position": "50% 50%",
           "layout": "obscure",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -6580,9 +6582,9 @@
           "file": "/herbarium/art/004_chiroso.webp",
           "position": "50% 42%",
           "layout": "obscure",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -6696,9 +6698,9 @@
           "file": "/herbarium/art/035_castillo.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -6771,9 +6773,9 @@
           "file": "/herbarium/art/080_colombia.webp",
           "position": "50% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -6801,9 +6803,9 @@
           "file": "/herbarium/art/038_icatu_vermelho.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
@@ -6839,9 +6841,9 @@
           "file": "/herbarium/art/046_acaia.webp",
           "position": "52% 47%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -6884,9 +6886,9 @@
           "file": "/herbarium/art/019_yellow_bourbon.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -6991,9 +6993,9 @@
           "file": "/herbarium/art/052_74110.webp",
           "position": "65% 48%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -7063,9 +7065,9 @@
           "file": "/herbarium/art/053_74112.webp",
           "position": "58% 47%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -7134,9 +7136,9 @@
           "file": "/herbarium/art/070_74158.webp",
           "position": "50% 48%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -7196,17 +7198,18 @@
       "collectible": {
         "number": "104",
         "edition": "Origines",
-        "finish": "vintage",
+        "finish": "mat",
         "art": {
           "file": "/herbarium/art/104_sende.jpg",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
-        }
+        },
+        "drawTier": 1
       }
     },
     {
@@ -7249,9 +7252,9 @@
           "file": "/herbarium/art/102_limu_1.jpg",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -7316,9 +7319,9 @@
           "file": "/herbarium/art/095_bp_534.webp",
           "position": "50% 65%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -7378,9 +7381,9 @@
           "file": "/herbarium/art/010_bp936.webp",
           "position": "67% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -7451,9 +7454,9 @@
           "file": "/herbarium/art/096_bp_939.webp",
           "position": "50% 65%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -7530,9 +7533,9 @@
           "file": "/herbarium/art/011_brs1216.webp",
           "position": "50% 45%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -7631,14 +7634,14 @@
         "number": "097",
         "edition": "Canephora",
         "finish": "emboss",
-        "note": "Clone sélectionné en 1998 en Rondônia ; évalué sur huit récoltes. Composant de BRS Ouro Preto selon WCR. Visuel indicatif fourni comme BRS 2299, potentiellement identique à la photographie de BRS Ouro Preto (058) ; attribution au clone et droits à vérifier.",
+        "note": "Clone sélectionné en 1998 en Rondônia ; évalué sur huit récoltes. Composant de BRS Ouro Preto selon WCR. Visuel indicatif fourni comme BRS 2299, potentiellement identique à la photographie de BRS Ouro Preto (058) ; attribution au clone à vérifier.",
         "art": {
           "file": "/herbarium/art/097_brs_2299.webp",
           "position": "50% 55%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -7671,9 +7674,9 @@
           "file": "/herbarium/art/006_brs2314.webp",
           "position": "50% 43%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -7777,9 +7780,9 @@
           "file": "/herbarium/art/098_brs_2336.webp",
           "position": "60% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -7830,9 +7833,9 @@
           "file": "/herbarium/art/115_brs_2357.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -7888,9 +7891,9 @@
           "file": "/herbarium/art/116_brs_3137.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -7946,13 +7949,13 @@
           "file": "/herbarium/art/130_brs_3193.webp",
           "position": "50% 51%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
-        "note": "Sélection de 1998. Testé avec les clones de BRS Ouro Preto mais non retenu dans sa composition. Parents individuels inconnus. Panneau Embrapa BRS 3193 visible ; crédit et droits de la photographie à vérifier."
+        "note": "Sélection de 1998. Testé avec les clones de BRS Ouro Preto mais non retenu dans sa composition. Parents individuels inconnus. Panneau Embrapa BRS 3193 visible."
       }
     },
     {
@@ -8005,13 +8008,13 @@
           "file": "/herbarium/art/131_brs_3210.webp",
           "position": "45% 51%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
-        "note": "Sélection de 2001 en Rondônia, issue de pollinisation naturelle entre matériels Conilon et Robusta. Panneau Embrapa BRS 3210 visible ; crédit et droits de la photographie à vérifier."
+        "note": "Sélection de 2001 en Rondônia, issue de pollinisation naturelle entre matériels Conilon et Robusta. Panneau Embrapa BRS 3210 visible."
       }
     },
     {
@@ -8064,13 +8067,13 @@
           "file": "/herbarium/art/132_brs_3213.webp",
           "position": "46% 52%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
-        "note": "Origine rapportée : pollinisation naturelle entre Conilon et Robusta ; parents non individualisés. Panneau Embrapa BRS 3213 visible ; crédit et droits de la photographie à vérifier."
+        "note": "Origine rapportée : pollinisation naturelle entre Conilon et Robusta ; parents non individualisés. Panneau Embrapa BRS 3213 visible."
       }
     },
     {
@@ -8199,13 +8202,13 @@
           "file": "/herbarium/art/133_inifap_00_24.jpg",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
-        "note": "Port compact ; adapté à la côte du Chiapas. Parenté directe non établie dans cette notice. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+        "note": "Port compact ; adapté à la côte du Chiapas. Parenté directe non établie dans cette notice. Identification variétale de la photographie à confirmer."
       }
     },
     {
@@ -8252,13 +8255,13 @@
           "file": "/herbarium/art/134_inifap_00_28.avif",
           "position": "62% 55%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
-        "note": "Port haut, fruits et feuilles développés. Parenté directe non établie dans cette notice. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+        "note": "Port haut, fruits et feuilles développés. Parenté directe non établie dans cette notice. Identification variétale de la photographie à confirmer."
       }
     },
     {
@@ -8412,9 +8415,9 @@
           "file": "/herbarium/art/099_naro_kituza_robusta_1.webp",
           "position": "50% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -8752,9 +8755,9 @@
           "file": "/herbarium/art/014_kr10.webp",
           "position": "50% 45%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -8820,9 +8823,9 @@
           "file": "/herbarium/art/117_roubi_1.jpg",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -9152,14 +9155,14 @@
         "number": "158",
         "edition": "Canephora",
         "finish": "mat",
-        "note": "Arbre nº 18 sélectionné à West Kendenglembu, puis évalué à Sumber Asin par l’ICCRI. WCR rapporte une proximité génétique avec le groupe R. Photographie fournie pour le prototype ; identification variétale et droits à confirmer.",
+        "note": "Arbre nº 18 sélectionné à West Kendenglembu, puis évalué à Sumber Asin par l’ICCRI. WCR rapporte une proximité génétique avec le groupe R. Identification variétale de la photographie à confirmer.",
         "art": {
           "file": "/herbarium/art/158_sa_237.webp",
           "position": "50% 54%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -9313,9 +9316,9 @@
           "file": "/herbarium/art/057_tr11.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -9376,9 +9379,9 @@
           "file": "/herbarium/art/055_tr4.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -9444,9 +9447,9 @@
           "file": "/herbarium/art/056_tr9.webp",
           "position": "48% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -9513,9 +9516,9 @@
           "file": "/herbarium/art/012_trs1.webp",
           "position": "50% 48%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -9591,9 +9594,9 @@
           "file": "/herbarium/art/079_xanh_lun.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -9753,14 +9756,14 @@
         "number": "159",
         "edition": "Canephora",
         "finish": "mat",
-        "note": "Cultivar de C. canephora utilisé en greffage d’Arabica. Photographie fournie pour le prototype ; identification variétale et droits à confirmer.",
+        "note": "Cultivar de C. canephora utilisé en greffage d’Arabica. Identification variétale de la photographie à confirmer.",
         "art": {
           "file": "/herbarium/art/159_nemaya.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -9881,9 +9884,9 @@
           "file": "/herbarium/art/013_vitoria.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -9980,9 +9983,9 @@
           "file": "/herbarium/art/078_emcaper_8151.webp",
           "position": "45% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -10039,9 +10042,9 @@
           "file": "/herbarium/art/059_diamante_es8112.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -10096,9 +10099,9 @@
           "file": "/herbarium/art/075_marilandia_es_8143.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -10351,9 +10354,9 @@
           "file": "/herbarium/art/058_brs_ouro_preto.webp",
           "position": "48% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -10510,9 +10513,9 @@
           "file": "/herbarium/art/076_jequitiba_es8122.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -10568,9 +10571,9 @@
           "file": "/herbarium/art/077_centenaria_es8132.webp",
           "position": "50% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -10621,14 +10624,14 @@
         "number": "153",
         "edition": "Canephora",
         "finish": "gold",
-        "note": "Lancé dans la première série clonale de 1993. Photographie fournie pour le prototype ; identification variétale et droits à confirmer.",
+        "note": "Lancé dans la première série clonale de 1993. Identification variétale de la photographie à confirmer.",
         "art": {
           "file": "/herbarium/art/153_emcapa_8111.webp",
           "position": "48% 48%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -10742,9 +10745,9 @@
           "file": "/herbarium/art/119_conquista_es8152.jpg",
           "position": "50% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -10797,14 +10800,14 @@
         "number": "140",
         "edition": "Origines",
         "finish": "gold",
-        "note": "Matériel parental nommé dans un pedigree ; caractéristiques individuelles à préciser. Photographie fournie pour le prototype ; identification variétale et droits à confirmer.",
+        "note": "Matériel parental nommé dans un pedigree ; caractéristiques individuelles à préciser. Identification variétale de la photographie à confirmer.",
         "art": {
           "file": "/herbarium/art/140_catuai_amarelo_iac_86.webp",
           "position": "48% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -10857,14 +10860,14 @@
         "number": "141",
         "edition": "Origines",
         "finish": "mat",
-        "note": "Matériel parental nommé dans un pedigree ; caractéristiques individuelles à préciser. Visuel indicatif de Catuaí jaune : le fichier fourni n’identifie pas spécifiquement IAC 30. Attribution et droits à confirmer.",
+        "note": "Matériel parental nommé dans un pedigree ; caractéristiques individuelles à préciser. Visuel indicatif de Catuaí jaune : le fichier fourni n’identifie pas spécifiquement IAC 30. Attribution variétale à confirmer.",
         "art": {
           "file": "/herbarium/art/141_catuai_amarelo_iac_30.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true,
           "indicative": true
@@ -10923,14 +10926,14 @@
         "number": "148",
         "edition": "Origines",
         "finish": "mat",
-        "note": "Matériel issu d’une hybridation naturelle entre Arabica et Canephora selon WCR. Photographie fournie pour le prototype ; identification variétale et droits à confirmer.",
+        "note": "Matériel issu d’une hybridation naturelle entre Arabica et Canephora selon WCR. Identification variétale de la photographie à confirmer.",
         "art": {
           "file": "/herbarium/art/148_devamachy.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -10959,14 +10962,14 @@
         "number": "149",
         "edition": "Origines",
         "finish": "holo",
-        "note": "Lignée Arabica portant une introgression Liberica selon WCR. Photographie fournie pour le prototype ; identification variétale et droits à confirmer.",
+        "note": "Lignée Arabica portant une introgression Liberica selon WCR. Identification variétale de la photographie à confirmer.",
         "art": {
           "file": "/herbarium/art/149_s_333.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -11069,14 +11072,14 @@
         "number": "144",
         "edition": "Origines",
         "finish": "mat",
-        "note": "Matériel dérivé du programme Icatu, parent d’IPR 103 selon WCR. Photographie fournie pour le prototype ; identification variétale et droits à confirmer.",
+        "note": "Matériel dérivé du programme Icatu, parent d’IPR 103 selon WCR. Identification variétale de la photographie à confirmer.",
         "art": {
           "file": "/herbarium/art/144_icatu_nain.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -11109,14 +11112,14 @@
         "number": "142",
         "edition": "Origines",
         "finish": "holo",
-        "note": "Accession Catuaí rouge parent d’IPR 103. Photographie fournie pour le prototype ; identification variétale et droits à confirmer.",
+        "note": "Accession Catuaí rouge parent d’IPR 103. Identification variétale de la photographie à confirmer.",
         "art": {
           "file": "/herbarium/art/142_catuai_vermelho_iac_99.webp",
           "position": "50% 45%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -11145,14 +11148,14 @@
         "number": "143",
         "edition": "Origines",
         "finish": "gold",
-        "note": "Matériel jaune dérivé de Typica dans le récit de Procafé. Photographie fournie pour le prototype ; identification variétale et droits à confirmer.",
+        "note": "Matériel jaune dérivé de Typica dans le récit de Procafé. Identification variétale de la photographie à confirmer.",
         "art": {
           "file": "/herbarium/art/143_amarelo_de_botucatu.webp",
           "position": "50% 52%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -11189,9 +11192,9 @@
           "file": "/herbarium/art/071_garnica.webp",
           "position": "55% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -11219,9 +11222,9 @@
           "file": "/herbarium/art/072_kona_typica.webp",
           "position": "50% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -11295,13 +11298,13 @@
           "file": "/herbarium/art/120_741.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
-        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Gera, Jimma. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Gera, Jimma. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Identification variétale de la photographie à confirmer."
       }
     },
     {
@@ -11356,13 +11359,13 @@
           "file": "/herbarium/art/121_744.webp",
           "position": "56% 45%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
-        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Washi, Kaffa. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Washi, Kaffa. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Identification variétale de la photographie à confirmer."
       }
     },
     {
@@ -11424,12 +11427,12 @@
         "edition": "Origines",
         "finish": "reverse",
         "art": {
-          "file": "/herbarium/art/109_7440.jpg",
+          "file": "/herbarium/art/109_7440.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -11489,13 +11492,13 @@
           "file": "/herbarium/art/122_7454.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
-        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Washi, Kaffa. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Washi, Kaffa. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Identification variétale de la photographie à confirmer."
       }
     },
     {
@@ -11550,13 +11553,13 @@
           "file": "/herbarium/art/123_7487.jpg",
           "position": "52% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
-        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Washi, Kaffa. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Washi, Kaffa. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Identification variétale de la photographie à confirmer."
       }
     },
     {
@@ -11606,18 +11609,19 @@
       "collectible": {
         "number": "124",
         "edition": "Origines",
-        "finish": "vintage",
+        "finish": "mat",
         "art": {
           "file": "/herbarium/art/124_74140.jpg",
           "position": "50% 48%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
-        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Metu, Illubabor. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Metu, Illubabor. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Identification variétale de la photographie à confirmer.",
+        "drawTier": 1
       }
     },
     {
@@ -11674,13 +11678,13 @@
           "file": "/herbarium/art/125_74148.jpg",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
-        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Metu, Illubabor. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Metu, Illubabor. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Identification variétale de la photographie à confirmer."
       }
     },
     {
@@ -11735,13 +11739,13 @@
           "file": "/herbarium/art/126_74165.jpg",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
-        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Metu, Illubabor. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Metu, Illubabor. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Identification variétale de la photographie à confirmer."
       }
     },
     {
@@ -11793,16 +11797,16 @@
         "edition": "Origines",
         "finish": "reverse",
         "art": {
-          "file": "/herbarium/art/127_754.jpg",
+          "file": "/herbarium/art/127_754.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
-        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Wush Wush, Kaffa. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Wush Wush, Kaffa. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Identification variétale de la photographie à confirmer."
       }
     },
     {
@@ -11857,13 +11861,13 @@
           "file": "/herbarium/art/128_75227.jpg",
           "position": "50% 45%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
-        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Gera, Jimma. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+        "note": "Sélection du programme éthiopien d’amélioration du café ; origine de collecte rapportée : Gera, Jimma. Aucun sous-groupe RD2 n’est attribué sans résultat génétique spécifique. Identification variétale de la photographie à confirmer."
       }
     },
     {
@@ -11898,13 +11902,13 @@
           "file": "/herbarium/art/129_dessu.jpg",
           "position": "52% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         },
-        "note": "Matériel du programme JARC/EIAR utilisé dans les hybrides Ababuna et Melko CH2. Photographie fournie pour le prototype ; identification variétale et droits à confirmer."
+        "note": "Matériel du programme JARC/EIAR utilisé dans les hybrides Ababuna et Melko CH2. Identification variétale de la photographie à confirmer."
       }
     },
     {
@@ -11934,14 +11938,14 @@
         "number": "150",
         "edition": "Origines",
         "finish": "gold",
-        "note": "Parent du Melko CH2 cité par la revue de 2021 ; identité et caractéristiques individuelles à préciser. Photographie fournie pour le prototype ; identification variétale et droits à confirmer.",
+        "note": "Parent du Melko CH2 cité par la revue de 2021 ; identité et caractéristiques individuelles à préciser. Identification variétale de la photographie à confirmer.",
         "art": {
           "file": "/herbarium/art/150_7395.webp",
           "position": "60% 48%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -11991,9 +11995,9 @@
           "file": "/herbarium/art/100_ababuna.jpg",
           "position": "50% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -12038,9 +12042,9 @@
           "file": "/herbarium/art/101_melko_ch2.jpg",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -12087,9 +12091,9 @@
           "file": "/herbarium/art/103_gawe.jpg",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -12141,9 +12145,9 @@
           "file": "/herbarium/art/105_yachi.jpg",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -12192,12 +12196,12 @@
         "edition": "Origines",
         "finish": "gold",
         "art": {
-          "file": "/herbarium/art/106_wush_wush_7514.jpg",
+          "file": "/herbarium/art/106_wush_wush_7514.webp",
           "position": "50% 50%",
           "layout": "full-art",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -12249,9 +12253,9 @@
           "file": "/herbarium/art/107_merdacheriko.jpg",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -12300,12 +12304,12 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/108_bunowashi.jpg",
+          "file": "/herbarium/art/108_bunowashi.webp",
           "position": "50% 50%",
           "layout": "botanical",
-          "credit": null,
+          "credit": "PXL Roasters",
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }

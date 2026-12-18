@@ -66,3 +66,10 @@ Introduction éditoriale validée le 18 décembre 2026 et intégrée au catalogu
 
 ## Réconciliation avec main
 Fusion de main 57b5251411496aa9464f18d4ae6e1eb052a3c9d3 dans la branche de preview. App.jsx reprend la version main avec intégration Twitch, plus les quatre ajouts Kohidex (import, navigation, route, rendu). Les huit fichiers spécifiques Twitch/Netlify/confidentialité sont repris à l'identique depuis main. Atlas : graphe identique, version de travail enrichie conservée (216 identifiants identiques, 188 sources contre 162, aucune source main absente ou changée, observations de main conservées ; notices enrichies et 150 cartes conservées), CSS des dossiers scientifiques repris depuis main et finitions récentes conservées. Pas de modification des visuels ni de main. Lancement conditionné à la migration et aux tests de production.
+
+
+## Version de lancement · 18 décembre 2026
+Finition vintage réservée à Vitória Incaper 8142. Fronton, Nyasaland, Sende et 74140 passent en papier mat ; leur champ `drawTier: 1` conserve le niveau Argentique déjà enregistré par le serveur, sans modification de Supabase ni des taux. Illustrations chargées à l'approche de l'écran dans le catalogue et l'album, chargement immédiat conservé pour l'ouverture des boosters. Crédit PXL Roasters enregistré avec autorisation confirmée par Raph, sauf pour les trois photos portant une marque tierce : Maracaturra (042), Catisic (082), Roubi 2 (118).
+
+### Réponses des futurs quiz
+Les RPC membre ne renvoient jamais les réponses et la correction est faite par le serveur. En revanche les banques 006 et `kohidexQuestions.mjs` sont lisibles dans ce dépôt public. Pour les prochaines semaines, saisir les questions depuis l'onglet Administration : elles sont stockées uniquement dans `kohidex_private.mission_overrides`, jamais dans Git. Ne plus ajouter de question ni de réponse dans le dépôt. Un renouvellement complet de la banque par défaut demandera un script privé, validé par Raph et exécuté hors du dépôt.
