@@ -1,4 +1,4 @@
-import {mountCards} from '/atlas-genetique/atlas-cards.js?v=35';
+import {mountCards} from '/atlas-genetique/atlas-cards.js?v=37';
 import {drawPack,tiers,demoTier} from './booster-loot.js?v=3';
 import {createCelebration} from './booster-celebration.js?v=3';
 const q=id=>document.getElementById(id);

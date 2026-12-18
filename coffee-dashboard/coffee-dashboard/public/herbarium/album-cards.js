@@ -1,4 +1,4 @@
-import {mountCards} from '/atlas-genetique/atlas-cards.js?v=36';
+import {mountCards} from '/atlas-genetique/atlas-cards.js?v=37';
 // Shadow DOM keeps the shared atlas stylesheet from changing the React site.
 // Cards, full-art masks, emboss and the enlargement dialog use the original renderer.
 class KohidexAlbumCards extends HTMLElement {

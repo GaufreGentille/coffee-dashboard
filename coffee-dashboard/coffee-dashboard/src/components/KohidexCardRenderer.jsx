@@ -3,7 +3,7 @@ let rendererPromise;
 function loadAlbumRenderer(){
  if(customElements.get('kohidex-album-cards'))return Promise.resolve();
  if(!rendererPromise)rendererPromise=new Promise((resolve,reject)=>{
-  const script=document.createElement('script');script.type='module';script.src='/herbarium/album-cards.js?v=2';
+  const script=document.createElement('script');script.type='module';script.src='/herbarium/album-cards.js?v=3';
   script.onload=()=>customElements.get('kohidex-album-cards')?resolve():reject(Error('Moteur de cartes indisponible'));
   script.onerror=()=>{script.remove();reject(Error('Moteur de cartes indisponible'))};document.head.append(script);
  }).catch(e=>{rendererPromise=null;throw e});
