@@ -1,0 +1,32 @@
+/* Extension du langage visuel Kissa Soko, sans impact hors direct. */
+.ks-twitch-badge,.ks-twitch-cta{font:inherit;cursor:pointer}
+.ks-home-actions .ks-twitch-badge,.ks-site-actions .ks-twitch-badge{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid #da5d16;border-radius:20px;padding:0 10px;width:auto;height:32px;min-width:32px;white-space:nowrap;background:#f4ede3;color:#8f370d;font-size:10px;font-weight:700;letter-spacing:.06em}
+.ks-twitch-badge i,.ks-twitch-kicker i{display:inline-block;width:8px;height:8px;background:#da5d16;border-radius:50%;flex:none}
+.ks-twitch-kicker{display:flex;align-items:center;gap:9px;font-size:11px;font-weight:700;letter-spacing:.12em;color:#a14013}
+.ks-twitch-banner{background:#07172b;color:#f4ede3;padding:clamp(28px,5vw,68px) 0}
+.ks-twitch-banner-inner{display:flex;align-items:center;justify-content:space-between;gap:28px}
+.ks-twitch-banner .ks-twitch-kicker{color:#f5a46f}
+.ks-twitch-banner h2{font-family:"Bodoni Moda",Georgia,serif;font-size:clamp(34px,5vw,66px);font-weight:500;line-height:1.04;margin:12px 0}
+.ks-twitch-banner h2 span{color:#da5d16}
+.ks-twitch-banner p{margin:0 0 6px;overflow-wrap:anywhere}
+.ks-twitch-banner small{color:#d8cfc2}
+.ks-twitch-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid #07172b;background:#f4ede3;color:#07172b;padding:12px 17px;border-radius:3px;font-weight:600;white-space:normal}
+.ks-twitch-cta svg{width:20px;height:20px;fill:currentColor}
+.ks-twitch-cta:hover{background:#fff}
+.ks-twitch-dock{position:fixed;right:16px;bottom:16px;z-index:190;width:min(540px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;background:#f4ede3;color:#07172b;border:1px solid #07172b;border-radius:5px;box-shadow:0 12px 40px #07172b36}
+.ks-twitch-dock-head{display:flex;align-items:center;gap:8px;padding:10px 12px;background:#07172b;color:#f4ede3}
+.ks-twitch-dock-head>div{flex:1;min-width:0}
+.ks-twitch-dock-head .ks-twitch-kicker{color:#f5a46f;font-size:10px}
+.ks-twitch-dock-head strong{display:block;font-family:"Bodoni Moda",Georgia,serif;font-size:21px;font-weight:500}
+.ks-twitch-dock-head button{display:grid;place-items:center;width:34px;height:34px;background:transparent;color:inherit;border:1px solid #f4ede366;border-radius:50%;cursor:pointer;flex:none}
+.ks-twitch-dock-head svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ks-twitch-frame{width:100%;height:304px;display:block;border:0;background:#07172b}
+.ks-twitch-consent,.ks-twitch-dock-meta{padding:14px 16px}
+.ks-twitch-consent{display:grid;gap:12px;background:#e8ddd0}
+.ks-twitch-consent p,.ks-twitch-dock-meta p{font-size:14px;line-height:1.5;margin:0;overflow-wrap:anywhere}
+.ks-twitch-dock-meta>div{display:flex;gap:16px;flex-wrap:wrap;margin-top:8px}
+.ks-twitch-dock a,.ks-twitch-revoke{color:#8f370d;text-decoration:underline;font-size:13px;font-weight:600}
+.ks-twitch-revoke{border:0;background:none;padding:0;margin-top:10px;cursor:pointer}
+.ks-twitch-dock button:focus-visible,.ks-twitch-badge:focus-visible,.ks-twitch-cta:focus-visible{outline:2px solid #da5d16;outline-offset:3px}
+@media(max-width:700px){.ks-twitch-banner-inner{align-items:flex-start;flex-direction:column;gap:18px}.ks-home-actions .ks-twitch-badge,.ks-site-actions .ks-twitch-badge{padding:0;width:30px;min-width:30px;height:30px}.ks-twitch-badge span{display:none}}
+@media(max-width:439px){.ks-twitch-dock{right:10px;bottom:10px;width:calc(100vw - 20px)}}

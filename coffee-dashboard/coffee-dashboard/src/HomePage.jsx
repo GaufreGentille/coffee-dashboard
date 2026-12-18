@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { BOOK_BASE, JOURNEY_STOPS, JOURNEY_LINKS, bookHref } from './data/book'
 import KoFiLink from './components/KoFiLink'
+import { TwitchLiveBadge, TwitchLiveBanner } from './components/TwitchLive'
 
 /* ─────────────────────────────────────────────────────────────
    HomePage — vitrine Kissa Soko
@@ -362,7 +363,7 @@ function CoffeeJourney() {
 export default function HomePage({
   setTab, onNavigate, onMenu, menuOpen = false,
   navTabs = [],
-  news, markets, harvest,
+  news, markets, harvest, live, onLive,
 }) {
   const [stuck, setStuck] = useState(false)
 
@@ -391,6 +392,7 @@ export default function HomePage({
       </nav>
 
       <div className="ks-home-actions">
+        <TwitchLiveBadge live={live} onOpen={onLive} />
         <KoFiLink />
         <button
           className={`ks-menu-button${menuOpen ? ' is-open' : ''}`}
@@ -422,6 +424,8 @@ export default function HomePage({
           </div>
         </div>
       </section>
+
+      {live && <TwitchLiveBanner stream={live} onOpen={onLive} />}
 
       {/* 2 — La transformation */}
       <Reveal />

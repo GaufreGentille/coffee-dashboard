@@ -62,3 +62,7 @@ Rayon physique commun de 3 mm sur format 63 × 88 mm : CSS proportionnel 4,7619 
 
 
 Introduction éditoriale validée le 18 décembre 2026 et intégrée au catalogue preview. Texte général valable pour les futures saisons. Les mentions d'accès par compte Kissa Sōko décrivent la cible de lancement ; l'environnement de test reste séparé jusqu'à la migration de production. Les droits photographiques restent à documenter : gratuité et vocation éducative ne suffisent pas à établir une autorisation de reproduction publique. Aucun statut de droit modifié.
+
+
+## Réconciliation avec main
+Fusion de main 57b5251411496aa9464f18d4ae6e1eb052a3c9d3 dans la branche de preview. App.jsx reprend la version main avec intégration Twitch, plus les quatre ajouts Kohidex (import, navigation, route, rendu). Les huit fichiers spécifiques Twitch/Netlify/confidentialité sont repris à l'identique depuis main. Atlas : graphe identique, version de travail enrichie conservée (216 identifiants identiques, 188 sources contre 162, aucune source main absente ou changée, observations de main conservées ; notices enrichies et 150 cartes conservées), CSS des dossiers scientifiques repris depuis main et finitions récentes conservées. Pas de modification des visuels ni de main. Lancement conditionné à la migration et aux tests de production.
