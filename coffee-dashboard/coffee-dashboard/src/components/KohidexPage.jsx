@@ -5,6 +5,7 @@ import KohidexTestAuth,{useKohidexTestAuth} from './KohidexTestAuth'
 import './kohidex.css'
 import KohidexRewards from './KohidexRewards'
 import KohidexTrades from './KohidexTrades'
+import AlbumCards from './KohidexCardRenderer'
 import KohidexAdmin from './KohidexAdmin'
 import KohidexMissionAdmin from './KohidexMissionAdmin'
 import KohidexEventAdmin from './KohidexEventAdmin'
@@ -13,21 +14,6 @@ const demoModule=()=>import('../lib/kohidexDemo.mjs')
 const PAGE_SIZE=12;
 const TAB_HASH={packs:'kd-packs',album:'kd-album',missions:'kd-rewards',success:'kd-success',trades:'kd-trades',admin:'kd-admin'};
 const readTab=()=>({'#kd-packs':'packs','#kd-history':'packs','#kd-album':'album','#kd-rewards':'missions','#kd-success':'success','#kd-trades':'trades','#kd-admin':'admin','#kd-mission-admin':'admin'}[location.hash]||'packs');
-let rendererPromise;
-function loadAlbumRenderer(){
- if(customElements.get('kohidex-album-cards'))return Promise.resolve();
- if(!rendererPromise)rendererPromise=new Promise((resolve,reject)=>{
-  const script=document.createElement('script');script.type='module';script.src='/herbarium/album-cards.js?v=1';
-  script.onload=()=>customElements.get('kohidex-album-cards')?resolve():reject(Error('Moteur de cartes indisponible'));
-  script.onerror=()=>{script.remove();reject(Error('Moteur de cartes indisponible'))};document.head.append(script);
- }).catch(e=>{rendererPromise=null;throw e});
- return rendererPromise;
-}
-function AlbumCards({rows,entries}){
- const host=useRef(null),[error,setError]=useState('');
- useEffect(()=>{let active=true;setError('');loadAlbumRenderer().then(()=>{if(active&&host.current)host.current.albumData={rows,entries}}).catch(e=>{if(active)setError(e.message)});return()=>{active=false}},[rows,entries]);
- return <>{error&&<p role="alert" className="kd-error">{error}</p>}<kohidex-album-cards ref={host}/></>;
-}
 export default function KohidexPage(){
  const auth=useKohidexTestAuth(),[mode,setMode]=useState(()=>preview()&&new URLSearchParams(location.search).get('mode')==='member'?'member':'demo');
  if(!preview())return <section className="kd-page"><h1>Kohidex<span>.</span></h1><p>La collection personnelle est en préparation.</p><a href="/herbarium/">Consulter le catalogue</a></section>;

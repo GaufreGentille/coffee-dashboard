@@ -9,3 +9,9 @@
 .kd-album-surface .kd-album-actions{display:flex;align-items:center;justify-content:space-between;margin-top:6px;gap:5px}.kd-album-surface .kd-album-actions .tcg-link{font:600 10px "DM Sans",sans-serif;text-align:left;margin:0;padding:0;white-space:normal}.kd-album-surface .kd-album-actions .tcg-zoom{padding:4px}.kd-album-surface .tcg-dialog{font-family:"DM Sans",sans-serif}
 @media(max-width:850px){.kd-album-surface .tcg-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:17px 10px}}
 @media(max-width:540px){.kd-album-surface .tcg-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}.kd-album-meta{font-size:10px}.kd-empty-mark{font-size:26px}}
+
+/* Single card in a trade: same original renderer and dialog, no ownership label. */
+:host([variant=trade]) .kd-album-surface{padding:0}
+:host([variant=trade]) .kd-album-surface .tcg-grid{grid-template-columns:minmax(0,1fr);gap:0}
+:host([variant=trade]) .kd-album-surface .kd-album-meta,:host([variant=trade]) .kd-album-surface .kd-album-actions{display:none}
+:host([variant=trade]) .kd-album-surface .tcg-item{width:100%}

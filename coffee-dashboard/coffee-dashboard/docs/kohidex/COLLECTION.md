@@ -51,3 +51,7 @@ Migration 008 : calendrier serveur modifiable pour les semaines futures seulemen
 
 ## Atelier 18 · Navigation par onglets
 Six onglets : boosters (historique inclus), album, missions (codes inclus), succès, échanges, administration. En démo, échanges absents et administration locale explicitement signalée. En mode membre, administration visible uniquement après confirmation du rôle par le serveur ; les RPC administratives gardent leurs propres contrôles. Une seule vue montée à la fois, filtres et pagination album conservés au niveau parent, compteur des boosters, onglets accessibles clavier, navigation hash et retour navigateur. Navigation verrouillée pendant l’ouverture pour préserver l’iframe et le tirage. Aucune modification du moteur de récompenses, des tirages ou de Supabase.
+
+
+## Atelier 19 · Comptoir visuel
+Réutilisation du moteur de rendu des cartes de l’album (finitions et agrandissement), prévisualisation des deux cartes avant publication, quantité possédée affichée séparément, recherche locale par nom/numéro/espèce dans les offres retournées, six offres par page, filtres existants et états vides. Aucun classement, profil public, messagerie ou autre réseau social. Le Discord de GaufreGentille reste le lieu de discussion ; lien d’invitation exact à renseigner, aucune URL inventée. Aucune modification du moteur serveur des échanges. Production inchangée.
