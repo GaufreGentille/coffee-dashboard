@@ -72,3 +72,7 @@ Prototype local : quiz café hebdomadaire (3/3), mission atlas hebdomadaire (1/1
 
 ## Atelier 14 · Base de test Supabase
 Projet Kohidex-dev créé le 18 décembre 2026, schéma de collection installé et contrôlé (150 cartes, taux validés, tests SQL transactionnels et contrôle des accès). Base laissée désactivée, sans compte ni tirage résiduel. Détails et prochaines étapes dans COLLECTION.md. Aucun changement de production. Les interfaces de récompenses et administration restent locales ; la connexion Auth/preview reste à réaliser.
+
+
+## Atelier 15 · Session de test indépendante
+Connexion et inscription Kohidex-dev dans la preview, clé publique et stockage de session distincts, mode membre accessible sans configuration des variables de production. Aucun changement de la communauté. La base reste désactivée jusqu'à autorisation du premier compte confirmé. Voir COLLECTION.md pour le retour de confirmation et les vérifications.

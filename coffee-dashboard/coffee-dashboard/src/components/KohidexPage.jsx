@@ -1,14 +1,12 @@
 import { useState,useEffect,useRef,useCallback,useMemo } from 'react'
 import { demoTier,tiers } from '../lib/kohidexLoot.mjs'
-import { useCommunityAuth } from './CommunityAuth'
-import { communityDb } from '../lib/communityClient'
+import { isKohidexPreview as preview, kohidexTestDb, kohidexRpc as rpc } from '../lib/kohidexTestClient'
+import KohidexTestAuth,{useKohidexTestAuth} from './KohidexTestAuth'
 import './kohidex.css'
 import KohidexRewards from './KohidexRewards'
 import KohidexAdmin from './KohidexAdmin'
-const preview=()=>location.hostname==='deploy-preview-13--kissasoko.netlify.app'||['localhost','127.0.0.1'].includes(location.hostname)
-const enabled=import.meta.env.VITE_KOHIDEX_TEST_ENABLED==='true'
+const enabled=Boolean(kohidexTestDb)
 const demoModule=()=>import('../lib/kohidexDemo.mjs')
-async function rpc(name,args){const {data,error}=await communityDb.rpc(name,args);if(error)throw error;return data}
 const PAGE_SIZE=12;
 let rendererPromise;
 function loadAlbumRenderer(){
@@ -26,10 +24,15 @@ function AlbumCards({rows,entries}){
  return <>{error&&<p role="alert" className="kd-error">{error}</p>}<kohidex-album-cards ref={host}/></>;
 }
 export default function KohidexPage(){
- const {user,loading,openAuth}=useCommunityAuth(),[mode,setMode]=useState('demo'),[rows,setRows]=useState([]),[state,setState]=useState(null),[error,setError]=useState(''),[busy,setBusy]=useState(false),[selected,setSelected]=useState(null),[filter,setFilter]=useState('all'),[search,setSearch]=useState(''),[rarity,setRarity]=useState('all'),[order,setOrder]=useState('number'),[page,setPage]=useState(1)
+ const auth=useKohidexTestAuth(),[mode,setMode]=useState(()=>preview()&&new URLSearchParams(location.search).get('mode')==='member'?'member':'demo');
+ if(!preview())return <section className="kd-page"><h1>Kohidex<span>.</span></h1><p>La collection personnelle est en préparation.</p><a href="/herbarium/">Consulter le catalogue</a></section>;
+ return <KohidexCollection key={mode==='demo'?'demo':'member:'+(auth.user?.id||'guest')} mode={mode} setMode={setMode} auth={auth}/>;
+}
+function KohidexCollection({mode,setMode,auth}){
+ const {user,loading}=auth,[rows,setRows]=useState([]),[state,setState]=useState(null),[error,setError]=useState(''),[busy,setBusy]=useState(false),[selected,setSelected]=useState(null),[filter,setFilter]=useState('all'),[search,setSearch]=useState(''),[rarity,setRarity]=useState('all'),[order,setOrder]=useState('number'),[page,setPage]=useState(1)
  const frame=useRef(null),active=useRef(null),inFlight=useRef(null),generation=useRef(0)
  useEffect(()=>{if(!preview())return;let live=true;fetch('/atlas-genetique/data.json?v=33').then(r=>{if(!r.ok)throw Error('Catalogue indisponible');return r.json()}).then(d=>{if(live)setRows(d.rows.filter(r=>r.collectible?.art?.preview).sort((a,b)=>a.collectible.number.localeCompare(b.collectible.number)))}).catch(e=>{if(live)setError(e.message)});return()=>{live=false}},[])
- const refresh=useCallback(async()=>{if(!rows.length||!preview())return;const g=generation.current;try{const result=mode==='demo'?await(await demoModule()).demoState(rows):enabled&&communityDb&&user?await rpc('ks_kohidex_state'):null;if(g===generation.current){setState(result);setError('')}}catch(e){if(g===generation.current){setState(null);setError(e.message||'Collection indisponible')}}},[mode,rows,user?.id])
+ const refresh=useCallback(async()=>{if(!rows.length||!preview())return;const g=generation.current;try{const result=mode==='demo'?await(await demoModule()).demoState(rows):enabled&&user?await rpc('ks_kohidex_state'):null;if(g===generation.current){setState(result);setError('')}}catch(e){if(g===generation.current){setState(null);setError(e.message||'Collection indisponible')}}},[mode,rows,user?.id])
  useEffect(()=>{generation.current++;active.current=null;inFlight.current=null;setSelected(null);setState(null);setError('');refresh();return()=>{generation.current++}},[refresh])
  function choose(pack){if(active.current)return;const session=crypto.randomUUID();const selection={pack,session};active.current=selection;inFlight.current=null;setSelected(selection)}
  function close(){active.current=null;inFlight.current=null;setSelected(null);refresh()}
@@ -61,8 +64,9 @@ export default function KohidexPage(){
  if(!preview())return <section className="kd-page"><h1>Kohidex<span>.</span></h1><p>La collection personnelle est en préparation.</p><a href="/herbarium/">Consulter le catalogue</a></section>
  return <section className="kd-page"><header className="kd-heading"><div><p className="kd-eyebrow">KISSA SŌKO / SAISON 01 · VARIÉTÉS</p><h1>Ma collection<span>.</span></h1></div><a href="/herbarium/">Catalogue complet →</a></header>
  <div className="kd-switch"><button type="button" disabled={!!selected} aria-pressed={mode==='demo'} onClick={()=>setMode('demo')}>Démonstration locale</button><button type="button" disabled={!!selected||!enabled} aria-pressed={mode==='member'} onClick={()=>setMode('member')}>Compte membre (test)</button></div>
- <p className="kd-notice">{mode==='demo'?'Collection fictive sauvegardée uniquement dans ce navigateur. Aucun compte ni récompense réelle.': 'Compte de test autorisé uniquement. Les tirages sont enregistrés sur le serveur.'} {!enabled&&' Le mode membre attend la configuration de la base de test.'}</p>
- {mode==='member'&&!user&&!loading&&<button className="kd-button" onClick={openAuth}>Se connecter / S’inscrire →</button>}
+ <p className="kd-notice">{mode==='demo'?'Démonstration locale, sans compte.': 'Kohidex-dev · comptes et tirages de test indépendants de Kissa Sōko.'}</p>
+ {mode==='member'&&<KohidexTestAuth user={user} loading={loading} disabled={!!selected}/>} 
+ {mode==='member'&&user&&!state&&!loading&&<p>Si l'accès est refusé, le compte doit être autorisé dans Kohidex-dev après confirmation de l'adresse.</p>}
  {error&&<p role="alert" className="kd-error">{error} <button type="button" onClick={refresh}>Réessayer</button></p>}
  {state&&<><div className="kd-stats"><div><strong>{owned.size}/{cards.length}</strong><span>Cartes uniques</span></div><div><strong>{total-owned.size}</strong><span>Doublons</span></div><div><strong>{available.length}</strong><span>Boosters disponibles</span></div><div><strong>{history.length}</strong><span>Ouvertures</span></div></div>
  <progress value={owned.size} max={Math.max(cards.length,1)} aria-label="Progression de la collection"/>
