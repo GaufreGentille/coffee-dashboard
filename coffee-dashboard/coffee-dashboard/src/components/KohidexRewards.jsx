@@ -3,6 +3,7 @@ import {weeklyMissions,achievements,weekInfo,DEMO_CODE} from '../lib/kohidexRewa
 import {demoSubmitMission,demoClaimAchievement,demoRedeemCode} from '../lib/kohidexDemo.mjs'
 import {kohidexRpc} from '../lib/kohidexTestClient'
 import KohidexEventAdmin from './KohidexEventAdmin'
+import KohidexMissionAdmin from './KohidexMissionAdmin'
 
 function Quiz({mission,claimed,submit,busy}){
  const [answers,setAnswers]=useState([]),[result,setResult]=useState(null)
@@ -36,6 +37,6 @@ export default function KohidexRewards({mode,state,rows,refresh,disabled}){
  <div className="kd-event"><div><p className="kd-eyebrow">ÉVÉNEMENTS / TWITCH</p><h3>Un code à échanger</h3>{mode==='demo'&&<p>Code de test : <code>{DEMO_CODE}</code>.</p>}</div><form onSubmit={async e=>{e.preventDefault();const r=await act(()=>mode==='demo'?demoRedeemCode(code):kohidexRpc('ks_kohidex_redeem_code',{p_code:code}));if(r)setCode('')}}><label htmlFor="kd-code">Code événementiel</label><div><input id="kd-code" value={code} onChange={e=>setCode(e.target.value)} maxLength={64} autoComplete="off" placeholder="Ton code"/><button className="kd-button" disabled={busy||disabled||!code.trim()}>Échanger</button></div></form></div>
  <div className="kd-reward-section-title"><h3>Les succès de collection</h3><small>{unlocked}/{success.length} débloqués</small></div>
  <div className="kd-success-grid">{success.map((a,i)=><article key={a.id} className={'kd-success '+(a.ready?'is-unlocked':'')}><div className="kd-success-index">{String(i+1).padStart(2,'0')}</div><div className="kd-success-content"><h4>{a.title}</h4><p>{a.description}</p><progress value={a.value} max={Math.max(1,a.target)} aria-label={a.title}/><small>{a.value}/{a.target} · 1 booster</small></div><button className="kd-secondary" disabled={busy||disabled||!a.ready||claimed.has(a.key)} onClick={()=>act(()=>mode==='demo'?demoClaimAchievement(rows,a.id):kohidexRpc('ks_kohidex_claim_achievement',{p_id:a.id}))}>{claimed.has(a.key)?'Obtenu':a.ready?'Récupérer':'À débloquer'}</button></article>)}</div>
- {mode==='member'&&server?.isAdmin&&<KohidexEventAdmin disabled={disabled}/>}
+ {mode==='member'&&server?.isAdmin&&<><KohidexMissionAdmin rows={rows} disabled={disabled}/><KohidexEventAdmin disabled={disabled}/></>}
  </section>
 }
