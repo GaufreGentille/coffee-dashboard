@@ -14,7 +14,7 @@ const TAB_HASH={packs:'kd-packs',album:'kd-album',missions:'kd-rewards',success:
 const readTab=()=>({'#kd-packs':'packs','#kd-history':'packs','#kd-album':'album','#kd-rewards':'missions','#kd-success':'success','#kd-trades':'trades','#kd-admin':'admin','#kd-mission-admin':'admin'}[location.hash]||'packs');
 export default function KohidexPage(){
  const auth=useCommunityAuth();
- if(!enabled)return <section className="kd-page"><h1>Kohidex<span>.</span></h1><p>La collection personnelle est indisponible.</p><a href="/herbarium/">Consulter le catalogue</a></section>;
+ if(!enabled)return <section className="kd-page"><h1>Kohidex<span>.</span></h1><p>La collection personnelle est indisponible.</p><a href="/kohidex/">Consulter le catalogue</a></section>;
  return <KohidexCollection key={auth.user?.id||'guest'} auth={auth}/>;
 }
 function KohidexCollection({auth}){
@@ -22,7 +22,7 @@ function KohidexCollection({auth}){
  const [tab,setTab]=useState(readTab),[adminAccess,setAdminAccess]=useState(null);
  const tabNav=useRef(null);
  const frame=useRef(null),active=useRef(null),inFlight=useRef(null),generation=useRef(0)
- useEffect(()=>{let live=true;fetch('/atlas-genetique/data.json?v=35').then(r=>{if(!r.ok)throw Error('Catalogue indisponible');return r.json()}).then(d=>{if(live)setRows(d.rows.filter(r=>r.collectible?.art?.preview).sort((a,b)=>a.collectible.number.localeCompare(b.collectible.number)))}).catch(e=>{if(live)setError(e.message)});return()=>{live=false}},[])
+ useEffect(()=>{let live=true;fetch('/atlas-genetique/data.json?v=36').then(r=>{if(!r.ok)throw Error('Catalogue indisponible');return r.json()}).then(d=>{if(live)setRows(d.rows.filter(r=>r.collectible?.art?.preview).sort((a,b)=>a.collectible.number.localeCompare(b.collectible.number)))}).catch(e=>{if(live)setError(e.message)});return()=>{live=false}},[])
  const refresh=useCallback(async()=>{if(!rows.length)return;const g=generation.current;try{const result=user?await rpc('ks_kohidex_state'):null;if(g===generation.current){setState(result);setError('')}}catch(e){if(g===generation.current){setState(null);setError(e.message||'Collection indisponible')}}},[rows,user?.id])
  useEffect(()=>{generation.current++;active.current=null;inFlight.current=null;setSelected(null);setState(null);setError('');refresh();return()=>{generation.current++}},[refresh])
  const hasState=Boolean(state);
@@ -58,7 +58,7 @@ function KohidexCollection({auth}){
  const pageRows=useMemo(()=>visible.slice((safePage-1)*PAGE_SIZE,safePage*PAGE_SIZE),[visible,safePage]);
  const albumEntries=useMemo(()=>Object.fromEntries(pageRows.map(r=>[r.id,{quantity:owned.get(r.id)||0,rarity:tiers[demoTier(r)]}])),[pageRows,owned])
  useEffect(()=>setPage(1),[filter,rarity,search,order])
- return <section className="kd-page"><header className="kd-heading"><div><p className="kd-eyebrow">KISSA SŌKO / SAISON 01 · VARIÉTÉS</p><h1>Ma collection<span>.</span></h1></div><a href="/herbarium/">Catalogue complet →</a></header>
+ return <section className="kd-page"><header className="kd-heading"><div><p className="kd-eyebrow">KISSA SŌKO / SAISON 01 · VARIÉTÉS</p><h1>Ma collection<span>.</span></h1></div><a href="/kohidex/">Catalogue complet →</a></header>
  <div className="kd-test-auth"><div><strong>{user?memberName(user):'Compte Kissa Sōko'}</strong><p>{user?'Ton album personnel':'Connecte-toi pour retrouver ta collection et tes boosters.'}</p></div>{user?<button className="kd-secondary" disabled={!!selected} onClick={auth.signOut}>Déconnexion</button>:<button className="kd-button" disabled={loading} onClick={auth.openAuth}>{loading?'Vérification…':'Se connecter / S’inscrire'}</button>}</div>
  {error&&<p role="alert" className="kd-error">{error} <button type="button" onClick={refresh}>Réessayer</button></p>}
  {state&&<><div className="kd-stats"><div><strong>{owned.size}/{cards.length}</strong><span>Cartes uniques</span></div><div><strong>{total-owned.size}</strong><span>Doublons</span></div><div><strong>{available.length}</strong><span>Boosters disponibles</span></div><div><strong>{history.length}</strong><span>Ouvertures</span></div></div>
@@ -66,7 +66,7 @@ function KohidexCollection({auth}){
  <nav ref={tabNav} className="kd-section-nav kd-tabs" role="tablist" aria-label="Kohidex">{tabs.map(t=><button type="button" key={t.id} data-tab={t.id} id={'kd-tab-'+t.id} role="tab" aria-selected={visibleTab===t.id} aria-controls={'kd-panel-'+t.id} tabIndex={visibleTab===t.id?0:-1} disabled={!!selected&&t.id!=='packs'} onClick={()=>switchTab(t.id)} onKeyDown={e=>tabKey(e,t.id)}>{t.label}{t.id==='packs'&&available.length>0&&<span className="kd-tab-count">{available.length}</span>}</button>)}</nav>
  {visibleTab==='packs'&&<section className="kd-tab-panel" role="tabpanel" id="kd-panel-packs" aria-labelledby="kd-tab-packs">
  <div className="kd-packs" id="kd-packs"><div><p className="kd-eyebrow">RÉCOMPENSES</p><h2>Mes boosters<span>.</span></h2><p>{available.length?'Un booster vous attend.':'Aucun booster disponible.'}</p></div>{available[0]&&<button className="kd-button" disabled={!!selected} onClick={()=>choose(available[0])}>Ouvrir un booster →</button>}</div>
- {selected&&<div className="kd-opening"><button className="kd-secondary" onClick={close}>Retour à ma collection</button><iframe key={selected.session} ref={frame} title="Ouverture Kohidex" src={'/herbarium/booster.html?collection='+encodeURIComponent(selected.session)} /></div>}
+ {selected&&<div className="kd-opening"><button className="kd-secondary" onClick={close}>Retour à ma collection</button><iframe key={selected.session} ref={frame} title="Ouverture Kohidex" src={'/kohidex/booster.html?collection='+encodeURIComponent(selected.session)} /></div>}
  <details className="kd-history"><summary>Historique des ouvertures ({history.length})</summary>{history.map(p=><div key={p.id}><span>{new Date(p.opened_at).toLocaleString('fr-FR')} · Saison {p.season}</span><button className="kd-secondary" disabled={!!selected} onClick={()=>choose(p)}>Revoir le tirage</button></div>)}</details></section>}
  {visibleTab==='album'&&<section className="kd-tab-panel" role="tabpanel" id="kd-panel-album" aria-labelledby="kd-tab-album">
  <div className="kd-album-head" id="kd-album"><div><p className="kd-eyebrow">ALBUM / SAISON 01</p><h2>Mon album<span>.</span></h2><p>{cards.length} cartes à collectionner · Variétés</p></div><label className="kd-season">Saison<select value="1" onChange={()=>setPage(1)}><option value="1">01 · Variétés</option></select></label></div>

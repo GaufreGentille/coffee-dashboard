@@ -1013,7 +1013,7 @@
         "placeSource": "rdA",
         "rarity": "Commun",
         "art": {
-          "file": "/herbarium/art/001_typica.webp",
+          "file": "/kohidex/art/001_typica.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -1164,7 +1164,7 @@
         "placeSource": "rdA",
         "rarity": "Commun",
         "art": {
-          "file": "/herbarium/art/002_bourbon.webp",
+          "file": "/kohidex/art/002_bourbon.webp",
           "position": "45% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -1324,7 +1324,7 @@
         "finish": "mat",
         "rarity": "Commun",
         "art": {
-          "file": "/herbarium/art/017_caturra.webp",
+          "file": "/kohidex/art/017_caturra.webp",
           "position": "50% 45%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -1393,7 +1393,7 @@
         "finish": "mat",
         "rarity": "Peu commun",
         "art": {
-          "file": "/herbarium/art/026_villa_sarchi.webp",
+          "file": "/kohidex/art/026_villa_sarchi.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -1471,7 +1471,7 @@
         "finish": "gold",
         "rarity": "Rare",
         "art": {
-          "file": "/herbarium/art/016_maragogipe.webp",
+          "file": "/kohidex/art/016_maragogipe.webp",
           "position": "45% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -1517,7 +1517,7 @@
         "finish": "mat",
         "rarity": "Peu commun",
         "art": {
-          "file": "/herbarium/art/008_pacas.webp",
+          "file": "/kohidex/art/008_pacas.webp",
           "position": "52% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -1659,7 +1659,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/030_pache.webp",
+          "file": "/kohidex/art/030_pache.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -1728,7 +1728,7 @@
         "finish": "mat",
         "rarity": "Commun",
         "art": {
-          "file": "/herbarium/art/022_mundo_novo.webp",
+          "file": "/kohidex/art/022_mundo_novo.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -1797,7 +1797,7 @@
         "finish": "emboss",
         "rarity": "Commun",
         "art": {
-          "file": "/herbarium/art/023_catuai_vermelho.webp",
+          "file": "/kohidex/art/023_catuai_vermelho.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -1868,7 +1868,7 @@
         "finish": "gold",
         "rarity": "Rare",
         "art": {
-          "file": "/herbarium/art/015_pacamara.webp",
+          "file": "/kohidex/art/015_pacamara.webp",
           "position": "50% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -1980,7 +1980,7 @@
         "finish": "holo",
         "rarity": "Peu commun",
         "art": {
-          "file": "/herbarium/art/018_sl28.webp",
+          "file": "/kohidex/art/018_sl28.webp",
           "position": "52% 43%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -2046,7 +2046,7 @@
         "finish": "holo",
         "rarity": "Peu commun",
         "art": {
-          "file": "/herbarium/art/021_sl34.webp",
+          "file": "/kohidex/art/021_sl34.webp",
           "position": "50% 46%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -2112,7 +2112,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/036_k7.webp",
+          "file": "/kohidex/art/036_k7.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -2160,7 +2160,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/041_kent.webp",
+          "file": "/kohidex/art/041_kent.webp",
           "position": "70% 48%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -2202,7 +2202,7 @@
         "edition": "Origines",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/062_jackson_2_1257.webp",
+          "file": "/kohidex/art/062_jackson_2_1257.webp",
           "position": "55% 60%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -2269,7 +2269,7 @@
         "finish": "gold",
         "rarity": "Très rare",
         "art": {
-          "file": "/herbarium/art/025_sudan_rume.webp",
+          "file": "/kohidex/art/025_sudan_rume.webp",
           "position": "50% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -2354,7 +2354,7 @@
         "placeSource": "w_gesha_panama",
         "rarity": "Rare",
         "art": {
-          "file": "/herbarium/art/003_gesha.webp",
+          "file": "/kohidex/art/003_gesha.webp",
           "position": "53% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -2467,7 +2467,7 @@
         "finish": "emboss",
         "rarity": "Rare",
         "art": {
-          "file": "/herbarium/art/020_java.webp",
+          "file": "/kohidex/art/020_java.webp",
           "position": "50% 51%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -2510,7 +2510,7 @@
         "edition": "Origines",
         "finish": "gold",
         "art": {
-          "file": "/herbarium/art/039_bourbon_mayaguez_139.webp",
+          "file": "/kohidex/art/039_bourbon_mayaguez_139.webp",
           "position": "50% 55%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -2610,7 +2610,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/063_bourbon_mayaguez_71.webp",
+          "file": "/kohidex/art/063_bourbon_mayaguez_71.webp",
           "position": "50% 65%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -2641,7 +2641,7 @@
         "edition": "Origines",
         "finish": "gold",
         "art": {
-          "file": "/herbarium/art/060_hybride_de_timor.webp",
+          "file": "/kohidex/art/060_hybride_de_timor.webp",
           "position": "38% 55%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -2791,7 +2791,7 @@
         "finish": "reverse",
         "note": "Famille de croisements Caturra × Hybride de Timor. Les lignées qui en résultent sont distinctes ; cette carte illustre la famille, sans identifier un cultivar précis.",
         "art": {
-          "file": "/herbarium/art/029_catimor.webp",
+          "file": "/kohidex/art/029_catimor.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -2827,7 +2827,7 @@
         "edition": "Origines",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/061_sarchimor.webp",
+          "file": "/kohidex/art/061_sarchimor.webp",
           "position": "56% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -2923,7 +2923,7 @@
         "finish": "emboss",
         "note": "Population CATIE issue du programme Sarchimor ; matériel non fixé. Identification variétale de la photographie à confirmer.",
         "art": {
-          "file": "/herbarium/art/151_t5296.webp",
+          "file": "/kohidex/art/151_t5296.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -2996,7 +2996,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/081_cuscatleco.webp",
+          "file": "/kohidex/art/081_cuscatleco.webp",
           "position": "30% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -3026,7 +3026,7 @@
         "edition": "Origines",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/031_parainema.webp",
+          "file": "/kohidex/art/031_parainema.webp",
           "position": "50% 58%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -3121,7 +3121,7 @@
         "edition": "Origines",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/083_limani.webp",
+          "file": "/kohidex/art/083_limani.webp",
           "position": "66% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -3152,7 +3152,7 @@
         "edition": "Origines",
         "finish": "reverse",
         "art": {
-          "file": "/herbarium/art/048_iapar_59.webp",
+          "file": "/kohidex/art/048_iapar_59.webp",
           "position": "35% 48%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -3261,7 +3261,7 @@
         "edition": "Origines",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/037_obata_vermelho.webp",
+          "file": "/kohidex/art/037_obata_vermelho.webp",
           "position": "50% 47%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -3310,7 +3310,7 @@
         "edition": "Origines",
         "finish": "reverse",
         "art": {
-          "file": "/herbarium/art/033_marsellesa.webp",
+          "file": "/kohidex/art/033_marsellesa.webp",
           "position": "50% 52%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -3409,7 +3409,7 @@
         "edition": "Origines",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/088_ipr_107.webp",
+          "file": "/kohidex/art/088_ipr_107.webp",
           "position": "50% 66%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -3467,7 +3467,7 @@
         "edition": "Origines",
         "finish": "gold",
         "art": {
-          "file": "/herbarium/art/034_centroamericano.webp",
+          "file": "/kohidex/art/034_centroamericano.webp",
           "position": "58% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -3538,7 +3538,7 @@
         "finish": "gold",
         "name": "Milenio (H10)",
         "art": {
-          "file": "/herbarium/art/049_milenio.webp",
+          "file": "/kohidex/art/049_milenio.webp",
           "position": "50% 48%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -3615,7 +3615,7 @@
         "finish": "holo",
         "name": "Mundo Maya (EC16)",
         "art": {
-          "file": "/herbarium/art/050_mundo_maya.webp",
+          "file": "/kohidex/art/050_mundo_maya.webp",
           "position": "50% 44%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -3704,7 +3704,7 @@
         "finish": "holo",
         "name": "Esperanza (L4 A5)",
         "art": {
-          "file": "/herbarium/art/066_esperanza.webp",
+          "file": "/kohidex/art/066_esperanza.webp",
           "position": "55% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -3790,7 +3790,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/065_casiopea.webp",
+          "file": "/kohidex/art/065_casiopea.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -3866,7 +3866,7 @@
         "edition": "Origines",
         "finish": "prism",
         "art": {
-          "file": "/herbarium/art/085_h3.webp",
+          "file": "/kohidex/art/085_h3.webp",
           "position": "65% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -3918,7 +3918,7 @@
         "place": "Nicaragua · sélection et essais",
         "placeSource": "w_starmaya",
         "art": {
-          "file": "/herbarium/art/028_starmaya.webp",
+          "file": "/kohidex/art/028_starmaya.webp",
           "position": "48% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -3991,7 +3991,7 @@
         "finish": "reverse",
         "name": "S795 (Jember)",
         "art": {
-          "file": "/herbarium/art/044_s795.webp",
+          "file": "/kohidex/art/044_s795.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -4172,7 +4172,7 @@
         "edition": "Origines",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/090_ab3_java.webp",
+          "file": "/kohidex/art/090_ab3_java.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -4203,7 +4203,7 @@
         "edition": "Origines",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/043_anacafe_14.webp",
+          "file": "/kohidex/art/043_anacafe_14.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -4295,7 +4295,7 @@
         "edition": "Origines",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/032_batian.webp",
+          "file": "/kohidex/art/032_batian.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -4351,7 +4351,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/091_bpl10_java.webp",
+          "file": "/kohidex/art/091_bpl10_java.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -4402,7 +4402,7 @@
         "edition": "Origines",
         "finish": "gold",
         "art": {
-          "file": "/herbarium/art/092_caripe_criollo.webp",
+          "file": "/kohidex/art/092_caripe_criollo.webp",
           "position": "50% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -4432,7 +4432,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/054_catigua_mg2.webp",
+          "file": "/kohidex/art/054_catigua_mg2.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -4536,7 +4536,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/110_catimor_129.jpg",
+          "file": "/kohidex/art/110_catimor_129.jpg",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -4585,7 +4585,7 @@
         "finish": "holo",
         "note": "Sélection généalogique ISIC/PROMECAFE ; matériel Catimor adapté aux sols acides. Identification variétale de la photographie à confirmer.",
         "art": {
-          "file": "/herbarium/art/082_catisic.avif",
+          "file": "/kohidex/art/082_catisic.avif",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": null,
@@ -4615,7 +4615,7 @@
         "edition": "Origines",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/047_costa_rica_95.webp",
+          "file": "/kohidex/art/047_costa_rica_95.webp",
           "position": "50% 36%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -4709,7 +4709,7 @@
         "edition": "Origines",
         "finish": "prism",
         "art": {
-          "file": "/herbarium/art/111_ec15_mundomex.webp",
+          "file": "/kohidex/art/111_ec15_mundomex.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -4739,7 +4739,7 @@
         "edition": "Origines",
         "finish": "reverse",
         "art": {
-          "file": "/herbarium/art/067_evaluna.webp",
+          "file": "/kohidex/art/067_evaluna.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -4835,7 +4835,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/112_fronton.jpg",
+          "file": "/kohidex/art/112_fronton.jpg",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -4898,7 +4898,7 @@
         "edition": "Origines",
         "finish": "reverse",
         "art": {
-          "file": "/herbarium/art/093_harar_rwanda.webp",
+          "file": "/kohidex/art/093_harar_rwanda.webp",
           "position": "50% 48%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -4928,7 +4928,7 @@
         "edition": "Origines",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/074_ihcafe_90.webp",
+          "file": "/kohidex/art/074_ihcafe_90.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -5020,7 +5020,7 @@
         "finish": "mat",
         "note": "Catuaí Vermelho IAC 99 × Icatu nain. Sélection IAC puis IDR-Paraná. Nouvelle photographie fournie comme IPR 103 ; identification à confirmer. L’ancienne photographie avec panneau IPR-107 est écartée.",
         "art": {
-          "file": "/herbarium/art/087_ipr_103.webp",
+          "file": "/kohidex/art/087_ipr_103.webp",
           "position": "66% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -5072,7 +5072,7 @@
         "edition": "Origines",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/089_kartika_1.webp",
+          "file": "/kohidex/art/089_kartika_1.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -5135,7 +5135,7 @@
         "edition": "Origines",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/094_kp423.webp",
+          "file": "/kohidex/art/094_kp423.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -5167,7 +5167,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/068_lempira.webp",
+          "file": "/kohidex/art/068_lempira.webp",
           "position": "47% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -5260,7 +5260,7 @@
         "finish": "prism",
         "rarity": "Peu commun",
         "art": {
-          "file": "/herbarium/art/007_mibirizi.webp",
+          "file": "/kohidex/art/007_mibirizi.webp",
           "position": "48% 50%",
           "layout": "obscure",
           "credit": "PXL Roasters",
@@ -5393,7 +5393,7 @@
         "edition": "Origines",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/113_monte_claro.webp",
+          "file": "/kohidex/art/113_monte_claro.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -5441,7 +5441,7 @@
         "finish": "gold",
         "name": "Nayarita (EC19)",
         "art": {
-          "file": "/herbarium/art/086_nayarita.webp",
+          "file": "/kohidex/art/086_nayarita.webp",
           "position": "50% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -5470,7 +5470,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/064_nyasaland.webp",
+          "file": "/kohidex/art/064_nyasaland.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -5554,7 +5554,7 @@
         "edition": "Origines",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/069_oro_azteca.webp",
+          "file": "/kohidex/art/069_oro_azteca.webp",
           "position": "50% 55%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -5633,7 +5633,7 @@
         "finish": "reverse",
         "name": "Paraíso MG H419-1",
         "art": {
-          "file": "/herbarium/art/073_paraiso.webp",
+          "file": "/kohidex/art/073_paraiso.webp",
           "position": "52% 55%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -5716,7 +5716,7 @@
         "edition": "Origines",
         "finish": "gold",
         "art": {
-          "file": "/herbarium/art/114_pop3303_21.webp",
+          "file": "/kohidex/art/114_pop3303_21.webp",
           "position": "50% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -5775,7 +5775,7 @@
         "finish": "holo",
         "note": "Sélection de Sln.6 par Rwanda Agricultural Board, diffusée en 2015. Identification variétale de la photographie à confirmer.",
         "art": {
-          "file": "/herbarium/art/152_rab_c15.webp",
+          "file": "/kohidex/art/152_rab_c15.webp",
           "position": "50% 52%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -5809,7 +5809,7 @@
         "finish": "holo",
         "rarity": "Peu commun",
         "art": {
-          "file": "/herbarium/art/027_ruiru_11.webp",
+          "file": "/kohidex/art/027_ruiru_11.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -5920,7 +5920,7 @@
         "finish": "mat",
         "note": "Lignée avancée CCRI issue de Catuaí × HDT. WCR précise qu’elle reste en évaluation et n’a pas été diffusée commercialement. Identification variétale de la photographie à confirmer.",
         "art": {
-          "file": "/herbarium/art/147_s4808.webp",
+          "file": "/kohidex/art/147_s4808.webp",
           "position": "50% 56%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -5976,7 +5976,7 @@
         "edition": "Origines",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/051_sl14.webp",
+          "file": "/kohidex/art/051_sl14.webp",
           "position": "55% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -6041,7 +6041,7 @@
         "finish": "emboss",
         "note": "S.2931 ; issu de Devamachy × S.333, avec des héritages Arabica, Canephora et Liberica. Identification variétale de la photographie à confirmer.",
         "art": {
-          "file": "/herbarium/art/145_sln_5b.webp",
+          "file": "/kohidex/art/145_sln_5b.webp",
           "position": "58% 55%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -6100,7 +6100,7 @@
         "finish": "reverse",
         "note": "Kent × clone Canephora S.274, suivi d’un rétrocroisement avec Kent ; diffusion indienne dans les années 1970. Identification variétale de la photographie à confirmer.",
         "art": {
-          "file": "/herbarium/art/146_sln_6.webp",
+          "file": "/kohidex/art/146_sln_6.webp",
           "position": "50% 54%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -6129,7 +6129,7 @@
         "edition": "Origines",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/045_tekisic.webp",
+          "file": "/kohidex/art/045_tekisic.webp",
           "position": "50% 55%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -6203,7 +6203,7 @@
         "edition": "Origines",
         "finish": "reverse",
         "art": {
-          "file": "/herbarium/art/084_venecia.webp",
+          "file": "/kohidex/art/084_venecia.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -6248,7 +6248,7 @@
         "finish": "gold",
         "rarity": "Très rare",
         "art": {
-          "file": "/herbarium/art/009_laurina.webp",
+          "file": "/kohidex/art/009_laurina.webp",
           "position": "43% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -6314,7 +6314,7 @@
         "edition": "Origines",
         "finish": "gold",
         "art": {
-          "file": "/herbarium/art/040_blue_mountain.webp",
+          "file": "/kohidex/art/040_blue_mountain.webp",
           "position": "50% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -6363,7 +6363,7 @@
         "finish": "prism",
         "rarity": "Rare",
         "art": {
-          "file": "/herbarium/art/024_wush_wush.webp",
+          "file": "/kohidex/art/024_wush_wush.webp",
           "position": "50% 40%",
           "layout": "obscure",
           "credit": "PXL Roasters",
@@ -6454,7 +6454,7 @@
         "placeSource": "pxlCol",
         "rarity": "Rare",
         "art": {
-          "file": "/herbarium/art/005_pink_bourbon.webp",
+          "file": "/kohidex/art/005_pink_bourbon.webp",
           "position": "50% 50%",
           "layout": "obscure",
           "credit": "PXL Roasters",
@@ -6579,7 +6579,7 @@
         "placeSource": "chiro2024",
         "rarity": "Rare",
         "art": {
-          "file": "/herbarium/art/004_chiroso.webp",
+          "file": "/kohidex/art/004_chiroso.webp",
           "position": "50% 42%",
           "layout": "obscure",
           "credit": "PXL Roasters",
@@ -6654,7 +6654,7 @@
         "edition": "Origines",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/042_maracaturra.webp",
+          "file": "/kohidex/art/042_maracaturra.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": null,
@@ -6695,7 +6695,7 @@
         "edition": "Origines",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/035_castillo.webp",
+          "file": "/kohidex/art/035_castillo.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -6770,7 +6770,7 @@
         "edition": "Origines",
         "finish": "gold",
         "art": {
-          "file": "/herbarium/art/080_colombia.webp",
+          "file": "/kohidex/art/080_colombia.webp",
           "position": "50% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -6800,7 +6800,7 @@
         "edition": "Origines",
         "finish": "reverse",
         "art": {
-          "file": "/herbarium/art/038_icatu_vermelho.webp",
+          "file": "/kohidex/art/038_icatu_vermelho.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -6838,7 +6838,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/046_acaia.webp",
+          "file": "/kohidex/art/046_acaia.webp",
           "position": "52% 47%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -6883,7 +6883,7 @@
         "finish": "reverse",
         "rarity": "Peu commun",
         "art": {
-          "file": "/herbarium/art/019_yellow_bourbon.webp",
+          "file": "/kohidex/art/019_yellow_bourbon.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -6990,7 +6990,7 @@
         "edition": "Origines",
         "finish": "gold",
         "art": {
-          "file": "/herbarium/art/052_74110.webp",
+          "file": "/kohidex/art/052_74110.webp",
           "position": "65% 48%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -7062,7 +7062,7 @@
         "edition": "Origines",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/053_74112.webp",
+          "file": "/kohidex/art/053_74112.webp",
           "position": "58% 47%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -7133,7 +7133,7 @@
         "edition": "Origines",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/070_74158.webp",
+          "file": "/kohidex/art/070_74158.webp",
           "position": "50% 48%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -7200,7 +7200,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/104_sende.jpg",
+          "file": "/kohidex/art/104_sende.jpg",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -7249,7 +7249,7 @@
         "edition": "Origines",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/102_limu_1.jpg",
+          "file": "/kohidex/art/102_limu_1.jpg",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -7316,7 +7316,7 @@
         "edition": "Canephora",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/095_bp_534.webp",
+          "file": "/kohidex/art/095_bp_534.webp",
           "position": "50% 65%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -7378,7 +7378,7 @@
         "finish": "holo",
         "rarity": "Peu commun",
         "art": {
-          "file": "/herbarium/art/010_bp936.webp",
+          "file": "/kohidex/art/010_bp936.webp",
           "position": "67% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -7451,7 +7451,7 @@
         "edition": "Canephora",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/096_bp_939.webp",
+          "file": "/kohidex/art/096_bp_939.webp",
           "position": "50% 65%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -7530,7 +7530,7 @@
         "finish": "holo",
         "rarity": "Peu commun",
         "art": {
-          "file": "/herbarium/art/011_brs1216.webp",
+          "file": "/kohidex/art/011_brs1216.webp",
           "position": "50% 45%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -7636,7 +7636,7 @@
         "finish": "emboss",
         "note": "Clone sélectionné en 1998 en Rondônia ; évalué sur huit récoltes. Composant de BRS Ouro Preto selon WCR. Visuel indicatif fourni comme BRS 2299, potentiellement identique à la photographie de BRS Ouro Preto (058) ; attribution au clone à vérifier.",
         "art": {
-          "file": "/herbarium/art/097_brs_2299.webp",
+          "file": "/kohidex/art/097_brs_2299.webp",
           "position": "50% 55%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -7671,7 +7671,7 @@
         "placeSource": "w_brs-2314",
         "rarity": "Peu commun",
         "art": {
-          "file": "/herbarium/art/006_brs2314.webp",
+          "file": "/kohidex/art/006_brs2314.webp",
           "position": "50% 43%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -7777,7 +7777,7 @@
         "edition": "Canephora",
         "finish": "reverse",
         "art": {
-          "file": "/herbarium/art/098_brs_2336.webp",
+          "file": "/kohidex/art/098_brs_2336.webp",
           "position": "60% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -7830,7 +7830,7 @@
         "edition": "Canephora",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/115_brs_2357.webp",
+          "file": "/kohidex/art/115_brs_2357.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -7888,7 +7888,7 @@
         "edition": "Canephora",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/116_brs_3137.webp",
+          "file": "/kohidex/art/116_brs_3137.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -7946,7 +7946,7 @@
         "edition": "Canephora",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/130_brs_3193.webp",
+          "file": "/kohidex/art/130_brs_3193.webp",
           "position": "50% 51%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -8005,7 +8005,7 @@
         "edition": "Canephora",
         "finish": "gold",
         "art": {
-          "file": "/herbarium/art/131_brs_3210.webp",
+          "file": "/kohidex/art/131_brs_3210.webp",
           "position": "45% 51%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -8064,7 +8064,7 @@
         "edition": "Canephora",
         "finish": "gold",
         "art": {
-          "file": "/herbarium/art/132_brs_3213.webp",
+          "file": "/kohidex/art/132_brs_3213.webp",
           "position": "46% 52%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -8199,7 +8199,7 @@
         "edition": "Canephora",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/133_inifap_00_24.jpg",
+          "file": "/kohidex/art/133_inifap_00_24.jpg",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -8252,7 +8252,7 @@
         "edition": "Canephora",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/134_inifap_00_28.avif",
+          "file": "/kohidex/art/134_inifap_00_28.avif",
           "position": "62% 55%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -8412,7 +8412,7 @@
         "finish": "gold",
         "name": "NARO-Kituza Robusta 1 (KR1)",
         "art": {
-          "file": "/herbarium/art/099_naro_kituza_robusta_1.webp",
+          "file": "/kohidex/art/099_naro_kituza_robusta_1.webp",
           "position": "50% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -8752,7 +8752,7 @@
         "finish": "holo",
         "rarity": "Peu commun",
         "art": {
-          "file": "/herbarium/art/014_kr10.webp",
+          "file": "/kohidex/art/014_kr10.webp",
           "position": "50% 45%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -8820,7 +8820,7 @@
         "edition": "Canephora",
         "finish": "reverse",
         "art": {
-          "file": "/herbarium/art/117_roubi_1.jpg",
+          "file": "/kohidex/art/117_roubi_1.jpg",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -8882,7 +8882,7 @@
         "edition": "Canephora",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/118_roubi_2.avif",
+          "file": "/kohidex/art/118_roubi_2.avif",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": null,
@@ -9157,7 +9157,7 @@
         "finish": "mat",
         "note": "Arbre nº 18 sélectionné à West Kendenglembu, puis évalué à Sumber Asin par l’ICCRI. WCR rapporte une proximité génétique avec le groupe R. Identification variétale de la photographie à confirmer.",
         "art": {
-          "file": "/herbarium/art/158_sa_237.webp",
+          "file": "/kohidex/art/158_sa_237.webp",
           "position": "50% 54%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -9313,7 +9313,7 @@
         "edition": "Canephora",
         "finish": "reverse",
         "art": {
-          "file": "/herbarium/art/057_tr11.webp",
+          "file": "/kohidex/art/057_tr11.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -9376,7 +9376,7 @@
         "edition": "Canephora",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/055_tr4.webp",
+          "file": "/kohidex/art/055_tr4.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -9444,7 +9444,7 @@
         "edition": "Canephora",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/056_tr9.webp",
+          "file": "/kohidex/art/056_tr9.webp",
           "position": "48% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -9513,7 +9513,7 @@
         "finish": "mat",
         "rarity": "Peu commun",
         "art": {
-          "file": "/herbarium/art/012_trs1.webp",
+          "file": "/kohidex/art/012_trs1.webp",
           "position": "50% 48%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -9591,7 +9591,7 @@
         "finish": "reverse",
         "name": "Xanh Lun (TS5)",
         "art": {
-          "file": "/herbarium/art/079_xanh_lun.webp",
+          "file": "/kohidex/art/079_xanh_lun.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -9758,7 +9758,7 @@
         "finish": "mat",
         "note": "Cultivar de C. canephora utilisé en greffage d’Arabica. Identification variétale de la photographie à confirmer.",
         "art": {
-          "file": "/herbarium/art/159_nemaya.webp",
+          "file": "/kohidex/art/159_nemaya.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -9881,7 +9881,7 @@
         "finish": "vintage",
         "rarity": "Peu commun",
         "art": {
-          "file": "/herbarium/art/013_vitoria.webp",
+          "file": "/kohidex/art/013_vitoria.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -9980,7 +9980,7 @@
         "edition": "Canephora",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/078_emcaper_8151.webp",
+          "file": "/kohidex/art/078_emcaper_8151.webp",
           "position": "45% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -10039,7 +10039,7 @@
         "edition": "Canephora",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/059_diamante_es8112.webp",
+          "file": "/kohidex/art/059_diamante_es8112.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -10096,7 +10096,7 @@
         "edition": "Canephora",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/075_marilandia_es_8143.webp",
+          "file": "/kohidex/art/075_marilandia_es_8143.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -10351,7 +10351,7 @@
         "edition": "Canephora",
         "finish": "gold",
         "art": {
-          "file": "/herbarium/art/058_brs_ouro_preto.webp",
+          "file": "/kohidex/art/058_brs_ouro_preto.webp",
           "position": "48% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -10510,7 +10510,7 @@
         "edition": "Canephora",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/076_jequitiba_es8122.webp",
+          "file": "/kohidex/art/076_jequitiba_es8122.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -10568,7 +10568,7 @@
         "edition": "Canephora",
         "finish": "gold",
         "art": {
-          "file": "/herbarium/art/077_centenaria_es8132.webp",
+          "file": "/kohidex/art/077_centenaria_es8132.webp",
           "position": "50% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -10626,7 +10626,7 @@
         "finish": "gold",
         "note": "Lancé dans la première série clonale de 1993. Identification variétale de la photographie à confirmer.",
         "art": {
-          "file": "/herbarium/art/153_emcapa_8111.webp",
+          "file": "/kohidex/art/153_emcapa_8111.webp",
           "position": "48% 48%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -10742,7 +10742,7 @@
         "edition": "Canephora",
         "finish": "gold",
         "art": {
-          "file": "/herbarium/art/119_conquista_es8152.jpg",
+          "file": "/kohidex/art/119_conquista_es8152.jpg",
           "position": "50% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -10802,7 +10802,7 @@
         "finish": "gold",
         "note": "Matériel parental nommé dans un pedigree ; caractéristiques individuelles à préciser. Identification variétale de la photographie à confirmer.",
         "art": {
-          "file": "/herbarium/art/140_catuai_amarelo_iac_86.webp",
+          "file": "/kohidex/art/140_catuai_amarelo_iac_86.webp",
           "position": "48% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -10862,7 +10862,7 @@
         "finish": "mat",
         "note": "Matériel parental nommé dans un pedigree ; caractéristiques individuelles à préciser. Visuel indicatif de Catuaí jaune : le fichier fourni n’identifie pas spécifiquement IAC 30. Attribution variétale à confirmer.",
         "art": {
-          "file": "/herbarium/art/141_catuai_amarelo_iac_30.webp",
+          "file": "/kohidex/art/141_catuai_amarelo_iac_30.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -10928,7 +10928,7 @@
         "finish": "mat",
         "note": "Matériel issu d’une hybridation naturelle entre Arabica et Canephora selon WCR. Identification variétale de la photographie à confirmer.",
         "art": {
-          "file": "/herbarium/art/148_devamachy.webp",
+          "file": "/kohidex/art/148_devamachy.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -10964,7 +10964,7 @@
         "finish": "holo",
         "note": "Lignée Arabica portant une introgression Liberica selon WCR. Identification variétale de la photographie à confirmer.",
         "art": {
-          "file": "/herbarium/art/149_s_333.webp",
+          "file": "/kohidex/art/149_s_333.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -11074,7 +11074,7 @@
         "finish": "mat",
         "note": "Matériel dérivé du programme Icatu, parent d’IPR 103 selon WCR. Identification variétale de la photographie à confirmer.",
         "art": {
-          "file": "/herbarium/art/144_icatu_nain.webp",
+          "file": "/kohidex/art/144_icatu_nain.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -11114,7 +11114,7 @@
         "finish": "holo",
         "note": "Accession Catuaí rouge parent d’IPR 103. Identification variétale de la photographie à confirmer.",
         "art": {
-          "file": "/herbarium/art/142_catuai_vermelho_iac_99.webp",
+          "file": "/kohidex/art/142_catuai_vermelho_iac_99.webp",
           "position": "50% 45%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -11150,7 +11150,7 @@
         "finish": "gold",
         "note": "Matériel jaune dérivé de Typica dans le récit de Procafé. Identification variétale de la photographie à confirmer.",
         "art": {
-          "file": "/herbarium/art/143_amarelo_de_botucatu.webp",
+          "file": "/kohidex/art/143_amarelo_de_botucatu.webp",
           "position": "50% 52%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -11189,7 +11189,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/071_garnica.webp",
+          "file": "/kohidex/art/071_garnica.webp",
           "position": "55% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -11219,7 +11219,7 @@
         "edition": "Origines",
         "finish": "gold",
         "art": {
-          "file": "/herbarium/art/072_kona_typica.webp",
+          "file": "/kohidex/art/072_kona_typica.webp",
           "position": "50% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -11295,7 +11295,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/120_741.webp",
+          "file": "/kohidex/art/120_741.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -11356,7 +11356,7 @@
         "edition": "Origines",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/121_744.webp",
+          "file": "/kohidex/art/121_744.webp",
           "position": "56% 45%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -11427,7 +11427,7 @@
         "edition": "Origines",
         "finish": "reverse",
         "art": {
-          "file": "/herbarium/art/109_7440.webp",
+          "file": "/kohidex/art/109_7440.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -11489,7 +11489,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/122_7454.webp",
+          "file": "/kohidex/art/122_7454.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -11550,7 +11550,7 @@
         "edition": "Origines",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/123_7487.jpg",
+          "file": "/kohidex/art/123_7487.jpg",
           "position": "52% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -11611,7 +11611,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/124_74140.jpg",
+          "file": "/kohidex/art/124_74140.jpg",
           "position": "50% 48%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -11675,7 +11675,7 @@
         "edition": "Origines",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/125_74148.jpg",
+          "file": "/kohidex/art/125_74148.jpg",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -11736,7 +11736,7 @@
         "edition": "Origines",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/126_74165.jpg",
+          "file": "/kohidex/art/126_74165.jpg",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -11797,7 +11797,7 @@
         "edition": "Origines",
         "finish": "reverse",
         "art": {
-          "file": "/herbarium/art/127_754.webp",
+          "file": "/kohidex/art/127_754.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -11858,7 +11858,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/128_75227.jpg",
+          "file": "/kohidex/art/128_75227.jpg",
           "position": "50% 45%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -11899,7 +11899,7 @@
         "edition": "Origines",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/129_dessu.jpg",
+          "file": "/kohidex/art/129_dessu.jpg",
           "position": "52% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -11940,7 +11940,7 @@
         "finish": "gold",
         "note": "Parent du Melko CH2 cité par la revue de 2021 ; identité et caractéristiques individuelles à préciser. Identification variétale de la photographie à confirmer.",
         "art": {
-          "file": "/herbarium/art/150_7395.webp",
+          "file": "/kohidex/art/150_7395.webp",
           "position": "60% 48%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -11992,7 +11992,7 @@
         "edition": "Origines",
         "finish": "gold",
         "art": {
-          "file": "/herbarium/art/100_ababuna.jpg",
+          "file": "/kohidex/art/100_ababuna.jpg",
           "position": "50% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -12039,7 +12039,7 @@
         "edition": "Origines",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/101_melko_ch2.jpg",
+          "file": "/kohidex/art/101_melko_ch2.jpg",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -12088,7 +12088,7 @@
         "edition": "Origines",
         "finish": "reverse",
         "art": {
-          "file": "/herbarium/art/103_gawe.jpg",
+          "file": "/kohidex/art/103_gawe.jpg",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -12142,7 +12142,7 @@
         "edition": "Origines",
         "finish": "emboss",
         "art": {
-          "file": "/herbarium/art/105_yachi.jpg",
+          "file": "/kohidex/art/105_yachi.jpg",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -12196,7 +12196,7 @@
         "edition": "Origines",
         "finish": "gold",
         "art": {
-          "file": "/herbarium/art/106_wush_wush_7514.webp",
+          "file": "/kohidex/art/106_wush_wush_7514.webp",
           "position": "50% 50%",
           "layout": "full-art",
           "credit": "PXL Roasters",
@@ -12250,7 +12250,7 @@
         "edition": "Origines",
         "finish": "holo",
         "art": {
-          "file": "/herbarium/art/107_merdacheriko.jpg",
+          "file": "/kohidex/art/107_merdacheriko.jpg",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",
@@ -12304,7 +12304,7 @@
         "edition": "Origines",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/108_bunowashi.webp",
+          "file": "/kohidex/art/108_bunowashi.webp",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": "PXL Roasters",

@@ -29,17 +29,17 @@
       "sha": "66ea87d02f1cac94924690be3921a825659cb3bc"
     },
     {
-      "path": "public/herbarium/brand/kohidex-back.svg",
+      "path": "public/kohidex/brand/kohidex-back.svg",
       "role": "Motif du dos universel",
       "source": "Adaptation vectorielle du langage graphique Kissa Sōko",
       "season": null
     },
     {
-      "path": "public/herbarium/booster.css",
+      "path": "public/kohidex/booster.css",
       "role": "Matière, composition et typographie web"
     },
     {
-      "path": "public/herbarium/art/",
+      "path": "public/kohidex/art/",
       "role": "Photos du catalogue, crédits et droits à confirmer"
     }
   ],

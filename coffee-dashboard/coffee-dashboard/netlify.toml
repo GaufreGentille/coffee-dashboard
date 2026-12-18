@@ -36,6 +36,14 @@
     Cache-Control = "no-store"
     X-Robots-Tag = "noindex, nofollow"
 
+# Ancienne adresse de Kohidex (pages, scripts et images) : redirection permanente.
+# À garder avant la règle générale, la première règle qui correspond l'emporte.
+[[redirects]]
+  from = "/herbarium/*"
+  to = "/kohidex/:splat"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/*"
   to = "/index.html"

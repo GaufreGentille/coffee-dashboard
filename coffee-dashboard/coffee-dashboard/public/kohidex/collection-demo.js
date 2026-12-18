@@ -1,5 +1,5 @@
 // Local demonstration only. Never send these records to Supabase.
-import {drawPack,demoTier} from '/herbarium/booster-loot.js?v=4';
+import {drawPack,demoTier} from '/kohidex/booster-loot.js?v=4';
 const KEY='ks-kohidex-demo-v1';
 function newPack(reward){return {id:crypto.randomUUID(),season:1,reward,opened_at:null,pulls:null};}
 function read(){const raw=localStorage.getItem(KEY);return raw?JSON.parse(raw):{packs:[],cards:[]};}
