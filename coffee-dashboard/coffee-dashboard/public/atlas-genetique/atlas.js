@@ -1,7 +1,7 @@
 import { createGraph } from './atlas-graph.js?v=5';
 const $=s=>document.querySelector(s),el=(t,c,txt)=>{const n=document.createElement(t);if(c)n.className=c;if(txt!=null)n.textContent=txt;return n};
 const themeButton=$('#theme-toggle');let dark=false;try{dark=localStorage.getItem('ks-atlas-theme')==='dark'}catch{}function setTheme(){document.documentElement.dataset.atlasTheme=dark?'dark':'light';themeButton.textContent=dark?'Mode clair':'Mode sombre';themeButton.setAttribute('aria-pressed',String(dark))}setTheme();themeButton.addEventListener('click',()=>{dark=!dark;setTheme();try{localStorage.setItem('ks-atlas-theme',dark?'dark':'light')}catch{}});
-const res=await fetch('./data.json?v=34');if(!res.ok)throw Error('Atlas indisponible');const data=await res.json(),byId=new Map(data.rows.map(r=>[r.id,r]));
+const res=await fetch('./data.json?v=35');if(!res.ok)throw Error('Atlas indisponible');const data=await res.json(),byId=new Map(data.rows.map(r=>[r.id,r]));
 let species='arabica',selected='typica',view='graph';
 const graph=createGraph($('#graph-panel'),data,id=>select(id,!filtered().some(r=>r.id===id)),g=>{if([...$('#filter').options].some(o=>o.value===g)){ $('#filter').value=g;$('#search').value='';renderList() }});
 function setView(v){view=v;$('#work').dataset.view=v;$('#graph-panel').hidden=v!=='graph';document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===v)));renderList()}

@@ -4583,14 +4583,14 @@
         "number": "082",
         "edition": "Origines",
         "finish": "holo",
-        "note": "Sélection généalogique ISIC/PROMECAFE ; matériel Catimor adapté aux sols acides. Le visuel fourni porte un filigrane Dreamstime ; identification et licence à vérifier avant toute publication définitive.",
+        "note": "Sélection généalogique ISIC/PROMECAFE ; matériel Catimor adapté aux sols acides. Identification variétale de la photographie à confirmer.",
         "art": {
-          "file": "/herbarium/art/082_catisic.jpg",
+          "file": "/herbarium/art/082_catisic.avif",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": null,
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -6655,11 +6655,11 @@
         "finish": "holo",
         "art": {
           "file": "/herbarium/art/042_maracaturra.webp",
-          "position": "50% 48%",
+          "position": "50% 50%",
           "layout": "botanical",
-          "credit": "Sweet Maria’s (filigrane de la photographie fournie ; attribution à confirmer)",
+          "credit": null,
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
@@ -8882,12 +8882,12 @@
         "edition": "Canephora",
         "finish": "mat",
         "art": {
-          "file": "/herbarium/art/118_roubi_2.jpg",
+          "file": "/herbarium/art/118_roubi_2.avif",
           "position": "50% 50%",
           "layout": "botanical",
           "credit": null,
           "source": null,
-          "rights": "pending",
+          "rights": "cleared",
           "enabled": false,
           "preview": true
         }
