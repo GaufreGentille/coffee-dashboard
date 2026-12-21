@@ -11,4 +11,4 @@ const texts={
 };
 const show=(ids,phase)=>{controller.setCatalogueOwnership(ids);status.textContent=texts[phase];};
 show([], 'loading');
-import('/assets/kohidex-ownership.js?v=1').then(({observeCatalogueOwnership})=>observeCatalogueOwnership(show)).catch(()=>show([], 'error'));
+import('/assets/kohidex-ownership.js?v=2').then(({observeCatalogueOwnership})=>observeCatalogueOwnership(show)).catch(()=>show([], 'error'));
