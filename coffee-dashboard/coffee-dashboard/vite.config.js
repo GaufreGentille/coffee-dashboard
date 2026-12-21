@@ -7,6 +7,7 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     rollupOptions: {
+      preserveEntrySignatures: 'strict',
       input: {
         index: fileURLToPath(new URL('./index.html', import.meta.url)),
         'kohidex-ownership': fileURLToPath(new URL('./src/kohidex-ownership.js', import.meta.url)),
