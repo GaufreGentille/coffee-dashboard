@@ -1,4 +1,4 @@
-import {mountCards} from '/atlas-genetique/atlas-cards.js?v=40';
+import {mountCards} from '/atlas-genetique/atlas-cards.js?v=41';
 // Shadow DOM keeps the shared atlas stylesheet from changing the React site.
 // Cards, full-art masks, emboss and the enlargement dialog use the original renderer.
 class KohidexAlbumCards extends HTMLElement {
@@ -10,7 +10,7 @@ class KohidexAlbumCards extends HTMLElement {
   const rev=++this.revision;this.controller?.destroy();this.controller=null;
   const {rows,entries}=this.payload||{rows:[],entries:{}};this.shadowRoot.replaceChildren();
   const link=document.createElement('link');link.rel='stylesheet';link.href='/atlas-genetique/atlas.css?v=35';
-  const styles=document.createElement('link');styles.rel='stylesheet';styles.href='/kohidex/album-cards.css?v=4';
+  const styles=document.createElement('link');styles.rel='stylesheet';styles.href='/kohidex/album-cards.css?v=5';
   const host=document.createElement('div');host.className='herbarium-page kd-album-surface';
   const controls=document.createElement('div');controls.hidden=true;
   for(const id of ['card-species','card-edition','card-origin','card-genetics','card-sensory','card-finish']){const select=document.createElement('select');select.id=id;select.append(new Option('',''));controls.append(select);}
