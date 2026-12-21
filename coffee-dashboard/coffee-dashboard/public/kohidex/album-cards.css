@@ -1,4 +1,4 @@
-:host{display:block;color:#07172b;font:14px/1.45 "DM Sans",system-ui,sans-serif;--ink:#07172b;--paper:#f4ede3;--orange:#da5d16;--line:#cfc4b6}
+:host{--kohidex-card-radius:4.76190476% / 3.40909091%;display:block;color:#07172b;font:14px/1.45 "DM Sans",system-ui,sans-serif;--ink:#07172b;--paper:#f4ede3;--orange:#da5d16;--line:#cfc4b6}
 .kd-album-surface{padding:10px 0 0}.kd-album-surface .tcg-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 16px;align-items:start}
 .kd-album-surface .tcg-item{max-width:none;margin:0;min-width:0}.kd-album-surface .tcg-card{cursor:zoom-in}.kd-album-surface .tcg-dialog .tcg-card{cursor:pointer}
 .kd-album-surface .tcg-card h3{font-family:"Bodoni Moda",Georgia,serif}.kd-album-surface .tcg-dialog{margin:auto}
