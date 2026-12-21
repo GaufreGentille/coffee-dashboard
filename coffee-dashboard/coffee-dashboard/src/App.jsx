@@ -59,7 +59,7 @@ const TABS = [
   { id:'community', label:'Communauté', nav:true  },
   // Les marchés sont visibles dans le bandeau, les playlists dans le menu.
   { id:'atlas', label:'Atlas génétique', nav:false, href:'/atlas-genetique/' },
-  { id:'herbarium', label:'Kohidex', nav:false, href:'/kohidex/' },
+  { id:'herbarium', label:'Kohidex', nav:false, href:'/?kohidex=collection', sameTab:true },
   { id:'game',      label:'Jeu',        nav:false, href:'/hangar-torref-843/' },
 ]
 
@@ -960,7 +960,11 @@ export default function App() {
   const openTab = useCallback((id) => {
     const cible = TABS.find(t => t.id === id)
     if (!cible) return
-    if (cible.href) { window.open(cible.href, '_blank', 'noopener,noreferrer'); return }
+    if (cible.href) {
+      if (cible.sameTab) window.location.assign(cible.href)
+      else window.open(cible.href, '_blank', 'noopener,noreferrer')
+      return
+    }
     setTab(cible.goTo || id)
     window.scrollTo({ top: 0 })
   }, [])
